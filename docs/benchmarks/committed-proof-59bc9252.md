@@ -14,7 +14,7 @@ Measured 2026-12-09 on a 64-thread Intel Xeon 6982P host with 495 GiB RAM, from 
 | Gemma 3 270M, seq 16 | 2 | 15.349 | 358.835 | 2.127 | 377.544 | 42,542,661 | Verified; argmax 16/16 |
 | DeepSeek V2 Lite, seq 512 | 1 | 69.704 | 10,288.779 | — | 10,378.341 | — | Verification wrapper returned false; pass 2 not started |
 
-The separate Gemma 3 sequence-shift check reported false for both seq-16 passes; the fixture has an empty prompt and the check is not equivalent to the proof verifier or the reference argmax comparison. No successful seq-512 Gemma 3 proof is reported. For DeepSeek, the wrapper does not distinguish decoding failure from proof rejection, and no reference comparison ran after the failed verification assertion. The cause was not established.
+The separate Gemma 3 sequence-shift check reported false for both seq-16 passes; the fixture has a three-token prompt, but the benchmark invoked the legacy shift helper with an empty prompt slice. That helper result is separate from the proof verifier and the reference argmax comparison. No successful seq-512 Gemma 3 proof is reported. For DeepSeek, the wrapper does not distinguish decoding failure from proof rejection, and no reference comparison ran after the failed verification assertion. The cause was not established.
 
 ## Follow-up: batch the Argmax selector openings
 

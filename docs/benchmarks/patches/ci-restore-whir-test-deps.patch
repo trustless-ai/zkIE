@@ -1,0 +1,97 @@
+From b27042add39be592294ce0e3adf62126517390f4 Mon Sep 17 00:00:00 2001
+From: JimmyShi22 <JimmyShi22@users.noreply.github.com>
+Date: Wed, 9 Dec 2026 11:58:39 +0800
+Subject: [PATCH] ci: restore vendored WHIR test dependencies
+
+---
+ Cargo.lock                                 | 38 ++++++++++++++++++++++
+ crates/zkie-core/vendor/p3-whir/Cargo.toml |  9 +++++
+ 2 files changed, 47 insertions(+)
+
+diff --git a/Cargo.lock b/Cargo.lock
+index b0d7073..403ac33 100644
+--- a/Cargo.lock
++++ b/Cargo.lock
+@@ -746,6 +746,32 @@ dependencies = [
+  "spin",
+ ]
+ 
++[[package]]
++name = "p3-keccak"
++version = "0.7.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "fc78b429da6c572d3d3764d5da86d711f75c0937c9821a8741dd0b4c2314819d"
++dependencies = [
++ "p3-symmetric",
++ "p3-util",
++ "tiny-keccak",
++]
++
++[[package]]
++name = "p3-koala-bear"
++version = "0.7.0"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "b063a966b091fca89c1f879e0a5e21b7f5013cf9e361e98297c07d58ed7ebe6d"
++dependencies = [
++ "p3-field",
++ "p3-mds",
++ "p3-monty-31",
++ "p3-poseidon1",
++ "p3-poseidon2",
++ "p3-symmetric",
++ "rand",
++]
++
+ [[package]]
+ name = "p3-matrix"
+ version = "0.7.0"
+@@ -932,10 +958,13 @@ dependencies = [
+  "hashbrown",
+  "itertools 0.15.0",
+  "libm",
++ "p3-baby-bear",
+  "p3-challenger",
+  "p3-commit",
+  "p3-dft",
+  "p3-field",
++ "p3-keccak",
++ "p3-koala-bear",
+  "p3-matrix",
+  "p3-maybe-rayon",
+  "p3-merkle-tree",
+@@ -1338,6 +1367,15 @@ dependencies = [
+  "cfg-if",
+ ]
+ 
++[[package]]
++name = "tiny-keccak"
++version = "2.0.2"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "2c9d3793400a45f954c52e73d068316d76b6f4e36977e3fcebb13a2721e80237"
++dependencies = [
++ "crunchy",
++]
++
+ [[package]]
+ name = "tinytemplate"
+ version = "1.2.1"
+diff --git a/crates/zkie-core/vendor/p3-whir/Cargo.toml b/crates/zkie-core/vendor/p3-whir/Cargo.toml
+index d46b901..b6766f9 100644
+--- a/crates/zkie-core/vendor/p3-whir/Cargo.toml
++++ b/crates/zkie-core/vendor/p3-whir/Cargo.toml
+@@ -148,6 +148,15 @@ features = ["derive"]
+ [dev-dependencies.criterion]
+ version = "0.8"
+ 
++[dev-dependencies.p3-baby-bear]
++version = "0.7.0"
++
++[dev-dependencies.p3-keccak]
++version = "0.7.0"
++
++[dev-dependencies.p3-koala-bear]
++version = "0.7.0"
++
+ [dev-dependencies.p3-sumcheck]
+ version = "0.7.0"
+ features = ["test-util"]

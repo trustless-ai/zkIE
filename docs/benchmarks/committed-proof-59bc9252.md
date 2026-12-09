@@ -25,3 +25,7 @@ At seq 512, the selector table has 512 rows, with padded widths of 262,144 (Gemm
 Investigate batching the openings against one selector commitment while still checking every claimed position. Compare with DeepProve's sequence-wide generation verification and batched PCS openings before selecting a design. Preserve the existing input/output binding, row-wise argmax semantics, and verification coverage. Keep the proof changes separate from this benchmark record.
 
 Reference for the follow-up: [DeepProve, §3 and the Argmax appendix](https://eprint.iacr.org/2026/1112) and its [output-token selector verification](https://github.com/Lagrange-Labs/deep-prove/blob/099797630784ee3868d5755de439c2826439f4ff/zkml/src/layers/transformer/logits.rs#L1087-L1140). A verifier that already knows the full, statement-bound token sequence may be able to compute selector evaluations directly, avoiding selector commitments and openings rather than batching them. This is a design option, not a result measured in this report.
+
+## CI repair archive
+
+The [tested WHIR dev-dependency repair](patches/ci-restore-whir-test-deps.patch) is archived here verbatim from commit `b27042a`. It was validated against `c747209` (workspace library tests: 230 passed, one ignored), not applied to the historical benchmark source. The historical snapshot does not yet contain that vendored WHIR manifest; applying this patch directly would change the baseline. This PR is an archive only, not a candidate for merge.

@@ -12,6 +12,10 @@ private-argmax-benchmark = ["zkie-ops/private-argmax-benchmark"]
 name = "private_argmax_benchmark"
 required-features = ["private-argmax-benchmark"]
 
+[[example]]
+name = "private_argmax_benchmark_seq16"
+required-features = ["private-argmax-benchmark"]
+
 [dependencies]
 zkie-core = { path = "../../crates/zkie-core" }
 zkie-ops = { path = "../../crates/zkie-ops" }

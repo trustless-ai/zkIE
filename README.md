@@ -150,6 +150,8 @@ logical CPUs and 64 configured workers. Peak observed process thread count was
 made a fresh weight commitment. The measured code was based on `b27042a` plus
 private benchmark and Argmax V2 prototype overlays; individual model cases used
 different builds, including distinct DeepSeek seq16 and seq512 harness builds.
+The V2 component uses testing WHIR parameters and graph WHIR settings are mixed;
+TimesFM also uses testing WHIR parameters. These are not production-security results.
 These results do not measure the public PR #45 code or imply that this harness
 is part of that PR.
 

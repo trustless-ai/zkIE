@@ -833,11 +833,19 @@ mod tests {
 
     #[test]
     fn whir_prescribed_open_matches_mle_eval() {
+        assert_prescribed_open_matches_mle_eval(Whir::new_testing(6));
+    }
+
+    #[test]
+    #[ignore = "32-bit PoW; run separately on a dedicated worker"]
+    fn whir_prescribed_open_matches_mle_eval_default_pow() {
+        assert_prescribed_open_matches_mle_eval(Whir::new(6));
+    }
+
+    fn assert_prescribed_open_matches_mle_eval(whir: Whir) {
         let mut rng = XorShift64::new(0x5eed);
         let d = 6;
         let evals: Vec<Goldilocks> = (0..(1 << d)).map(|_| rng.field()).collect();
-        let whir = Whir::new(d);
-
         let point: Vec<Goldilocks> = (0..d).map(|_| rng.field()).collect();
         let (commitment, prover_data, protocol) = whir.commit(&evals);
         let (proof, opened) = whir.open(prover_data, &protocol, &point);

@@ -5,6 +5,13 @@ edition = "2021"
 description = "zkIE DeepSeek-V2-Lite (MLA + MoE) op-graph builder + prove/bench examples"
 license = "Apache-2.0"
 
+[features]
+private-argmax-benchmark = ["zkie-ops/private-argmax-benchmark"]
+
+[[example]]
+name = "private_argmax_benchmark"
+required-features = ["private-argmax-benchmark"]
+
 [dependencies]
 zkie-core = { path = "../../crates/zkie-core" }
 zkie-ops = { path = "../../crates/zkie-ops" }

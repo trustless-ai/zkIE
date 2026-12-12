@@ -1171,6 +1171,10 @@ pub fn forward_shard(store: &mut Store, ops: &[Op], shard: std::ops::Range<usize
     }
 }
 
+#[cfg(feature = "private-argmax-benchmark")]
+#[doc(hidden)]
+pub fn benchmark_forward_only(store: &mut Store, ops: &[Op]) { forward_ops(store, ops); }
+
 fn forward_ops(store: &mut Store, ops: &[Op]) {
     for op in ops.iter().cloned() {
         match op {
@@ -2755,6 +2759,118 @@ pub struct SelOpening {
     pub arity: usize,
     pub points: Vec<Vec<Goldilocks>>,
     pub openings: Vec<zkie_core::pcs::whir::Proof>,
+}
+
+/// Caller-owned public data for the opt-in committed Argmax v2 protocol.
+/// `vocab_size` excludes padding while `padded_vocab_size` matches the graph.
+/// This type alone does not verify a proof or authenticate logits.
+pub struct ArgmaxV2Statement<'a> {
+    pub tokens: &'a [u32],
+    pub outputs: &'a [u32],
+    pub prompt: &'a [u32],
+    pub vocab_size: usize,
+    pub padded_vocab_size: usize,
+}
+
+impl ArgmaxV2Statement<'_> {
+    fn matches_graph(&self, ops: &[Op]) -> bool {
+        let rows = self.tokens.len();
+        if rows == 0 || !rows.is_power_of_two() || self.outputs.len() != rows
+            || self.vocab_size == 0 || self.vocab_size > self.padded_vocab_size
+            || !self.padded_vocab_size.is_power_of_two()
+            || self.tokens.iter().chain(self.outputs).chain(self.prompt)
+                .any(|&id| id as usize >= self.vocab_size)
+            || !verify_sequence_shift(self.tokens, self.outputs, self.prompt)
+        {
+            return false;
+        }
+        let mut argmax = ops.iter().filter_map(|op| match op {
+            Op::Argmax { m, n, .. } => Some((*m, *n)),
+            _ => None,
+        });
+        argmax.next() == Some((rows, self.padded_vocab_size)) && argmax.next().is_none()
+    }
+}
+
+#[cfg(test)]
+mod argmax_v2_statement_tests {
+    use super::*;
+
+    #[test]
+    fn limb_blocks_share_one_multipoint_opening_toy() {
+        use zkie_core::pcs::{batch_open, committed::BatchCtx, whir::Whir};
+        let limb_len = 32usize;
+        let mut concatenated = vec![Goldilocks::ZERO; 128];
+        for limb in 0..3 {
+            for i in 0..limb_len {
+                concatenated[limb * limb_len + i] = Goldilocks::from_u64((limb * 50 + i) as u64);
+            }
+        }
+        let low: Vec<_> = [2, 3, 5, 7, 11].into_iter().map(Goldilocks::from_u64).collect();
+        let mut points = Vec::new();
+        for block in 0..3 {
+            let mut p = low.clone();
+            p.push(Goldilocks::from_u64((block & 1) as u64));
+            p.push(Goldilocks::from_u64(((block >> 1) & 1) as u64));
+            points.push(p);
+        }
+        let leaf: Vec<_> = [3, 4, 6, 8, 10, 12, 14].into_iter().map(Goldilocks::from_u64).collect();
+        points.push(leaf);
+        let values: Vec<_> = points.iter().map(|p| mle::eval(&concatenated, p)).collect();
+        let base = Whir::new_testing(7);
+        let (root, prover_data, protocol, whir) = base.commit_batch(&[&concatenated]);
+        let ctx = BatchCtx { commitment: root.clone(), prover_data, protocol, whir, num_tables: 1 };
+        let table_indices = [0usize; 4];
+        let tensors = vec![concatenated.clone(); 4];
+        let proof = batch_open::prove_batch_open_committed(&ctx, &table_indices, &tensors, &points, &values).unwrap();
+        assert!(batch_open::verify_batch_open_committed(&ctx.whir, &root, &ctx.protocol, 1, &table_indices, &points, &values, &proof));
+        let recomposed = values[0] + Goldilocks::from_u64(1 << 16) * values[1] + Goldilocks::from_u64(1u64 << 32) * values[2];
+        let mut dense_difference = vec![Goldilocks::ZERO; limb_len];
+        for i in 0..limb_len {
+            dense_difference[i] = concatenated[i] + Goldilocks::from_u64(1 << 16) * concatenated[limb_len+i] + Goldilocks::from_u64(1u64 << 32) * concatenated[2*limb_len+i];
+        }
+        assert_eq!(recomposed, mle::eval(&dense_difference, &low));
+        let mut wrong_points = points.clone();
+        wrong_points.swap(0, 1);
+        assert!(!batch_open::verify_batch_open_committed(&ctx.whir, &root, &ctx.protocol, 1, &table_indices, &wrong_points, &values, &proof));
+    }
+
+    // Plumbing test only: this does not authenticate a recomposition or prove
+    // non-negativity of an Argmax difference.
+    #[test]
+    fn three_limb_identity_lookup_registration() {
+        let mut store = Store::new();
+        let table = store.push((0..65536).map(|i| Goldilocks::from_u64(i)).collect());
+        let mut ops = Vec::new();
+        for limb in 0..3u32 {
+            let idx = store.push_idx((0..32u32).map(|i| i + limb).collect());
+            let out = store.push(vec![]);
+            ops.push(Op::Lookup { idx, out, table });
+        }
+        let mut rng = zkie_core::common::field::XorShift64::new(42);
+        let whir = zkie_core::pcs::whir::Whir::new_testing(5);
+        let tokens = store.push_idx(vec![]);
+        let outputs = store.push_idx(vec![]);
+        let proof = prove_committed_shard_dag(&mut store, &ops, 3, &whir, &[], &mut rng, tokens, outputs);
+        assert_eq!(proof.shards[0].witness_columns.len(), 1);
+        assert_eq!(proof.shards[0].table_columns.len(), 1);
+        assert!(verify_committed_shard_dag(&store.owned_slices(), &ops, 3, &whir, &proof));
+    }
+
+    #[test]
+    fn rejects_padding_wrong_shift_and_graph_mismatch() {
+        let ops = [Op::Argmax { x: 0, sel: 1, thr: 2, gate: 3, d1: 4, d2: 5, out: 6, m: 4, n: 8 }];
+        let tokens = [1, 2, 3, 4];
+        let outputs = [2, 3, 4, 5];
+        let statement = ArgmaxV2Statement { tokens: &tokens, outputs: &outputs, prompt: &tokens[..1], vocab_size: 6, padded_vocab_size: 8 };
+        assert!(statement.matches_graph(&ops));
+        let bad_output = [2, 3, 4, 6];
+        assert!(!ArgmaxV2Statement { outputs: &bad_output, ..statement }.matches_graph(&ops));
+        let bad_tokens = [1, 2, 4, 4];
+        let bad_shift = ArgmaxV2Statement { tokens: &bad_tokens, outputs: &outputs, prompt: &bad_tokens[..1], vocab_size: 6, padded_vocab_size: 8 };
+        assert!(!bad_shift.matches_graph(&ops));
+        assert!(!bad_shift.matches_graph(&[]));
+    }
 }
 
 
@@ -5075,6 +5191,96 @@ mod tests {
             }
         }
         assert!(!verify_committed_shard_dag(&store.owned_slices(), &ops, 2, &whir, &proof));
+    }
+
+    // Inspect the existing same-shard handoff, without accepting a V2 proof.
+    #[test]
+    fn v2_same_shard_checked_matmul_handoff_probe() {
+        use zkie_core::pcs::whir::Whir;
+        let (m, k, n) = (4usize, 8usize, 8usize);
+        let mut store = Store::new();
+        let a = store.push((0..m*k).map(|i| from_i64(if i%k==0 {1} else {0})).collect());
+        let b = store.push((0..k*n).map(|i| from_i64(if i/n==0 {(i%n) as i64} else {0})).collect());
+        let x=store.push(vec![]); let sel=store.push(vec![]); let thr=store.push(vec![]);
+        let gate=store.push(vec![]); let d1=store.push(vec![]); let d2=store.push(vec![]);
+        let out=store.push_idx(vec![]); let tokens=store.push_idx(vec![]);
+        let ops=vec![Op::MatMul{a,b,c:x,m,k,n},Op::Argmax{x,sel,thr,gate,d1,d2,out,m,n}];
+        let mut rng=XorShift64::new(0x5151);
+        let whir=Whir::new_testing(5);
+        let proof=prove_committed_shard_dag(&mut store,&ops,2,&whir,&[],&mut rng,tokens,out);
+        assert!(verify_committed_shard_dag(&store.owned_slices(),&ops,2,&whir,&proof));
+        assert_eq!(proof.shards.len(),1);
+        assert!(!proof.boundary_tensors.contains(&x));
+        let shard=&proof.shards[0];
+        let (mp,u,v,ch)=match &shard.ops[0] {
+            OpProof::MatMul(mp,u,v,ch) => (mp,u,v,ch),
+            _ => panic!("expected the graph's MatMul producer"),
+        };
+        assert!(matmul_verify(mp,ch));
+        let mut point=v.clone(); point.extend_from_slice(u);
+        assert_eq!(mp.claimed,mle::eval(store.get(x),&point));
+        assert!(shard.claims.iter().any(|(t,p,value)| *t==x && *p==point && *value==mp.claimed));
+        let bind=shard.bound.iter().position(|t| *t==x).expect("same-shard logits handoff");
+        let claims: Vec<_>=shard.claims.iter().filter(|(t,_,_)| *t==x)
+            .map(|(_,p,value)| (p.clone(),*value)).collect();
+        assert!(verify_same_poly(&shard.binds[bind],&claims).is_some());
+        assert_eq!(store.idx[out],vec![7;m]);
+    }
+
+    // Tiny read-only investigation of the existing naturally cross-sharded
+    // handoff. This is not a V2 graph verifier or production integration.
+    #[test]
+    fn v2_existing_boundary_root_probe() {
+        use zkie_core::pcs::whir::Whir;
+        let (m,k,n)=(4usize,8usize,8usize);
+        let mut store=Store::new();
+        let a=store.push((0..m*k).map(|i| from_i64(if i%k==0 {1} else {0})).collect());
+        let b=store.push((0..k*n).map(|i| from_i64(if i/n==0 {(i%n) as i64} else {0})).collect());
+        let x=store.push(vec![]); let sel=store.push(vec![]); let thr=store.push(vec![]);
+        let gate=store.push(vec![]); let d1=store.push(vec![]); let d2=store.push(vec![]);
+        let out=store.push_idx(vec![]); let tokens=store.push_idx(vec![]);
+        let ops=vec![Op::MatMul{a,b,c:x,m,k,n},Op::Argmax{x,sel,thr,gate,d1,d2,out,m,n}];
+        let mut rng=XorShift64::new(0x51_51);
+        let whir=Whir::new_testing(5);
+        let proof=prove_committed_shard_dag(&mut store,&ops,1,&whir,&[],&mut rng,tokens,out);
+        assert!(verify_committed_shard_dag(&store.owned_slices(),&ops,1,&whir,&proof));
+        let positions: Vec<_> = proof.boundary_tensors.iter().enumerate().filter(|(_,id)| **id==x).map(|(i,_)| i).collect();
+        assert_eq!(positions.len(),1);
+        let boundary=&proof.boundary_commitments[positions[0]];
+        let bw=Whir::with_params(boundary.arity,90,17);
+        let (root,data,protocol)=bw.commit(store.get(x));
+        assert_eq!(bincode::serialize(&root).unwrap(),bincode::serialize(&boundary.commitment).unwrap());
+        let point=vec![Goldilocks::ZERO;boundary.arity];
+        let (opening,value)=bw.open(data.clone(),&protocol,&point);
+        assert_eq!(bw.verify(&boundary.commitment,&opening,&protocol,&point).ok(),Some(value));
+
+        // The logits prover data above was independently re-created in this
+        // fixture; the V2 expected root is the exact legacy boundary root.
+        let logits=store.get(x);
+        let ids=store.idx[out].clone();
+        assert_eq!(ids,vec![7; m]);
+        let mut maxima=vec![Goldilocks::ZERO; m*n];
+        let mut limbs=[Vec::new(),Vec::new(),Vec::new()];
+        for row in 0..m {
+            let max=zkie_core::common::fixed_point::to_i64(logits[row*n+ids[row] as usize]);
+            maxima[row]=from_i64(max);
+            for col in 0..n {
+                let difference=(max-zkie_core::common::fixed_point::to_i64(logits[row*n+col])) as u64;
+                for j in 0..3 { limbs[j].push(Goldilocks::from_u64((difference>>(16*j))&65535)); }
+            }
+        }
+        let tables: [&[Goldilocks];5]=[&maxima,logits,&limbs[0],&limbs[1],&limbs[2]];
+        let mut roots=Vec::new(); let mut pds=Vec::new();
+        for (i,table) in tables.iter().enumerate() {
+            if i==1 { roots.push(boundary.commitment.clone()); pds.push(data.clone()); }
+            else { let (r,d,_)=bw.commit(table); roots.push(r); pds.push(d); }
+        }
+        let count_whir=Whir::new_testing(16);
+        let v2=crate::argmax_v2_fractional_chain::toy_prove(b"existing-boundary-fixture",m,n,n,&ids,&roots,pds,tables,&bw,&bw,&count_whir).expect("component proof");
+        assert!(crate::argmax_v2_fractional_chain::toy_verify(&v2,b"existing-boundary-fixture",m,n,n,&ids,&roots,&bw,&bw,&count_whir));
+        let mut wrong_roots=roots.clone(); wrong_roots[1]=roots[2].clone();
+        assert!(!crate::argmax_v2_fractional_chain::toy_verify(&v2,b"existing-boundary-fixture",m,n,n,&ids,&wrong_roots,&bw,&bw,&count_whir));
+        assert!(!crate::argmax_v2_fractional_chain::toy_verify(&v2,b"existing-boundary-fixture",m,n,n-1,&ids,&roots,&bw,&bw,&count_whir));
     }
 
     #[test]

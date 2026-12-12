@@ -5,6 +5,9 @@ edition = "2021"
 description = "zkIE op-level proof primitives"
 license = "Apache-2.0"
 
+[features]
+private-argmax-benchmark = []
+
 [dependencies]
 rayon = "1.10"
 p3-maybe-rayon = { version = "0.7.0", features = ["parallel"] }

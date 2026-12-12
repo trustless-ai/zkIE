@@ -16,7 +16,7 @@ of re-running a model to check its output, verify a short proof that the output
 | --- | --- |
 | **What is proven** | For input `x`, the output `y` is exactly what model `M` computes — no witness needed to check it. |
 | **Who does what** | Prover: export ONNX → commit weights/shards → prove. Verifier: check the statement, the lookup tables and the commitment roots (`verify_shard_dag` / `verify_committed_shard_dag`). |
-| **Measured cost** | prove **82 s – 39 min**, verify **0.6 – 4.3 s**, proof **21 – 130 MB**, argmax exact (16/16, 512/512). See [Benchmarks](#benchmarks). |
+| **Measured cost** | See the [64-worker prototype results and historical benchmarks](#benchmarks). |
 | **Not yet** | Witness hiding (weights and activations are public), and the autotune loop. |
 
 **Read by role:** [how it works](#how-it-works) · [run it in 5 minutes](#run-it)
@@ -141,6 +141,45 @@ cargo test --workspace
 To add a new model, see [docs/adding-a-model.md](docs/adding-a-model.md).
 
 ## Benchmarks
+
+### 64-worker private prototype measurements
+
+These single-run measurements used an Intel Xeon 6982P-C with 64 available
+logical CPUs and 64 configured workers. Peak observed process thread count was
+65 including the main thread; this does not establish CPU saturation. Each run
+made a fresh weight commitment. The measured code was based on `b27042a` plus
+private benchmark and Argmax V2 prototype overlays; individual model cases used
+different builds, including distinct DeepSeek seq16 and seq512 harness builds.
+The V2 component uses testing WHIR parameters and graph WHIR settings are mixed;
+TimesFM also uses testing WHIR parameters. These are not production-security results.
+These results do not measure the public PR #45 code or imply that this harness
+is part of that PR.
+
+For LLMs, the existing graph proof was verified and a separate prototype Argmax
+V2 proof was verified over supplied logits from the run. The benchmark does
+not cryptographically bind that separate component to the graph proof. TimesFM
+is a graph-only control and has no Argmax component. Graph proof sizes below
+exclude the separate Argmax V2 proof; its production encoding is not defined.
+Graph proving for LLMs includes the graph forward; the TimesFM entry reports its
+existing graph `prove` stage. Wall time is the full measured run. The DeepSeek
+seq16 harness also performed a separately timed forward; seq512 used a single
+forward. Results use one run per case, with no statistical speedup claim.
+
+| Case | Graph prove (s) | Full wall (s) | Graph proof (bytes) | Peak RSS (KiB) | Output comparison |
+| --- | ---: | ---: | ---: | ---: | --- |
+| GPT-2 124M, seq16 | 106.446481 | 117.610110 | 20599649 | 24606276 | Float reference 16/16 |
+| GPT-2 124M, seq512 | 170.829891 | 219.017640 | 24395123 | 42059928 | Float reference 512/512 |
+| Gemma 3 270M, seq16 | 306.590844 | 331.490124 | 40528121 | 60127476 | Float reference 16/16 |
+| Gemma 3 270M, seq512 | 472.901872 | 621.388817 | 56300435 | 82098984 | Float reference 512/512 |
+| DeepSeek V2 Lite, seq16 | 726.660140 | 1080.784886 | 94110162 | 154736412 | Fixed and float references 16/16 each |
+| TimesFM 1.0 200M, 16 patches | 154.032267 | 178.936253 | 114565496 | 21727748 | Graph-only control |
+| DeepSeek V2 Lite, seq512 | 9268.268233 | 9407.346038 | 150448170 | 364657232 | Fixed 512/512; float 509/512 |
+
+The DeepSeek floating reference follows the benchmark's base-10000 RoPE
+convention; it is not a claim of equivalence to Hugging Face YaRN. Reference
+agreement is reported separately from proof verification.
+
+### Historical benchmark results
 
 Measured on a 128-vCPU Alibaba Cloud machine with `-C target-cpu=native` and
 `RAYON_NUM_THREADS=64`. Prompt+response cases use the committed real-input

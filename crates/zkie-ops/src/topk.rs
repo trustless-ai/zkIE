@@ -18,6 +18,48 @@ use zkie_core::common::logup_gkr::{
 use zkie_core::common::mle;
 use zkie_core::common::sumcheck::{prove_virtual, verify_virtual, VirtualProof};
 
+/// Evaluate a public one-hot selector without materializing its matrix.
+/// Flattening is row-major and the first variables address columns (LSB first).
+pub fn sparse_selector_eval(ids: &[u32], rows: usize, cols: usize, point: &[Goldilocks]) -> Option<Goldilocks> {
+    let total = rows.checked_mul(cols)?;
+    if !rows.is_power_of_two() || !cols.is_power_of_two() || ids.len() != rows
+        || point.len() != total.trailing_zeros() as usize
+        || ids.iter().any(|&id| id as usize >= cols)
+    {
+        return None;
+    }
+    let mut result = Goldilocks::ZERO;
+    for (row, &id) in ids.iter().enumerate() {
+        let index = row * cols + id as usize;
+        let mut term = Goldilocks::ONE;
+        for (bit, &r) in point.iter().enumerate() {
+            term = term * if (index >> bit) & 1 == 1 { r } else { Goldilocks::ONE - r };
+        }
+        result = result + term;
+    }
+    Some(result)
+}
+
+#[cfg(test)]
+mod sparse_selector_tests {
+    use super::*;
+
+    #[test]
+    fn row_major_lsb_axis_order() {
+        let ids = [0, 6, 3, 4];
+        let point: Vec<_> = [2, 5, 17, 3, 13].into_iter().map(Goldilocks::from_u64).collect();
+        let mut dense = vec![Goldilocks::ZERO; 32];
+        for (row, &id) in ids.iter().enumerate() { dense[row * 8 + id as usize] = Goldilocks::ONE; }
+        let sparse = sparse_selector_eval(&ids, 4, 8, &point).unwrap();
+        assert_eq!(sparse, mle::eval(&dense, &point));
+        assert_eq!(sparse, Goldilocks::from_u64(8336));
+        let reversed = [point[3], point[4], point[0], point[1], point[2]];
+        assert_eq!(mle::eval(&dense, &reversed), Goldilocks::from_u64(9356));
+        assert!(sparse_selector_eval(&[0, 6, 3, 8], 4, 8, &point).is_none());
+        assert!(sparse_selector_eval(&ids[..3], 4, 8, &point).is_none());
+    }
+}
+
 #[derive(serde::Serialize, serde::Deserialize)]
 pub struct TopKSelectProof {
     pub gate_rel: VirtualProof,
@@ -342,6 +384,33 @@ pub fn verify_argmax(proof: &ArgmaxProof, m: usize, n: usize) -> bool {
 #[cfg(test)]
 mod argmax_tests {
     use super::*;
+
+    // Diagnostic only: legacy challenges are proof-supplied, not replayed.
+    #[test]
+    fn v2_selector_terminal_inventory_honest() {
+        use zkie_core::common::logup_gkr::{build_lookup_num_den, fractional_leaf};
+        let (m,n)=(4usize,8usize);
+        let x: Vec<_>=(0..m*n).map(|i| from_i64((i%8) as i64)).collect();
+        let (thr,sel,gate,d1,d2,ids)=argmax_forward(&x,m,n);
+        let mut rng=XorShift64::new(0x51a);
+        let p=prove_argmax(&x,&sel,&thr,&gate,&d1,&d2,&ids,m,n,16,&mut rng);
+        assert!(verify_argmax(&p,m,n));
+        let expected=sparse_selector_eval(&ids,m,n,&p.topk.r).unwrap();
+        assert_eq!(p.topk.gate_rel.final_evals[1],expected);
+        assert_eq!(p.topk.d1_rel.final_evals[0],expected);
+        assert_eq!(p.topk.d2_rel.final_evals[0],expected);
+        assert_eq!(p.topk.row_sum.final_evals[0],expected);
+        // These are evaluations of the same honest d2 table at independent
+        // points. The legacy verifier does not itself link these evaluations.
+        assert_ne!(p.topk.r,p.topk.d2_decomp.r);
+        assert_eq!(p.topk.d2_rel.final_evals[3],mle::eval(&d2,&p.topk.r));
+        assert_eq!(p.topk.d2_decomp.recompose.final_evals[0],mle::eval(&d2,&p.topk.d2_decomp.r));
+        let indexes: Vec<_>=sel.iter().map(|v| to_i32(*v) as u32).collect();
+        let (num,den)=build_lookup_num_den(&indexes,&sel,&[Goldilocks::ZERO,Goldilocks::ONE],p.topk.a_sel,p.topk.b_sel);
+        let (point,num_leaf,den_leaf)=fractional_leaf(&p.topk.sel_range);
+        assert_eq!(num_leaf,mle::eval(&num,&point));
+        assert_eq!(den_leaf,mle::eval(&den,&point));
+    }
 
     #[test]
     fn argmax_roundtrip() {

@@ -12,6 +12,12 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
+    inputs:
+      run_whir_default_pow:
+        description: Run the isolated 32-bit WHIR proof-of-work test
+        type: boolean
+        default: false
 
 env:
   CARGO_TERM_COLOR: always
@@ -77,3 +83,13 @@ jobs:
             ~/.cargo/git
             target
           key: ${{ runner.os }}-cargo-${{ hashFiles('**/Cargo.lock') }}
+
+  whir-default-pow:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.run_whir_default_pow }}
+    name: WHIR default PoW (manual)
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test the default PoW profile in isolation
+        run: cargo test --release --locked -p zkie-core --lib pcs::whir::tests::whir_prescribed_open_matches_mle_eval_default_pow -- --ignored --exact

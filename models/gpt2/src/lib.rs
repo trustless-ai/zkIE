@@ -48,6 +48,7 @@ fn broadcast(b: &[Goldilocks], rows: usize) -> Vec<Goldilocks> {
 pub fn build_layer(
     store: &mut Store,
     ops: &mut Vec<Op>,
+    dir: &str,
     x: usize,
     layer: usize,
     m: usize,
@@ -57,7 +58,6 @@ pub fn build_layer(
     rsqrt_t: usize,
     mask_t: usize,
 ) -> usize {
-    let dir = "models/gpt2/weights";
     let q_w = load_i32(&format!("{dir}/L{layer}_q_w_i32.bin"));
     let k_w = load_i32(&format!("{dir}/L{layer}_k_w_i32.bin"));
     let v_w = load_i32(&format!("{dir}/L{layer}_v_w_i32.bin"));
@@ -317,7 +317,8 @@ pub fn build_layer(
 }
 
 /// Assemble the full GPT-2 graph (embedding + 12 layers + final LayerNorm +
-/// lm_head). Returns `(x0_id, logits_id)`.
+/// lm_head) over the token ids in `{dir}/tokens_i32.bin`.
+/// Returns `(x0_id, logits_id, tokens_id, argmax_id)`.
 pub fn build_gpt2(
     store: &mut Store,
     ops: &mut Vec<Op>,
@@ -325,8 +326,27 @@ pub fn build_gpt2(
     m: usize,
     shift: u32,
 ) -> (usize, usize, usize, usize) {
-    let exp_table = load_i32("models/gpt2/weights/exp_table_i32.bin");
-    let rsqrt_table = load_i32("models/gpt2/weights/rsqrt_table_i32.bin");
+    let tokens: Vec<u32> = load_i32(&format!("{dir}/tokens_i32.bin"))
+        .iter()
+        .map(|&v| to_i32(v) as u32)
+        .collect();
+    build_gpt2_with_tokens(store, ops, dir, &tokens, m, shift)
+}
+
+/// [`build_gpt2`] with the token ids passed in instead of read from disk, so a
+/// caller can prove a prompt it tokenized itself. The first `m` tokens feed the
+/// forward pass; `tokens` must hold at least `m` of them.
+pub fn build_gpt2_with_tokens(
+    store: &mut Store,
+    ops: &mut Vec<Op>,
+    dir: &str,
+    tokens: &[u32],
+    m: usize,
+    shift: u32,
+) -> (usize, usize, usize, usize) {
+    assert!(tokens.len() >= m, "need {m} tokens, got {}", tokens.len());
+    let exp_table = load_i32(&format!("{dir}/exp_table_i32.bin"));
+    let rsqrt_table = load_i32(&format!("{dir}/rsqrt_table_i32.bin"));
     let gelu_table = load_i32(&format!("{dir}/gelu_table_i32.bin"));
     let lnf_w = load_i32(&format!("{dir}/ln_f_w_i32.bin"));
     let lnf_b = load_i32(&format!("{dir}/ln_f_b_i32.bin"));
@@ -336,14 +356,11 @@ pub fn build_gpt2(
     // wte is tied with the (transposed) lm_head weight, so we reuse lm_head
     // directly via a transposed gather index (emb_idx[i*D + d] = d*VOCAB + token).
     // pos_emb is the input-independent residual (precomputed) and is added after.
-    let tokens_raw = load_i32(&format!("{dir}/tokens_i32.bin"));
-    let tokens = store.push_idx(tokens_raw.iter().map(|&v| to_i32(v) as u32).collect());
-    let emb_idx: Vec<u32> = (0..m)
-        .flat_map(|i| {
-            let ti = to_i32(tokens_raw[i]) as u32;
-            (0..D).map(move |d| (d * 65536) as u32 + ti)
-        })
+    let emb_idx: Vec<u32> = tokens[..m]
+        .iter()
+        .flat_map(|&ti| (0..D).map(move |d| (d * 65536) as u32 + ti))
         .collect();
+    let tokens = store.push_idx(tokens.to_vec());
     let emb_idx_t = store.push_idx(emb_idx);
     let wte_owned = store.push(load_i32(&format!("{dir}/lm_head_w_i32.bin")));
     let token_emb = store.push(vec![]);
@@ -368,7 +385,7 @@ pub fn build_gpt2(
     let mut x_cur = x0;
     for layer in 0..LAYERS {
         x_cur = build_layer(
-            store, ops, x_cur, layer, m, shift, exp_t, gelu_t, rsqrt_t, mask_t,
+            store, ops, dir, x_cur, layer, m, shift, exp_t, gelu_t, rsqrt_t, mask_t,
         );
     }
 

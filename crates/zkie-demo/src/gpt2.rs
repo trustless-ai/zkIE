@@ -65,6 +65,10 @@ pub fn generate(
     length: usize,
     mut on_token: impl FnMut(u32),
 ) -> Vec<u32> {
+    assert!(
+        !prompt.is_empty(),
+        "generation needs at least one prompt token"
+    );
     let mut tokens = prompt.to_vec();
     while tokens.len() < length {
         let argmax = Graph::build(weights, &padded(&tokens, length)).forward();
@@ -96,8 +100,9 @@ pub fn prove(weights: &str, tokens: &[u32], scratch: &Path) -> std::io::Result<P
         graph.tokens_t,
         graph.argmax_t,
     );
-    std::fs::remove_dir_all(scratch)?;
     let proof = bincode::serialize(&proof).map_err(std::io::Error::other)?;
+    // Best effort: a failed cleanup must not throw away a finished proof.
+    let _ = std::fs::remove_dir_all(scratch);
     Ok(Proven { graph, proof })
 }
 
@@ -115,8 +120,8 @@ pub fn verify(graph: &Graph, proof: &[u8], prompt: &[u32]) -> bool {
     ok && verify_sequence_shift(&idx[graph.tokens_t], &idx[graph.argmax_t], prompt)
 }
 
-/// The parameters `bench_committed` passes; the boundary tensors are at most
-/// 512 x 1024 = 2^19.
+/// The parameters `bench_committed` passes: low-security testing WHIR, sized
+/// for boundary tensors of at most 512 x 1024 = 2^19.
 fn whir() -> Whir {
     Whir::new_testing(19)
 }

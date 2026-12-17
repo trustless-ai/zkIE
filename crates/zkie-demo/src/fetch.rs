@@ -93,6 +93,10 @@ pub fn fetch(
     Ok(dest)
 }
 
+/// Give up on a connect, or on a read that stalls, after this long. A stalled
+/// download keeps its `.part` and resumes on the next run.
+const TIMEOUT: std::time::Duration = std::time::Duration::from_secs(60);
+
 /// Stream `url` into `part`, resuming from whatever `part` already holds.
 fn download(
     url: &str,
@@ -100,7 +104,11 @@ fn download(
     progress: &mut impl FnMut(u64, Option<u64>),
 ) -> Result<(), FetchError> {
     let offset = fs::metadata(part).map(|m| m.len()).unwrap_or(0);
-    let mut request = ureq::get(url);
+    let agent = ureq::AgentBuilder::new()
+        .timeout_connect(TIMEOUT)
+        .timeout_read(TIMEOUT)
+        .build();
+    let mut request = agent.get(url);
     if offset > 0 {
         request = request.set("Range", &format!("bytes={offset}-"));
     }
@@ -189,8 +197,9 @@ mod tests {
     /// What the test server saw: one entry per request, holding its Range header.
     type Seen = Arc<Mutex<Vec<Option<String>>>>;
 
-    /// A one-file HTTP/1.1 server on localhost that honours `Range: bytes=N-`.
-    fn serve(body: Vec<u8>, status: u16) -> (String, Seen) {
+    /// A one-file HTTP/1.1 server on localhost. With `ranges` it honours
+    /// `Range: bytes=N-`; without, it always sends the whole body with 200.
+    fn serve(body: Vec<u8>, status: u16, ranges: bool) -> (String, Seen) {
         let listener = TcpListener::bind("127.0.0.1:0").unwrap();
         let url = format!("http://{}/model.bin", listener.local_addr().unwrap());
         let seen: Seen = Arc::default();
@@ -214,7 +223,8 @@ mod tests {
                 let from: usize = range.and_then(|r| r.parse().ok()).unwrap_or(0);
                 let (code, slice) = match (status, from) {
                     (200, 0) => (200, &body[..]),
-                    (200, n) => (206, &body[n..]),
+                    (200, n) if ranges => (206, &body[n..]),
+                    (200, _) => (200, &body[..]),
                     (s, _) => (s, &[][..]),
                 };
                 let head = format!(
@@ -250,7 +260,7 @@ mod tests {
     fn downloads_verifies_and_reuses_the_cache() {
         let body = body();
         let hash = sha(&body);
-        let (url, seen) = serve(body.clone(), 200);
+        let (url, seen) = serve(body.clone(), 200, true);
         let art = Artifact {
             url: &url,
             sha256: &hash,
@@ -271,7 +281,7 @@ mod tests {
 
     #[test]
     fn checksum_mismatch_is_an_error_and_leaves_nothing_behind() {
-        let (url, _) = serve(body(), 200);
+        let (url, _) = serve(body(), 200, true);
         let wrong = sha(b"not the model");
         let art = Artifact {
             url: &url,
@@ -298,7 +308,7 @@ mod tests {
     fn resumes_a_partial_download_with_a_range_request() {
         let body = body();
         let hash = sha(&body);
-        let (url, seen) = serve(body.clone(), 200);
+        let (url, seen) = serve(body.clone(), 200, true);
         let art = Artifact {
             url: &url,
             sha256: &hash,
@@ -314,10 +324,30 @@ mod tests {
     }
 
     #[test]
+    fn restarts_when_the_server_ignores_range() {
+        let body = body();
+        let hash = sha(&body);
+        let (url, seen) = serve(body.clone(), 200, false);
+        let art = Artifact {
+            url: &url,
+            sha256: &hash,
+            file_name: "model.bin",
+        };
+        let dir = cache();
+        fs::create_dir_all(&dir).unwrap();
+        fs::write(dir.join("model.bin.part"), &body[..1000]).unwrap();
+
+        // A 200 to a Range request must overwrite the part, not append to it.
+        let path = fetch(&art, &dir, |_, _| {}).unwrap();
+        assert_eq!(fs::read(path).unwrap(), body);
+        assert_eq!(*seen.lock().unwrap(), vec![Some("1000".to_string())]);
+    }
+
+    #[test]
     fn replaces_a_cached_file_that_fails_its_pin() {
         let body = body();
         let hash = sha(&body);
-        let (url, seen) = serve(body.clone(), 200);
+        let (url, seen) = serve(body.clone(), 200, true);
         let art = Artifact {
             url: &url,
             sha256: &hash,
@@ -334,7 +364,7 @@ mod tests {
 
     #[test]
     fn http_error_reports_the_status() {
-        let (url, _) = serve(Vec::new(), 404);
+        let (url, _) = serve(Vec::new(), 404, true);
         let art = Artifact {
             url: &url,
             sha256: "00",

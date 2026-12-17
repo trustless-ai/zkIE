@@ -316,8 +316,12 @@ pub fn build_layer(
     out
 }
 
+/// Where the layer weights and the exp / rsqrt tables live for [`build_gpt2`].
+const DEFAULT_DIR: &str = "models/gpt2/weights";
+
 /// Assemble the full GPT-2 graph (embedding + 12 layers + final LayerNorm +
-/// lm_head) over the token ids in `{dir}/tokens_i32.bin`.
+/// lm_head) over the token ids in `{dir}/tokens_i32.bin`. The layer weights and
+/// the exp / rsqrt tables are always read from `models/gpt2/weights`.
 /// Returns `(x0_id, logits_id, tokens_id, argmax_id)`.
 pub fn build_gpt2(
     store: &mut Store,
@@ -330,7 +334,7 @@ pub fn build_gpt2(
         .iter()
         .map(|&v| to_i32(v) as u32)
         .collect();
-    build_gpt2_with_tokens(store, ops, dir, &tokens, m, shift)
+    build(store, ops, DEFAULT_DIR, dir, &tokens, m, shift)
 }
 
 /// [`build_gpt2`] with the token ids passed in instead of read from disk, so a
@@ -344,9 +348,23 @@ pub fn build_gpt2_with_tokens(
     m: usize,
     shift: u32,
 ) -> (usize, usize, usize, usize) {
+    build(store, ops, dir, dir, tokens, m, shift)
+}
+
+/// Layer weights and exp / rsqrt tables come from `layer_dir`, everything else
+/// from `dir`.
+fn build(
+    store: &mut Store,
+    ops: &mut Vec<Op>,
+    layer_dir: &str,
+    dir: &str,
+    tokens: &[u32],
+    m: usize,
+    shift: u32,
+) -> (usize, usize, usize, usize) {
     assert!(tokens.len() >= m, "need {m} tokens, got {}", tokens.len());
-    let exp_table = load_i32(&format!("{dir}/exp_table_i32.bin"));
-    let rsqrt_table = load_i32(&format!("{dir}/rsqrt_table_i32.bin"));
+    let exp_table = load_i32(&format!("{layer_dir}/exp_table_i32.bin"));
+    let rsqrt_table = load_i32(&format!("{layer_dir}/rsqrt_table_i32.bin"));
     let gelu_table = load_i32(&format!("{dir}/gelu_table_i32.bin"));
     let lnf_w = load_i32(&format!("{dir}/ln_f_w_i32.bin"));
     let lnf_b = load_i32(&format!("{dir}/ln_f_b_i32.bin"));
@@ -385,7 +403,7 @@ pub fn build_gpt2_with_tokens(
     let mut x_cur = x0;
     for layer in 0..LAYERS {
         x_cur = build_layer(
-            store, ops, dir, x_cur, layer, m, shift, exp_t, gelu_t, rsqrt_t, mask_t,
+            store, ops, layer_dir, x_cur, layer, m, shift, exp_t, gelu_t, rsqrt_t, mask_t,
         );
     }
 

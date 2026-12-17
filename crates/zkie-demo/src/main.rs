@@ -28,8 +28,9 @@ struct Args {
     /// Text for GPT-2 to continue.
     #[arg(long, default_value = "The sky is")]
     prompt: String,
-    /// Tokens proven: the prompt plus what is generated. A power of two from
-    /// 16 to 1024. Proving 16 takes ~25 GB of RAM, 512 takes ~45 GB.
+    /// Tokens proven: the prompt plus what is generated, 16 or 512. Proving 16
+    /// takes ~25 GB of RAM; 512 takes ~45 GB and generates token by token, so
+    /// it is slow.
     #[arg(long, default_value_t = 16, value_parser = parse_length)]
     length: usize,
     /// Verify the proof after writing it.
@@ -45,10 +46,12 @@ struct Args {
 
 fn parse_length(s: &str) -> Result<usize, String> {
     let n: usize = s.parse().map_err(|e| format!("{e}"))?;
-    if n.is_power_of_two() && (16..=1024).contains(&n) {
+    // The two lengths the GPT-2 prover is benchmarked at; the PCS is sized
+    // for at most 512.
+    if n == 16 || n == 512 {
         Ok(n)
     } else {
-        Err(format!("{n} is not a power of two between 16 and 1024"))
+        Err(format!("{n} is not supported, use 16 or 512"))
     }
 }
 
@@ -61,12 +64,19 @@ fn stage(n: usize, what: &str) {
     println!("[{n}/6] {what}");
 }
 
-fn progress(done: u64, total: Option<u64>) {
-    const MIB: f64 = 1024.0 * 1024.0;
-    let done_mib = done as f64 / MIB;
-    match total {
-        Some(t) => eprint!("\r      {done_mib:.1} / {:.1} MiB", t as f64 / MIB),
-        None => eprint!("\r      {done_mib:.1} MiB"),
+/// A download progress line that redraws once per MiB, not once per read.
+fn progress() -> impl FnMut(u64, Option<u64>) {
+    const MIB: u64 = 1024 * 1024;
+    let mut last = u64::MAX;
+    move |done, total| {
+        if done / MIB == last && Some(done) != total {
+            return;
+        }
+        last = done / MIB;
+        match total {
+            Some(t) => eprint!("\r      {} / {} MiB", done / MIB, t / MIB),
+            None => eprint!("\r      {} MiB", done / MIB),
+        }
     }
 }
 
@@ -91,7 +101,7 @@ fn run(args: Args) -> Result<(), Box<dyn std::error::Error>> {
     let gpt2_dir = cache.join("gpt2");
 
     stage(1, "fetch GPT-2 weights");
-    let safetensors = fetch(&GPT2_SAFETENSORS, &gpt2_dir, progress)?;
+    let safetensors = fetch(&GPT2_SAFETENSORS, &gpt2_dir, progress())?;
     eprintln!();
     println!("      {} (sha256 ok)", safetensors.display());
 
@@ -116,13 +126,17 @@ fn run(args: Args) -> Result<(), Box<dyn std::error::Error>> {
 
     stage(4, "generate (fixed-point forward, greedy)");
     print!("      {}", args.prompt);
+    // A multi-byte character can span tokens: print only once bytes are UTF-8.
+    let mut pending = Vec::new();
     let tokens = gpt2::generate(weights, &prompt, args.length, |t| {
-        print!(
-            "{}",
-            String::from_utf8_lossy(&bpe.decode_bytes(&[t]).unwrap_or_default())
-        );
-        let _ = std::io::stdout().flush();
+        pending.extend(bpe.decode_bytes(&[t]).unwrap_or_default());
+        if let Ok(text) = std::str::from_utf8(&pending) {
+            print!("{text}");
+            pending.clear();
+            let _ = std::io::stdout().flush();
+        }
     });
+    print!("{}", String::from_utf8_lossy(&pending));
     println!();
 
     stage(5, "commit weights and prove");
@@ -176,11 +190,12 @@ mod tests {
     use super::*;
 
     #[test]
-    fn length_must_be_a_power_of_two_in_range() {
+    fn length_is_16_or_512() {
         assert_eq!(parse_length("16"), Ok(16));
         assert_eq!(parse_length("512"), Ok(512));
         assert!(parse_length("8").is_err());
         assert!(parse_length("24").is_err());
+        assert!(parse_length("1024").is_err());
         assert!(parse_length("2048").is_err());
         assert!(parse_length("x").is_err());
     }

@@ -127,10 +127,13 @@ impl SafeTensors {
             });
         }
         let [begin, end] = info.data_offsets;
+        let want = shape.iter().try_fold(4usize, |n, &d| n.checked_mul(d));
         let bytes = self
-            .mmap
-            .get(self.data_start + begin..self.data_start + end)
-            .filter(|b| b.len() == shape.iter().product::<usize>() * 4)
+            .data_start
+            .checked_add(begin)
+            .zip(self.data_start.checked_add(end))
+            .and_then(|(b, e)| self.mmap.get(b..e))
+            .filter(|b| Some(b.len()) == want)
             .ok_or_else(|| ConvertError::BadHeader(format!("{name}: bad data_offsets")))?;
         Ok(bytes
             .chunks_exact(4)
@@ -186,6 +189,21 @@ fn write_cols(
     let rows = m.len() / cols;
     write_matrix(path, rows_pad, cols_pad, |r, c| {
         (r < rows && c < width).then(|| m[r * cols + c0 + c])
+    })
+}
+
+/// The transpose of a row-major `[rows, cols]` matrix, zero-padded to
+/// `[cols_pad, rows_pad]`.
+fn write_transposed(
+    path: &Path,
+    m: &[f32],
+    cols: usize,
+    cols_pad: usize,
+    rows_pad: usize,
+) -> Result<(), ConvertError> {
+    let rows = m.len() / cols;
+    write_matrix(path, cols_pad, rows_pad, |r, c| {
+        (r < cols && c < rows).then(|| m[c * cols + r])
     })
 }
 
@@ -258,9 +276,7 @@ fn write_weights(st: &SafeTensors, dir: &Path) -> Result<(), ConvertError> {
 
     // lm_head is wte transposed to [hidden, vocab]; the token embedding reuses it.
     let wte = st.f32("wte.weight", &[VOCAB, H])?;
-    write_matrix(&dir.join("lm_head_w_i32.bin"), H_PAD, VOCAB_PAD, |r, c| {
-        (r < H && c < VOCAB).then(|| wte[c * H + r])
-    })?;
+    write_transposed(&dir.join("lm_head_w_i32.bin"), &wte, H, H_PAD, VOCAB_PAD)?;
     // Every position, so any sequence length up to the context fits.
     let wpe = st.f32("wpe.weight", &[N_CTX, H])?;
     write_cols(&dir.join("pos_emb_i32.bin"), &wpe, H, 0, H, N_CTX, H_PAD)
@@ -331,6 +347,56 @@ mod tests {
         // Variance 1.0 at 2^32 scale -> rstd 1.0 at 2^16.
         let i = zkie_ops::compose::rsqrt_index(1 << 32) as usize;
         assert_eq!(table[i], 65536);
+        // Both edges of every tier; golden values from extract_rsqrt_piecewise.py.
+        let fine = 1 << 20;
+        let coarse = fine + (1 << 22);
+        assert_eq!(table[1], 8320722);
+        assert_eq!(table[fine - 1], 8192);
+        assert_eq!(table[fine], 8192);
+        assert_eq!(table[coarse - 1], 256);
+        assert_eq!(table[coarse], 256);
+        assert_eq!(table[coarse + (1 << 21) - 1], 23);
+    }
+
+    #[test]
+    fn gelu_table_matches_the_python_generator() {
+        let table: Vec<i32> = gelu_table().collect();
+        assert_eq!(table.len(), 1 << 24);
+        let at = |x: i64| table[((1 << 23) + x) as usize];
+        assert_eq!(at(0), 0);
+        assert_eq!(at(65536), 55128); // gelu(1.0) at 2^16
+        assert_eq!(at(-65536), -10408); // gelu(-1.0)
+        assert_eq!(table[0], 0);
+        assert_eq!(*table.last().unwrap(), 8388607);
+    }
+
+    fn read_i32(path: &Path) -> Vec<i32> {
+        fs::read(path)
+            .unwrap()
+            .chunks_exact(4)
+            .map(|c| i32::from_le_bytes([c[0], c[1], c[2], c[3]]))
+            .collect()
+    }
+
+    #[test]
+    fn write_transposed_flips_and_zero_pads() {
+        // [2, 3] -> [3, 2], padded to [4, 4].
+        let m = [1.0, 2.0, 3.0, 4.0, 5.0, 6.0].map(|v| v / SCALE as f32);
+        let path = tmp("t.bin");
+        write_transposed(&path, &m, 3, 4, 4).unwrap();
+        assert_eq!(
+            read_i32(&path),
+            vec![1, 4, 0, 0, 2, 5, 0, 0, 3, 6, 0, 0, 0, 0, 0, 0]
+        );
+    }
+
+    #[test]
+    fn write_cols_slices_and_zero_pads() {
+        // [2, 3] matrix, take columns 1..3 into a [3, 4] padded block.
+        let m = [1.0, 2.0, 3.0, 4.0, 5.0, 6.0].map(|v| v / SCALE as f32);
+        let path = tmp("cols.bin");
+        write_cols(&path, &m, 3, 1, 2, 3, 4).unwrap();
+        assert_eq!(read_i32(&path), vec![2, 3, 0, 0, 5, 6, 0, 0, 0, 0, 0, 0]);
     }
 
     #[test]

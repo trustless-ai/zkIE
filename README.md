@@ -128,7 +128,10 @@ The first run downloads GPT-2 from Hugging Face (pinned commit and sha256) into
 `~/.cache/zkie` and converts it to fixed point; no Python needed. It then
 generates text greedily with the same fixed-point forward the proof covers,
 proves it, writes `proof.bin` and verifies it. `--length` is the number of
-tokens proven (prompt plus generated). Proving 16 needs ~25 GB of RAM.
+tokens proven (prompt plus generated), 16 or 512. Proving 16 needs ~25 GB of
+RAM and ~6 GB of scratch disk for the weight commitment. Like `bench_committed`,
+the boundary commitments use WHIR testing parameters and the verify step reuses
+the prover's public tables, so treat it as a demo, not a production verifier.
 
 ### With a real model
 

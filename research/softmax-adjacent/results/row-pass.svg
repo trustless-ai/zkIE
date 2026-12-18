@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380"><rect width="100%" height="100%" fill="white"/><text x="70" y="25" font-family="sans-serif">1024-token: fraction of rows with all |A-B| ≤ 1</text><path d="M70 60 V300 H700" fill="none" stroke="black"/>
+<text x="30" y="304">0.00</text><path d="M70 300 H700" stroke="#ddd"/>
+<text x="30" y="244.0">0.25</text><path d="M70 240.0 H700" stroke="#ddd"/>
+<text x="30" y="184.0">0.50</text><path d="M70 180.0 H700" stroke="#ddd"/>
+<text x="30" y="124.0">0.75</text><path d="M70 120.0 H700" stroke="#ddd"/>
+<text x="30" y="64">1.00</text><path d="M70 60 H700" stroke="#ddd"/>
+<text x="64" y="320">12</text>
+<text x="126" y="320">14</text>
+<text x="188" y="320">16</text>
+<text x="250" y="320">18</text>
+<text x="312" y="320">20</text>
+<text x="374" y="320">22</text>
+<text x="436" y="320">24</text>
+<text x="498" y="320">26</text>
+<text x="560" y="320">28</text>
+<text x="622" y="320">30</text>
+<text x="684" y="320">32</text>
+<polyline points="70,60.00 101,60.00 132,60.00 163,60.00 194,60.00 225,60.00 256,60.00 287,60.00 318,60.00 349,60.00 380,60.00 411,61.46 442,70.45 473,86.88 504,102.59 535,124.52 566,158.22 597,211.75 628,268.10 659,289.75 690,298.54" fill="none" stroke="#176b87" stroke-width="2"/><text x="100" y="360" fill="#176b87">prior</text>
+<polyline points="70,60.00 101,60.00 132,60.00 163,60.00 194,60.00 225,60.00 256,60.00 287,60.00 318,60.00 349,60.00 380,60.00 411,61.47 442,70.50 473,86.29 504,102.56 535,123.62 566,156.04 597,211.08 628,267.57 659,289.48 690,298.38" fill="none" stroke="#d95b29" stroke-width="2"/><text x="340" y="360" fill="#d95b29">holdout</text>
+<text x="70" y="340">output fraction bits</text></svg>

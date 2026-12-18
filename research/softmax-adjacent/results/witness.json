@@ -1,0 +1,21 @@
+{
+  "case": "random_0_1024",
+  "layer": 1,
+  "head": 10,
+  "row": 959,
+  "bits": 22,
+  "channel": 27,
+  "plus_index": 910,
+  "minus_index": 128,
+  "plus_center": 877,
+  "minus_center": 26,
+  "plus_V": 2.25039005279541,
+  "minus_V": -5.026089668273926,
+  "attn_change": 1.734847955958685e-06,
+  "center_sum": 4194304,
+  "witness_sum": 4194304,
+  "provenance": "analytical alternative on offline reconstructed center; not original Hint",
+  "row_max_l1_integer": 960,
+  "norm_attention_upper": 0.0011503806308610365,
+  "row_center_error_bound": 0.0002288818359375
+}

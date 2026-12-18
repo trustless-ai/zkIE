@@ -1,0 +1,13 @@
+{
+  "frozen_sha256": "853b15ce3ccb82be37322010d7cbadbd483023a93d49189aebf11f6156ff0419",
+  "calibration_manifest_sha256": "2df76afb10177ba5afcd4e7ed82d2cbd6824057f3979d71b8a4faad417922b1c",
+  "validation_manifest_sha256": "3cbafded9791b2b1f4aa7a1b37601565c6c37cf172f2723456cde854b6a849cd",
+  "configuration_count": 55,
+  "rounding": "nearest ties to even",
+  "original_mask": "separate causal triangular boolean, no valid entry discarded",
+  "softmax": "C=logsumexp(quantized X), RNE C; Exp evaluated numerically on quantized LUT input; rounded LUT output and output",
+  "goldilocks": "numeric estimate only; no cryptographic proof",
+  "attention": "offline float64 (candidate probability - same-forward native probability) @ same-forward V",
+  "table": "Exp on quantized input emulates table; no table constructed in this sweep; out-of-domain counted but direct exp used for numerical diagnostics",
+  "validation": "new seed 97831 and new text, no exact sequence overlaps with prior entire dataset"
+}

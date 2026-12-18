@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="715">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="25" font-family="sans-serif" font-size="18">Calibration: maximum lossless fractional bits by layer</text>
+<text x="4" y="64" font-family="monospace" font-size="10">attn.c_attn.input</text>
+<rect x="370" y="53" width="156" height="8" fill="#277da1"/><text x="531" y="60" font-size="9">52</text>
+<rect x="370" y="64" width="144" height="8" fill="#f8961e"/><text x="519" y="71" font-size="9">48</text>
+<text x="4" y="89" font-family="monospace" font-size="10">attn.c_attn.k</text>
+<rect x="370" y="78" width="102" height="8" fill="#277da1"/><text x="477" y="85" font-size="9">34</text>
+<rect x="370" y="89" width="105" height="8" fill="#f8961e"/><text x="480" y="96" font-size="9">35</text>
+<text x="4" y="114" font-family="monospace" font-size="10">attn.c_attn.output</text>
+<rect x="370" y="103" width="111" height="8" fill="#277da1"/><text x="486" y="110" font-size="9">37</text>
+<rect x="370" y="114" width="105" height="8" fill="#f8961e"/><text x="480" y="121" font-size="9">35</text>
+<text x="4" y="139" font-family="monospace" font-size="10">attn.c_attn.q</text>
+<rect x="370" y="128" width="105" height="8" fill="#277da1"/><text x="480" y="135" font-size="9">35</text>
+<rect x="370" y="139" width="105" height="8" fill="#f8961e"/><text x="480" y="146" font-size="9">35</text>
+<text x="4" y="164" font-family="monospace" font-size="10">attn.c_attn.v</text>
+<rect x="370" y="153" width="111" height="8" fill="#277da1"/><text x="486" y="160" font-size="9">37</text>
+<rect x="370" y="164" width="105" height="8" fill="#f8961e"/><text x="480" y="171" font-size="9">35</text>
+<text x="4" y="189" font-family="monospace" font-size="10">attn.c_proj.input</text>
+<rect x="370" y="178" width="144" height="8" fill="#277da1"/><text x="519" y="185" font-size="9">48</text>
+<rect x="370" y="189" width="144" height="8" fill="#f8961e"/><text x="519" y="196" font-size="9">48</text>
+<text x="4" y="214" font-family="monospace" font-size="10">attn.c_proj.output</text>
+<rect x="370" y="203" width="108" height="8" fill="#277da1"/><text x="483" y="210" font-size="9">36</text>
+<rect x="370" y="214" width="105" height="8" fill="#f8961e"/><text x="480" y="221" font-size="9">35</text>
+<text x="4" y="239" font-family="monospace" font-size="10">attn.input</text>
+<rect x="370" y="228" width="156" height="8" fill="#277da1"/><text x="531" y="235" font-size="9">52</text>
+<rect x="370" y="239" width="144" height="8" fill="#f8961e"/><text x="519" y="246" font-size="9">48</text>
+<text x="4" y="264" font-family="monospace" font-size="10">attn.output</text>
+<rect x="370" y="253" width="108" height="8" fill="#277da1"/><text x="483" y="260" font-size="9">36</text>
+<rect x="370" y="264" width="105" height="8" fill="#f8961e"/><text x="480" y="271" font-size="9">35</text>
+<text x="4" y="289" font-family="monospace" font-size="10">block.input</text>
+<rect x="370" y="278" width="117" height="8" fill="#277da1"/><text x="492" y="285" font-size="9">39</text>
+<rect x="370" y="289" width="96" height="8" fill="#f8961e"/><text x="471" y="296" font-size="9">32</text>
+<text x="4" y="314" font-family="monospace" font-size="10">block.output</text>
+<rect x="370" y="303" width="96" height="8" fill="#277da1"/><text x="471" y="310" font-size="9">32</text>
+<rect x="370" y="314" width="90" height="8" fill="#f8961e"/><text x="465" y="321" font-size="9">30</text>
+<text x="4" y="339" font-family="monospace" font-size="10">ln1.input</text>
+<rect x="370" y="328" width="117" height="8" fill="#277da1"/><text x="492" y="335" font-size="9">39</text>
+<rect x="370" y="339" width="96" height="8" fill="#f8961e"/><text x="471" y="346" font-size="9">32</text>
+<text x="4" y="364" font-family="monospace" font-size="10">ln1.output</text>
+<rect x="370" y="353" width="156" height="8" fill="#277da1"/><text x="531" y="360" font-size="9">52</text>
+<rect x="370" y="364" width="144" height="8" fill="#f8961e"/><text x="519" y="371" font-size="9">48</text>
+<text x="4" y="389" font-family="monospace" font-size="10">ln2.input</text>
+<rect x="370" y="378" width="108" height="8" fill="#277da1"/><text x="483" y="385" font-size="9">36</text>
+<rect x="370" y="389" width="93" height="8" fill="#f8961e"/><text x="468" y="396" font-size="9">31</text>
+<text x="4" y="414" font-family="monospace" font-size="10">ln2.output</text>
+<rect x="370" y="403" width="147" height="8" fill="#277da1"/><text x="522" y="410" font-size="9">49</text>
+<rect x="370" y="414" width="150" height="8" fill="#f8961e"/><text x="525" y="421" font-size="9">50</text>
+<text x="4" y="439" font-family="monospace" font-size="10">mlp.act.input</text>
+<rect x="370" y="428" width="108" height="8" fill="#277da1"/><text x="483" y="435" font-size="9">36</text>
+<rect x="370" y="439" width="105" height="8" fill="#f8961e"/><text x="480" y="446" font-size="9">35</text>
+<text x="4" y="464" font-family="monospace" font-size="10">mlp.act.output</text>
+<rect x="370" y="453" width="141" height="8" fill="#277da1"/><text x="516" y="460" font-size="9">47</text>
+<rect x="370" y="464" width="144" height="8" fill="#f8961e"/><text x="519" y="471" font-size="9">48</text>
+<text x="4" y="489" font-family="monospace" font-size="10">mlp.c_fc.input</text>
+<rect x="370" y="478" width="147" height="8" fill="#277da1"/><text x="522" y="485" font-size="9">49</text>
+<rect x="370" y="489" width="150" height="8" fill="#f8961e"/><text x="525" y="496" font-size="9">50</text>
+<text x="4" y="514" font-family="monospace" font-size="10">mlp.c_fc.output</text>
+<rect x="370" y="503" width="108" height="8" fill="#277da1"/><text x="483" y="510" font-size="9">36</text>
+<rect x="370" y="514" width="105" height="8" fill="#f8961e"/><text x="480" y="521" font-size="9">35</text>
+<text x="4" y="539" font-family="monospace" font-size="10">mlp.c_proj.input</text>
+<rect x="370" y="528" width="141" height="8" fill="#277da1"/><text x="516" y="535" font-size="9">47</text>
+<rect x="370" y="539" width="144" height="8" fill="#f8961e"/><text x="519" y="546" font-size="9">48</text>
+<text x="4" y="564" font-family="monospace" font-size="10">mlp.c_proj.output</text>
+<rect x="370" y="553" width="96" height="8" fill="#277da1"/><text x="471" y="560" font-size="9">32</text>
+<rect x="370" y="564" width="102" height="8" fill="#f8961e"/><text x="477" y="571" font-size="9">34</text>
+<text x="4" y="589" font-family="monospace" font-size="10">mlp.input</text>
+<rect x="370" y="578" width="147" height="8" fill="#277da1"/><text x="522" y="585" font-size="9">49</text>
+<rect x="370" y="589" width="150" height="8" fill="#f8961e"/><text x="525" y="596" font-size="9">50</text>
+<text x="4" y="614" font-family="monospace" font-size="10">mlp.output</text>
+<rect x="370" y="603" width="96" height="8" fill="#277da1"/><text x="471" y="610" font-size="9">32</text>
+<rect x="370" y="614" width="102" height="8" fill="#f8961e"/><text x="477" y="621" font-size="9">34</text>
+<text x="4" y="639" font-family="monospace" font-size="10">softmax.input.valid</text>
+<rect x="370" y="628" width="123" height="8" fill="#277da1"/><text x="498" y="635" font-size="9">41</text>
+<rect x="370" y="639" width="138" height="8" fill="#f8961e"/><text x="513" y="646" font-size="9">46</text>
+<text x="4" y="664" font-family="monospace" font-size="10">softmax.output</text>
+<rect x="370" y="653" width="312" height="8" fill="#277da1"/><text x="687" y="660" font-size="9">104</text>
+<rect x="370" y="664" width="186" height="8" fill="#f8961e"/><text x="561" y="671" font-size="9">62</text>
+<text x="740" y="25" font-size="12" fill="#277da1">blue Layer 0</text><text x="840" y="25" font-size="12" fill="#f8961e">orange Layer 1</text></svg>

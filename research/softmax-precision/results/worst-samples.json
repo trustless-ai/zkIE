@@ -1,0 +1,3302 @@
+{
+  "calibration|0|x_4": {
+    "case": "random_6_256",
+    "head": 10,
+    "coordinate": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "input": 2.907198667526245,
+    "required_input_bits": 22,
+    "native_probability": 0.49292299151420593,
+    "output": 0.5078368241038334,
+    "abs_error": 0.014913832589627418
+  },
+  "calibration|0|x_8": {
+    "case": "random_3_8",
+    "head": 10,
+    "coordinate": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "input": 3.0138039588928223,
+    "required_input_bits": 21,
+    "native_probability": 0.5146808624267578,
+    "output": 0.5156199157227093,
+    "abs_error": 0.000939053295951453
+  },
+  "calibration|0|x_12": {
+    "case": "random_6_256",
+    "head": 4,
+    "coordinate": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "input": 1.234255313873291,
+    "required_input_bits": 21,
+    "native_probability": 0.5729630589485168,
+    "output": 0.5730214696541225,
+    "abs_error": 5.8410705605638213e-05
+  },
+  "calibration|0|x_16": {
+    "case": "random_6_64",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "input": -1.7017288208007812,
+    "required_input_bits": 17,
+    "native_probability": 0.4882682263851166,
+    "output": 0.48827195749436214,
+    "abs_error": 3.7311092455638573e-06
+  },
+  "calibration|0|x_24": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962710347289,
+    "abs_error": 2.502474671928212e-07
+  },
+  "calibration|0|x_27": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962710465523,
+    "abs_error": 2.5023564376169816e-07
+  },
+  "calibration|0|x_30": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962710465523,
+    "abs_error": 2.5023564376169816e-07
+  },
+  "calibration|0|x_33": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962710465523,
+    "abs_error": 2.5023564376169816e-07
+  },
+  "calibration|0|x_46": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962710465523,
+    "abs_error": 2.5023564376169816e-07
+  },
+  "calibration|0|c_4": {
+    "case": "random_7_256",
+    "head": 5,
+    "coordinate": [
+      0,
+      0,
+      151,
+      151
+    ],
+    "input": 20.906192779541016,
+    "required_input_bits": 18,
+    "native_probability": 0.9999699592590332,
+    "output": 1.0316843723567217,
+    "abs_error": 0.03171441309768852
+  },
+  "calibration|0|c_8": {
+    "case": "random_5_64",
+    "head": 7,
+    "coordinate": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "input": -0.8027344346046448,
+    "required_input_bits": 24,
+    "native_probability": 1.0,
+    "output": 1.0019549738699425,
+    "abs_error": 0.001954973869942478
+  },
+  "calibration|0|c_12": {
+    "case": "random_3_256",
+    "head": 5,
+    "coordinate": [
+      0,
+      0,
+      29,
+      29
+    ],
+    "input": 18.8094482421875,
+    "required_input_bits": 13,
+    "native_probability": 0.9997560381889343,
+    "output": 0.9998779371380806,
+    "abs_error": 0.00012189894914627075
+  },
+  "calibration|0|c_16": {
+    "case": "random_1_256",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      84,
+      84
+    ],
+    "input": 14.703230857849121,
+    "required_input_bits": 20,
+    "native_probability": 0.9994574189186096,
+    "output": 0.9994651318011165,
+    "abs_error": 7.712882506893948e-06
+  },
+  "calibration|0|c_24": {
+    "case": "random_6_256",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      158,
+      158
+    ],
+    "input": 15.735323905944824,
+    "required_input_bits": 20,
+    "native_probability": 0.9889905452728271,
+    "output": 0.9889907982824298,
+    "abs_error": 2.530096026021056e-07
+  },
+  "calibration|0|c_27": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962721952441,
+    "abs_error": 2.4908695195335895e-07
+  },
+  "calibration|0|c_30": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962712675595,
+    "abs_error": 2.5001463654916734e-07
+  },
+  "calibration|0|c_33": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962710365478,
+    "abs_error": 2.5024564820341766e-07
+  },
+  "calibration|0|c_46": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962710465523,
+    "abs_error": 2.5023564376169816e-07
+  },
+  "calibration|0|lut_in_4": {
+    "case": "random_6_128",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      82,
+      82
+    ],
+    "input": 9.471980094909668,
+    "required_input_bits": 20,
+    "native_probability": 0.9692369103431702,
+    "output": 1.0,
+    "abs_error": 0.030763089656829834
+  },
+  "calibration|0|lut_in_8": {
+    "case": "random_7_128",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      99,
+      99
+    ],
+    "input": 13.967613220214844,
+    "required_input_bits": 17,
+    "native_probability": 0.998049259185791,
+    "output": 1.0,
+    "abs_error": 0.0019507408142089844
+  },
+  "calibration|0|lut_in_12": {
+    "case": "random_1_256",
+    "head": 5,
+    "coordinate": [
+      0,
+      0,
+      98,
+      98
+    ],
+    "input": 17.442049026489258,
+    "required_input_bits": 19,
+    "native_probability": 0.9996339082717896,
+    "output": 0.9997558891745939,
+    "abs_error": 0.00012198090280435281
+  },
+  "calibration|0|lut_in_16": {
+    "case": "random_0_256",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      19,
+      19
+    ],
+    "input": 8.261701583862305,
+    "required_input_bits": 19,
+    "native_probability": 0.9935134053230286,
+    "output": 0.993505676935456,
+    "abs_error": 7.728387572569773e-06
+  },
+  "calibration|0|lut_in_24": {
+    "case": "random_6_256",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      158,
+      158
+    ],
+    "input": 15.735323905944824,
+    "required_input_bits": 20,
+    "native_probability": 0.9889905452728271,
+    "output": 0.9889907982824298,
+    "abs_error": 2.530096026021056e-07
+  },
+  "calibration|0|lut_in_27": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962721952441,
+    "abs_error": 2.4908695195335895e-07
+  },
+  "calibration|0|lut_in_30": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962712675595,
+    "abs_error": 2.5001463654916734e-07
+  },
+  "calibration|0|lut_in_33": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962710365478,
+    "abs_error": 2.5024564820341766e-07
+  },
+  "calibration|0|lut_in_46": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962710465523,
+    "abs_error": 2.5023564376169816e-07
+  },
+  "calibration|0|lut_out_4": {
+    "case": "random_6_256",
+    "head": 2,
+    "coordinate": [
+      0,
+      0,
+      21,
+      12
+    ],
+    "input": -2.3835954666137695,
+    "required_input_bits": 20,
+    "native_probability": 0.03124985657632351,
+    "output": 0.0,
+    "abs_error": 0.03124985657632351
+  },
+  "calibration|0|lut_out_8": {
+    "case": "random_0_256",
+    "head": 7,
+    "coordinate": [
+      0,
+      0,
+      101,
+      101
+    ],
+    "input": 1.4905927181243896,
+    "required_input_bits": 22,
+    "native_probability": 0.2285156100988388,
+    "output": 0.23046875,
+    "abs_error": 0.001953139901161194
+  },
+  "calibration|0|lut_out_12": {
+    "case": "random_3_64",
+    "head": 4,
+    "coordinate": [
+      0,
+      0,
+      30,
+      30
+    ],
+    "input": 5.176474571228027,
+    "required_input_bits": 20,
+    "native_probability": 0.9188233017921448,
+    "output": 0.918701171875,
+    "abs_error": 0.0001221299171447754
+  },
+  "calibration|0|lut_out_16": {
+    "case": "random_0_32",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      20,
+      20
+    ],
+    "input": 7.213623046875,
+    "required_input_bits": 12,
+    "native_probability": 0.9943925738334656,
+    "output": 0.994384765625,
+    "abs_error": 7.808208465576172e-06
+  },
+  "calibration|0|lut_out_24": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962828636169,
+    "abs_error": 2.384185791015625e-07
+  },
+  "calibration|0|lut_out_27": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962679624557,
+    "abs_error": 2.5331974029541016e-07
+  },
+  "calibration|0|lut_out_30": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962707564235,
+    "abs_error": 2.505257725715637e-07
+  },
+  "calibration|0|lut_out_33": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962709892541,
+    "abs_error": 2.5029294192790985e-07
+  },
+  "calibration|0|lut_out_46": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962710465523,
+    "abs_error": 2.5023564376169816e-07
+  },
+  "calibration|0|out_4": {
+    "case": "random_6_256",
+    "head": 2,
+    "coordinate": [
+      0,
+      0,
+      21,
+      12
+    ],
+    "input": -2.3835954666137695,
+    "required_input_bits": 20,
+    "native_probability": 0.03124985657632351,
+    "output": 0.0,
+    "abs_error": 0.03124985657632351
+  },
+  "calibration|0|out_8": {
+    "case": "random_0_256",
+    "head": 7,
+    "coordinate": [
+      0,
+      0,
+      101,
+      101
+    ],
+    "input": 1.4905927181243896,
+    "required_input_bits": 22,
+    "native_probability": 0.2285156100988388,
+    "output": 0.23046875,
+    "abs_error": 0.001953139901161194
+  },
+  "calibration|0|out_12": {
+    "case": "random_3_64",
+    "head": 4,
+    "coordinate": [
+      0,
+      0,
+      30,
+      30
+    ],
+    "input": 5.176474571228027,
+    "required_input_bits": 20,
+    "native_probability": 0.9188233017921448,
+    "output": 0.918701171875,
+    "abs_error": 0.0001221299171447754
+  },
+  "calibration|0|out_16": {
+    "case": "random_0_32",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      20,
+      20
+    ],
+    "input": 7.213623046875,
+    "required_input_bits": 12,
+    "native_probability": 0.9943925738334656,
+    "output": 0.994384765625,
+    "abs_error": 7.808208465576172e-06
+  },
+  "calibration|0|out_24": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962828636169,
+    "abs_error": 2.384185791015625e-07
+  },
+  "calibration|0|out_27": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962679624557,
+    "abs_error": 2.5331974029541016e-07
+  },
+  "calibration|0|out_30": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962707564235,
+    "abs_error": 2.505257725715637e-07
+  },
+  "calibration|0|out_33": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962709892541,
+    "abs_error": 2.5029294192790985e-07
+  },
+  "calibration|0|out_46": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962710465523,
+    "abs_error": 2.5023564376169816e-07
+  },
+  "calibration|0|all_4": {
+    "case": "text_1",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      40,
+      40
+    ],
+    "input": 7.712559700012207,
+    "required_input_bits": 20,
+    "native_probability": 0.8092345595359802,
+    "output": 0.75,
+    "abs_error": 0.059234559535980225
+  },
+  "calibration|0|all_8": {
+    "case": "random_1_128",
+    "head": 4,
+    "coordinate": [
+      0,
+      0,
+      111,
+      111
+    ],
+    "input": 10.505423545837402,
+    "required_input_bits": 20,
+    "native_probability": 0.8982961177825928,
+    "output": 0.89453125,
+    "abs_error": 0.0037648677825927734
+  },
+  "calibration|0|all_12": {
+    "case": "text_4",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      40,
+      40
+    ],
+    "input": 11.476938247680664,
+    "required_input_bits": 19,
+    "native_probability": 0.9653366208076477,
+    "output": 0.965576171875,
+    "abs_error": 0.00023955106735229492
+  },
+  "calibration|0|all_16": {
+    "case": "random_0_128",
+    "head": 5,
+    "coordinate": [
+      0,
+      0,
+      33,
+      33
+    ],
+    "input": 14.258025169372559,
+    "required_input_bits": 20,
+    "native_probability": 0.9932252764701843,
+    "output": 0.9932403564453125,
+    "abs_error": 1.5079975128173828e-05
+  },
+  "calibration|0|all_24": {
+    "case": "random_0_128",
+    "head": 4,
+    "coordinate": [
+      0,
+      0,
+      93,
+      93
+    ],
+    "input": 9.196931838989258,
+    "required_input_bits": 19,
+    "native_probability": 0.966022253036499,
+    "output": 0.9660224914550781,
+    "abs_error": 2.384185791015625e-07
+  },
+  "calibration|0|all_27": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962754130363,
+    "abs_error": 2.4586915969848633e-07
+  },
+  "calibration|0|all_30": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.995196271687746,
+    "abs_error": 2.4959444999694824e-07
+  },
+  "calibration|0|all_33": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962709892541,
+    "abs_error": 2.5029294192790985e-07
+  },
+  "calibration|0|all_46": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962710465523,
+    "abs_error": 2.5023564376169816e-07
+  },
+  "calibration|0|diagnostic_float64": {
+    "case": "random_0_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      71,
+      71
+    ],
+    "input": 9.15422534942627,
+    "required_input_bits": 20,
+    "native_probability": 0.995196521282196,
+    "output": 0.9951962710465644,
+    "abs_error": 2.502356316602672e-07
+  },
+  "calibration|1|x_4": {
+    "case": "text_5",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "input": 3.154923915863037,
+    "required_input_bits": 21,
+    "native_probability": 0.4682663083076477,
+    "output": 0.45326184801524505,
+    "abs_error": 0.015004460292402655
+  },
+  "calibration|1|x_8": {
+    "case": "random_6_256",
+    "head": 10,
+    "coordinate": [
+      0,
+      0,
+      2,
+      1
+    ],
+    "input": -0.6738450527191162,
+    "required_input_bits": 22,
+    "native_probability": 0.505482017993927,
+    "output": 0.504520076910012,
+    "abs_error": 0.0009619410839150078
+  },
+  "calibration|1|x_12": {
+    "case": "edge_1",
+    "head": 10,
+    "coordinate": [
+      0,
+      0,
+      2,
+      1
+    ],
+    "input": -0.31774988770484924,
+    "required_input_bits": 25,
+    "native_probability": 0.4962940812110901,
+    "output": 0.49623870090999844,
+    "abs_error": 5.538030109164538e-05
+  },
+  "calibration|1|x_16": {
+    "case": "random_2_256",
+    "head": 10,
+    "coordinate": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "input": -0.919273316860199,
+    "required_input_bits": 24,
+    "native_probability": 0.4838365614414215,
+    "output": 0.4838402012883307,
+    "abs_error": 3.6398469092091545e-06
+  },
+  "calibration|1|x_24": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922558318649,
+    "abs_error": 2.2253880160860717e-07
+  },
+  "calibration|1|x_27": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922558309554,
+    "abs_error": 2.2253971110330895e-07
+  },
+  "calibration|1|x_30": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922558300459,
+    "abs_error": 2.2254062059801072e-07
+  },
+  "calibration|1|x_33": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922558300459,
+    "abs_error": 2.2254062059801072e-07
+  },
+  "calibration|1|x_46": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922558300459,
+    "abs_error": 2.2254062059801072e-07
+  },
+  "calibration|1|c_4": {
+    "case": "text_1",
+    "head": 9,
+    "coordinate": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "input": -1.2188044786453247,
+    "required_input_bits": 23,
+    "native_probability": 1.0,
+    "output": 1.0316872010471343,
+    "abs_error": 0.031687201047134295
+  },
+  "calibration|1|c_8": {
+    "case": "random_7_1",
+    "head": 9,
+    "coordinate": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "input": -1.2128956317901611,
+    "required_input_bits": 22,
+    "native_probability": 1.0,
+    "output": 1.001950017024683,
+    "abs_error": 0.001950017024682893
+  },
+  "calibration|1|c_12": {
+    "case": "random_5_16",
+    "head": 6,
+    "coordinate": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "input": -0.07702639698982239,
+    "required_input_bits": 25,
+    "native_probability": 1.0,
+    "output": 1.0001220479571202,
+    "abs_error": 0.00012204795712023042
+  },
+  "calibration|1|c_16": {
+    "case": "random_1_8",
+    "head": 4,
+    "coordinate": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "input": 0.44870758056640625,
+    "required_input_bits": 17,
+    "native_probability": 1.0,
+    "output": 1.000007629423635,
+    "abs_error": 7.629423635080457e-06
+  },
+  "calibration|1|c_24": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922280468018,
+    "abs_error": 2.5032386474777013e-07
+  },
+  "calibration|1|c_27": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922574616794,
+    "abs_error": 2.2090898710303009e-07
+  },
+  "calibration|1|c_30": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922556226811,
+    "abs_error": 2.2274798539001495e-07
+  },
+  "calibration|1|c_33": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922558527833,
+    "abs_error": 2.225178832304664e-07
+  },
+  "calibration|1|c_46": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922558300459,
+    "abs_error": 2.2254062059801072e-07
+  },
+  "calibration|1|lut_in_4": {
+    "case": "random_2_2",
+    "head": 2,
+    "coordinate": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "input": -1.2158105373382568,
+    "required_input_bits": 22,
+    "native_probability": 0.9692701697349548,
+    "output": 1.0,
+    "abs_error": 0.030729830265045166
+  },
+  "calibration|1|lut_in_8": {
+    "case": "random_7_16",
+    "head": 5,
+    "coordinate": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "input": 2.845339298248291,
+    "required_input_bits": 21,
+    "native_probability": 0.9864181876182556,
+    "output": 0.9844964370049638,
+    "abs_error": 0.001921750613291806
+  },
+  "calibration|1|lut_in_12": {
+    "case": "random_4_256",
+    "head": 2,
+    "coordinate": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "input": -0.8660085797309875,
+    "required_input_bits": 24,
+    "native_probability": 0.9831757545471191,
+    "output": 0.9832953923369132,
+    "abs_error": 0.00011963778979406925
+  },
+  "calibration|1|lut_in_16": {
+    "case": "random_7_32",
+    "head": 10,
+    "coordinate": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "input": -0.25183233618736267,
+    "required_input_bits": 25,
+    "native_probability": 0.9995193481445312,
+    "output": 0.9995118379401902,
+    "abs_error": 7.510204341087956e-06
+  },
+  "calibration|1|lut_in_24": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922280468018,
+    "abs_error": 2.5032386474777013e-07
+  },
+  "calibration|1|lut_in_27": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922574616794,
+    "abs_error": 2.2090898710303009e-07
+  },
+  "calibration|1|lut_in_30": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922556226811,
+    "abs_error": 2.2274798539001495e-07
+  },
+  "calibration|1|lut_in_33": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922558527833,
+    "abs_error": 2.225178832304664e-07
+  },
+  "calibration|1|lut_in_46": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922558300459,
+    "abs_error": 2.2254062059801072e-07
+  },
+  "calibration|1|lut_out_4": {
+    "case": "random_0_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      246,
+      246
+    ],
+    "input": 6.882859230041504,
+    "required_input_bits": 20,
+    "native_probability": 0.96875,
+    "output": 1.0,
+    "abs_error": 0.03125
+  },
+  "calibration|1|lut_out_8": {
+    "case": "random_0_256",
+    "head": 2,
+    "coordinate": [
+      0,
+      0,
+      79,
+      32
+    ],
+    "input": -3.8593642711639404,
+    "required_input_bits": 22,
+    "native_probability": 0.0019531259313225746,
+    "output": 0.00390625,
+    "abs_error": 0.0019531240686774254
+  },
+  "calibration|1|lut_out_12": {
+    "case": "random_0_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      244,
+      244
+    ],
+    "input": 6.081793785095215,
+    "required_input_bits": 20,
+    "native_probability": 0.8968505263328552,
+    "output": 0.89697265625,
+    "abs_error": 0.0001221299171447754
+  },
+  "calibration|1|lut_out_16": {
+    "case": "text_7",
+    "head": 8,
+    "coordinate": [
+      0,
+      0,
+      6,
+      0
+    ],
+    "input": -0.04850053787231445,
+    "required_input_bits": 21,
+    "native_probability": 0.5130234360694885,
+    "output": 0.5130157470703125,
+    "abs_error": 7.68899917602539e-06
+  },
+  "calibration|1|lut_out_24": {
+    "case": "random_1_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      137,
+      137
+    ],
+    "input": 6.37526798248291,
+    "required_input_bits": 20,
+    "native_probability": 0.9459642767906189,
+    "output": 0.945964515209198,
+    "abs_error": 2.384185791015625e-07
+  },
+  "calibration|1|lut_out_27": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922548532486,
+    "abs_error": 2.2351741790771484e-07
+  },
+  "calibration|1|lut_out_30": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922557845712,
+    "abs_error": 2.2258609533309937e-07
+  },
+  "calibration|1|lut_out_33": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922557845712,
+    "abs_error": 2.2258609533309937e-07
+  },
+  "calibration|1|lut_out_46": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922558300459,
+    "abs_error": 2.2254062059801072e-07
+  },
+  "calibration|1|out_4": {
+    "case": "random_0_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      246,
+      246
+    ],
+    "input": 6.882859230041504,
+    "required_input_bits": 20,
+    "native_probability": 0.96875,
+    "output": 1.0,
+    "abs_error": 0.03125
+  },
+  "calibration|1|out_8": {
+    "case": "random_0_256",
+    "head": 2,
+    "coordinate": [
+      0,
+      0,
+      79,
+      32
+    ],
+    "input": -3.8593642711639404,
+    "required_input_bits": 22,
+    "native_probability": 0.0019531259313225746,
+    "output": 0.00390625,
+    "abs_error": 0.0019531240686774254
+  },
+  "calibration|1|out_12": {
+    "case": "random_0_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      244,
+      244
+    ],
+    "input": 6.081793785095215,
+    "required_input_bits": 20,
+    "native_probability": 0.8968505263328552,
+    "output": 0.89697265625,
+    "abs_error": 0.0001221299171447754
+  },
+  "calibration|1|out_16": {
+    "case": "text_7",
+    "head": 8,
+    "coordinate": [
+      0,
+      0,
+      6,
+      0
+    ],
+    "input": -0.04850053787231445,
+    "required_input_bits": 21,
+    "native_probability": 0.5130234360694885,
+    "output": 0.5130157470703125,
+    "abs_error": 7.68899917602539e-06
+  },
+  "calibration|1|out_24": {
+    "case": "random_1_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      137,
+      137
+    ],
+    "input": 6.37526798248291,
+    "required_input_bits": 20,
+    "native_probability": 0.9459642767906189,
+    "output": 0.945964515209198,
+    "abs_error": 2.384185791015625e-07
+  },
+  "calibration|1|out_27": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922548532486,
+    "abs_error": 2.2351741790771484e-07
+  },
+  "calibration|1|out_30": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922557845712,
+    "abs_error": 2.2258609533309937e-07
+  },
+  "calibration|1|out_33": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922557845712,
+    "abs_error": 2.2258609533309937e-07
+  },
+  "calibration|1|out_46": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922558300459,
+    "abs_error": 2.2254062059801072e-07
+  },
+  "calibration|1|all_4": {
+    "case": "random_1_256",
+    "head": 9,
+    "coordinate": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "input": 1.4035917520523071,
+    "required_input_bits": 23,
+    "native_probability": 0.8064035177230835,
+    "output": 0.75,
+    "abs_error": 0.056403517723083496
+  },
+  "calibration|1|all_8": {
+    "case": "random_4_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      127,
+      127
+    ],
+    "input": 5.939127445220947,
+    "required_input_bits": 21,
+    "native_probability": 0.9412642121315002,
+    "output": 0.9375,
+    "abs_error": 0.003764212131500244
+  },
+  "calibration|1|all_12": {
+    "case": "random_2_32",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      5,
+      5
+    ],
+    "input": 3.3071370124816895,
+    "required_input_bits": 21,
+    "native_probability": 0.9299394488334656,
+    "output": 0.93017578125,
+    "abs_error": 0.00023633241653442383
+  },
+  "calibration|1|all_16": {
+    "case": "random_2_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      154,
+      154
+    ],
+    "input": 5.56685733795166,
+    "required_input_bits": 20,
+    "native_probability": 0.9382021427154541,
+    "output": 0.9382171630859375,
+    "abs_error": 1.5020370483398438e-05
+  },
+  "calibration|1|all_24": {
+    "case": "random_0_64",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      50,
+      50
+    ],
+    "input": 2.3401970863342285,
+    "required_input_bits": 21,
+    "native_probability": 0.8992889523506165,
+    "output": 0.8992891907691956,
+    "abs_error": 2.384185791015625e-07
+  },
+  "calibration|1|all_27": {
+    "case": "random_1_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      137,
+      137
+    ],
+    "input": 6.37526798248291,
+    "required_input_bits": 20,
+    "native_probability": 0.9459642767906189,
+    "output": 0.9459645003080368,
+    "abs_error": 2.2351741790771484e-07
+  },
+  "calibration|1|all_30": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922557845712,
+    "abs_error": 2.2258609533309937e-07
+  },
+  "calibration|1|all_33": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922559009865,
+    "abs_error": 2.2246968001127243e-07
+  },
+  "calibration|1|all_46": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922558306143,
+    "abs_error": 2.225400521638221e-07
+  },
+  "calibration|1|diagnostic_float64": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      228,
+      228
+    ],
+    "input": 8.439546585083008,
+    "required_input_bits": 19,
+    "native_probability": 0.9869924783706665,
+    "output": 0.9869922558306232,
+    "abs_error": 2.2254004328203791e-07
+  },
+  "validation|0|x_4": {
+    "case": "text_4",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      45,
+      40
+    ],
+    "input": 10.72059440612793,
+    "required_input_bits": 19,
+    "native_probability": 0.46847742795944214,
+    "output": 0.483577882660029,
+    "abs_error": 0.015100454700586852
+  },
+  "validation|0|x_8": {
+    "case": "text_3",
+    "head": 8,
+    "coordinate": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "input": -1.4121520519256592,
+    "required_input_bits": 22,
+    "native_probability": 0.47071531414985657,
+    "output": 0.46976350170916703,
+    "abs_error": 0.0009518124406895367
+  },
+  "validation|0|x_12": {
+    "case": "text_3",
+    "head": 5,
+    "coordinate": [
+      0,
+      0,
+      14,
+      10
+    ],
+    "input": 12.458601951599121,
+    "required_input_bits": 20,
+    "native_probability": 0.5424861907958984,
+    "output": 0.5424306743943816,
+    "abs_error": 5.551640151679749e-05
+  },
+  "validation|0|x_16": {
+    "case": "random_1_16",
+    "head": 10,
+    "coordinate": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "input": 2.9894330501556396,
+    "required_input_bits": 22,
+    "native_probability": 0.44618910551071167,
+    "output": 0.4461855092904443,
+    "abs_error": 3.5962202673545107e-06
+  },
+  "validation|0|x_24": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975827054,
+    "abs_error": 2.5866211217362434e-07
+  },
+  "validation|0|x_27": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975817959,
+    "abs_error": 2.5866120267892256e-07
+  },
+  "validation|0|x_30": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975817959,
+    "abs_error": 2.5866120267892256e-07
+  },
+  "validation|0|x_33": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975817959,
+    "abs_error": 2.5866120267892256e-07
+  },
+  "validation|0|x_46": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975817959,
+    "abs_error": 2.5866120267892256e-07
+  },
+  "validation|0|c_4": {
+    "case": "random_5_256",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      99,
+      99
+    ],
+    "input": 16.15614128112793,
+    "required_input_bits": 19,
+    "native_probability": 0.999955415725708,
+    "output": 1.0316312436170847,
+    "abs_error": 0.031675827891376684
+  },
+  "validation|0|c_8": {
+    "case": "random_7_64",
+    "head": 5,
+    "coordinate": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "input": 16.751951217651367,
+    "required_input_bits": 19,
+    "native_probability": 1.0,
+    "output": 1.0019531225152605,
+    "abs_error": 0.0019531225152604748
+  },
+  "validation|0|c_12": {
+    "case": "random_2_32",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      3,
+      3
+    ],
+    "input": 13.61351203918457,
+    "required_input_bits": 19,
+    "native_probability": 0.9991325736045837,
+    "output": 0.9992545047043677,
+    "abs_error": 0.00012193109978397842
+  },
+  "validation|0|c_16": {
+    "case": "random_2_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      191,
+      191
+    ],
+    "input": 13.028449058532715,
+    "required_input_bits": 20,
+    "native_probability": 0.9963893890380859,
+    "output": 0.9963816460003727,
+    "abs_error": 7.743037713225931e-06
+  },
+  "validation|0|c_24": {
+    "case": "random_5_256",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      82,
+      82
+    ],
+    "input": 15.552289009094238,
+    "required_input_bits": 20,
+    "native_probability": 0.9995893836021423,
+    "output": 0.9995891104126713,
+    "abs_error": 2.731894710450433e-07
+  },
+  "validation|0|c_27": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290997473028,
+    "abs_error": 2.608267095638439e-07
+  },
+  "validation|0|c_30": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.98272909791649,
+    "abs_error": 2.58995896729175e-07
+  },
+  "validation|0|c_33": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975736105,
+    "abs_error": 2.586530172266066e-07
+  },
+  "validation|0|c_46": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975817959,
+    "abs_error": 2.5866120267892256e-07
+  },
+  "validation|0|lut_in_4": {
+    "case": "random_7_256",
+    "head": 4,
+    "coordinate": [
+      0,
+      0,
+      217,
+      217
+    ],
+    "input": 12.254266738891602,
+    "required_input_bits": 19,
+    "native_probability": 0.9692419767379761,
+    "output": 1.0,
+    "abs_error": 0.030758023262023926
+  },
+  "validation|0|lut_in_8": {
+    "case": "random_2_256",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      178,
+      178
+    ],
+    "input": 18.377033233642578,
+    "required_input_bits": 18,
+    "native_probability": 0.9980508089065552,
+    "output": 1.0,
+    "abs_error": 0.0019491910934448242
+  },
+  "validation|0|lut_in_12": {
+    "case": "random_7_256",
+    "head": 5,
+    "coordinate": [
+      0,
+      0,
+      65,
+      65
+    ],
+    "input": 16.141254425048828,
+    "required_input_bits": 18,
+    "native_probability": 0.9984142780303955,
+    "output": 0.998536228609737,
+    "abs_error": 0.000121950579341501
+  },
+  "validation|0|lut_in_16": {
+    "case": "random_1_256",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      99,
+      99
+    ],
+    "input": 15.955347061157227,
+    "required_input_bits": 19,
+    "native_probability": 0.9995348453521729,
+    "output": 0.9995270893969064,
+    "abs_error": 7.755955266475212e-06
+  },
+  "validation|0|lut_in_24": {
+    "case": "random_5_256",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      82,
+      82
+    ],
+    "input": 15.552289009094238,
+    "required_input_bits": 20,
+    "native_probability": 0.9995893836021423,
+    "output": 0.9995891104126713,
+    "abs_error": 2.731894710450433e-07
+  },
+  "validation|0|lut_in_27": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290997473028,
+    "abs_error": 2.608267095638439e-07
+  },
+  "validation|0|lut_in_30": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.98272909791649,
+    "abs_error": 2.58995896729175e-07
+  },
+  "validation|0|lut_in_33": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975736105,
+    "abs_error": 2.586530172266066e-07
+  },
+  "validation|0|lut_in_46": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975817959,
+    "abs_error": 2.5866120267892256e-07
+  },
+  "validation|0|lut_out_4": {
+    "case": "random_3_256",
+    "head": 2,
+    "coordinate": [
+      0,
+      0,
+      25,
+      17
+    ],
+    "input": -2.4373059272766113,
+    "required_input_bits": 21,
+    "native_probability": 0.03125008940696716,
+    "output": 0.0625,
+    "abs_error": 0.031249910593032837
+  },
+  "validation|0|lut_out_8": {
+    "case": "random_7_256",
+    "head": 9,
+    "coordinate": [
+      0,
+      0,
+      155,
+      16
+    ],
+    "input": -3.7298824787139893,
+    "required_input_bits": 22,
+    "native_probability": 0.0019531252328306437,
+    "output": 0.00390625,
+    "abs_error": 0.0019531247671693563
+  },
+  "validation|0|lut_out_12": {
+    "case": "random_4_32",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      21,
+      21
+    ],
+    "input": 11.295394897460938,
+    "required_input_bits": 16,
+    "native_probability": 0.9947509169578552,
+    "output": 0.994873046875,
+    "abs_error": 0.0001221299171447754
+  },
+  "validation|0|lut_out_16": {
+    "case": "random_0_128",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      123,
+      123
+    ],
+    "input": 15.769901275634766,
+    "required_input_bits": 18,
+    "native_probability": 0.9936292767524719,
+    "output": 0.9936370849609375,
+    "abs_error": 7.808208465576172e-06
+  },
+  "validation|0|lut_out_24": {
+    "case": "text_4",
+    "head": 5,
+    "coordinate": [
+      0,
+      0,
+      34,
+      34
+    ],
+    "input": 13.663808822631836,
+    "required_input_bits": 19,
+    "native_probability": 0.998178243637085,
+    "output": 0.9981784820556641,
+    "abs_error": 2.384185791015625e-07
+  },
+  "validation|0|lut_out_27": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290996909142,
+    "abs_error": 2.60770320892334e-07
+  },
+  "validation|0|lut_out_30": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.982729097828269,
+    "abs_error": 2.5890767574310303e-07
+  },
+  "validation|0|lut_out_33": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975954384,
+    "abs_error": 2.5867484509944916e-07
+  },
+  "validation|0|lut_out_46": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975817959,
+    "abs_error": 2.5866120267892256e-07
+  },
+  "validation|0|out_4": {
+    "case": "random_3_256",
+    "head": 2,
+    "coordinate": [
+      0,
+      0,
+      25,
+      17
+    ],
+    "input": -2.4373059272766113,
+    "required_input_bits": 21,
+    "native_probability": 0.03125008940696716,
+    "output": 0.0625,
+    "abs_error": 0.031249910593032837
+  },
+  "validation|0|out_8": {
+    "case": "random_7_256",
+    "head": 9,
+    "coordinate": [
+      0,
+      0,
+      155,
+      16
+    ],
+    "input": -3.7298824787139893,
+    "required_input_bits": 22,
+    "native_probability": 0.0019531252328306437,
+    "output": 0.00390625,
+    "abs_error": 0.0019531247671693563
+  },
+  "validation|0|out_12": {
+    "case": "random_4_32",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      21,
+      21
+    ],
+    "input": 11.295394897460938,
+    "required_input_bits": 16,
+    "native_probability": 0.9947509169578552,
+    "output": 0.994873046875,
+    "abs_error": 0.0001221299171447754
+  },
+  "validation|0|out_16": {
+    "case": "random_0_128",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      123,
+      123
+    ],
+    "input": 15.769901275634766,
+    "required_input_bits": 18,
+    "native_probability": 0.9936292767524719,
+    "output": 0.9936370849609375,
+    "abs_error": 7.808208465576172e-06
+  },
+  "validation|0|out_24": {
+    "case": "text_4",
+    "head": 5,
+    "coordinate": [
+      0,
+      0,
+      34,
+      34
+    ],
+    "input": 13.663808822631836,
+    "required_input_bits": 19,
+    "native_probability": 0.998178243637085,
+    "output": 0.9981784820556641,
+    "abs_error": 2.384185791015625e-07
+  },
+  "validation|0|out_27": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290996909142,
+    "abs_error": 2.60770320892334e-07
+  },
+  "validation|0|out_30": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.982729097828269,
+    "abs_error": 2.5890767574310303e-07
+  },
+  "validation|0|out_33": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975954384,
+    "abs_error": 2.5867484509944916e-07
+  },
+  "validation|0|out_46": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975817959,
+    "abs_error": 2.5866120267892256e-07
+  },
+  "validation|0|all_4": {
+    "case": "random_6_32",
+    "head": 4,
+    "coordinate": [
+      0,
+      0,
+      9,
+      9
+    ],
+    "input": 2.7180979251861572,
+    "required_input_bits": 22,
+    "native_probability": 0.8100287914276123,
+    "output": 0.75,
+    "abs_error": 0.060028791427612305
+  },
+  "validation|0|all_8": {
+    "case": "random_1_128",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      84,
+      84
+    ],
+    "input": 6.248556613922119,
+    "required_input_bits": 21,
+    "native_probability": 0.7383782863616943,
+    "output": 0.7421875,
+    "abs_error": 0.003809213638305664
+  },
+  "validation|0|all_12": {
+    "case": "random_2_256",
+    "head": 5,
+    "coordinate": [
+      0,
+      0,
+      31,
+      31
+    ],
+    "input": 15.127321243286133,
+    "required_input_bits": 19,
+    "native_probability": 0.9841380715370178,
+    "output": 0.984375,
+    "abs_error": 0.00023692846298217773
+  },
+  "validation|0|all_16": {
+    "case": "random_6_256",
+    "head": 5,
+    "coordinate": [
+      0,
+      0,
+      77,
+      77
+    ],
+    "input": 13.289958000183105,
+    "required_input_bits": 20,
+    "native_probability": 0.9723513126373291,
+    "output": 0.9723663330078125,
+    "abs_error": 1.5020370483398438e-05
+  },
+  "validation|0|all_24": {
+    "case": "random_1_32",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      28,
+      28
+    ],
+    "input": 6.769650459289551,
+    "required_input_bits": 20,
+    "native_probability": 0.9862982034683228,
+    "output": 0.9862979054450989,
+    "abs_error": 2.980232238769531e-07
+  },
+  "validation|0|all_27": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290996909142,
+    "abs_error": 2.60770320892334e-07
+  },
+  "validation|0|all_30": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.982729097828269,
+    "abs_error": 2.5890767574310303e-07
+  },
+  "validation|0|all_33": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975954384,
+    "abs_error": 2.5867484509944916e-07
+  },
+  "validation|0|all_46": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975817817,
+    "abs_error": 2.5866118846806785e-07
+  },
+  "validation|0|diagnostic_float64": {
+    "case": "random_6_256",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      215,
+      215
+    ],
+    "input": 9.70338249206543,
+    "required_input_bits": 19,
+    "native_probability": 0.9827288389205933,
+    "output": 0.9827290975817803,
+    "abs_error": 2.586611870247779e-07
+  },
+  "validation|1|x_4": {
+    "case": "random_7_64",
+    "head": 10,
+    "coordinate": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "input": -0.7831202149391174,
+    "required_input_bits": 24,
+    "native_probability": 0.5142920017242432,
+    "output": 0.49951785184839537,
+    "abs_error": 0.014774149875847797
+  },
+  "validation|1|x_8": {
+    "case": "random_6_128",
+    "head": 10,
+    "coordinate": [
+      0,
+      0,
+      2,
+      1
+    ],
+    "input": -0.7871366143226624,
+    "required_input_bits": 24,
+    "native_probability": 0.5856273174285889,
+    "output": 0.584702146365089,
+    "abs_error": 0.0009251710634998744
+  },
+  "validation|1|x_12": {
+    "case": "random_0_32",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "input": -0.17737312614917755,
+    "required_input_bits": 26,
+    "native_probability": 0.6531231999397278,
+    "output": 0.6530716015695361,
+    "abs_error": 5.159837019164115e-05
+  },
+  "validation|1|x_16": {
+    "case": "text_5",
+    "head": 10,
+    "coordinate": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "input": -0.979988157749176,
+    "required_input_bits": 24,
+    "native_probability": 0.44699856638908386,
+    "output": 0.44699488460446446,
+    "abs_error": 3.681784619402606e-06
+  },
+  "validation|1|x_24": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551182168,
+    "abs_error": 2.2364383767126128e-07
+  },
+  "validation|1|x_27": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551182168,
+    "abs_error": 2.2364383767126128e-07
+  },
+  "validation|1|x_30": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551182168,
+    "abs_error": 2.2364383767126128e-07
+  },
+  "validation|1|x_33": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551182168,
+    "abs_error": 2.2364383767126128e-07
+  },
+  "validation|1|x_46": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551182168,
+    "abs_error": 2.2364383767126128e-07
+  },
+  "validation|1|c_4": {
+    "case": "text_5",
+    "head": 10,
+    "coordinate": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "input": -8.718792915344238,
+    "required_input_bits": 20,
+    "native_probability": 1.0,
+    "output": 1.0316991308254728,
+    "abs_error": 0.03169913082547282
+  },
+  "validation|1|c_8": {
+    "case": "text_6",
+    "head": 1,
+    "coordinate": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "input": 0.9433535933494568,
+    "required_input_bits": 24,
+    "native_probability": 1.0,
+    "output": 1.0019492406536301,
+    "abs_error": 0.0019492406536301132
+  },
+  "validation|1|c_12": {
+    "case": "random_0_256",
+    "head": 10,
+    "coordinate": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "input": -8.4176025390625,
+    "required_input_bits": 13,
+    "native_probability": 1.0,
+    "output": 0.9998779371380806,
+    "abs_error": 0.00012206286191940308
+  },
+  "validation|1|c_16": {
+    "case": "text_2",
+    "head": 2,
+    "coordinate": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "input": -0.8653793334960938,
+    "required_input_bits": 17,
+    "native_probability": 1.0,
+    "output": 1.000007629423635,
+    "abs_error": 7.629423635080457e-06
+  },
+  "validation|1|c_24": {
+    "case": "random_3_128",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      42,
+      42
+    ],
+    "input": 4.413061141967773,
+    "required_input_bits": 19,
+    "native_probability": 0.9419437050819397,
+    "output": 0.9419439512230383,
+    "abs_error": 2.4614109861431643e-07
+  },
+  "validation|1|c_27": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368529017782,
+    "abs_error": 2.258602762594819e-07
+  },
+  "validation|1|c_30": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368555556837,
+    "abs_error": 2.232063707197085e-07
+  },
+  "validation|1|c_33": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551136693,
+    "abs_error": 2.2364838514477015e-07
+  },
+  "validation|1|c_46": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551182168,
+    "abs_error": 2.2364383767126128e-07
+  },
+  "validation|1|lut_in_4": {
+    "case": "random_7_16",
+    "head": 2,
+    "coordinate": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "input": -0.9839114546775818,
+    "required_input_bits": 24,
+    "native_probability": 0.9692849516868591,
+    "output": 1.0,
+    "abs_error": 0.03071504831314087
+  },
+  "validation|1|lut_in_8": {
+    "case": "random_2_64",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      58,
+      58
+    ],
+    "input": 7.351405143737793,
+    "required_input_bits": 20,
+    "native_probability": 0.9941348433494568,
+    "output": 0.9922179382601826,
+    "abs_error": 0.0019169050892742234
+  },
+  "validation|1|lut_in_12": {
+    "case": "random_6_64",
+    "head": 10,
+    "coordinate": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "input": -0.4436327815055847,
+    "required_input_bits": 24,
+    "native_probability": 0.9996354579925537,
+    "output": 0.9997558891745939,
+    "abs_error": 0.00012043118204019265
+  },
+  "validation|1|lut_in_16": {
+    "case": "random_5_8",
+    "head": 10,
+    "coordinate": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "input": -0.16348779201507568,
+    "required_input_bits": 23,
+    "native_probability": 0.9996871948242188,
+    "output": 0.9996796167633875,
+    "abs_error": 7.578060831292532e-06
+  },
+  "validation|1|lut_in_24": {
+    "case": "random_3_128",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      42,
+      42
+    ],
+    "input": 4.413061141967773,
+    "required_input_bits": 19,
+    "native_probability": 0.9419437050819397,
+    "output": 0.9419439512230383,
+    "abs_error": 2.4614109861431643e-07
+  },
+  "validation|1|lut_in_27": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368529017782,
+    "abs_error": 2.258602762594819e-07
+  },
+  "validation|1|lut_in_30": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368555556837,
+    "abs_error": 2.232063707197085e-07
+  },
+  "validation|1|lut_in_33": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551136693,
+    "abs_error": 2.2364838514477015e-07
+  },
+  "validation|1|lut_in_46": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551182168,
+    "abs_error": 2.2364383767126128e-07
+  },
+  "validation|1|lut_out_4": {
+    "case": "random_1_256",
+    "head": 6,
+    "coordinate": [
+      0,
+      0,
+      90,
+      61
+    ],
+    "input": 0.7123254537582397,
+    "required_input_bits": 23,
+    "native_probability": 0.03125,
+    "output": 0.0,
+    "abs_error": 0.03125
+  },
+  "validation|1|lut_out_8": {
+    "case": "random_4_128",
+    "head": 8,
+    "coordinate": [
+      0,
+      0,
+      55,
+      49
+    ],
+    "input": -2.333303451538086,
+    "required_input_bits": 19,
+    "native_probability": 0.021484375,
+    "output": 0.0234375,
+    "abs_error": 0.001953125
+  },
+  "validation|1|lut_out_12": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      132,
+      132
+    ],
+    "input": 5.993891716003418,
+    "required_input_bits": 20,
+    "native_probability": 0.9571533799171448,
+    "output": 0.95703125,
+    "abs_error": 0.0001221299171447754
+  },
+  "validation|1|lut_out_16": {
+    "case": "random_0_128",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      53,
+      53
+    ],
+    "input": 3.2290754318237305,
+    "required_input_bits": 20,
+    "native_probability": 0.879661500453949,
+    "output": 0.879669189453125,
+    "abs_error": 7.68899917602539e-06
+  },
+  "validation|1|lut_out_24": {
+    "case": "random_3_128",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      42,
+      42
+    ],
+    "input": 4.413061141967773,
+    "required_input_bits": 19,
+    "native_probability": 0.9419437050819397,
+    "output": 0.9419439435005188,
+    "abs_error": 2.384185791015625e-07
+  },
+  "validation|1|lut_out_27": {
+    "case": "random_3_128",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      42,
+      42
+    ],
+    "input": 4.413061141967773,
+    "required_input_bits": 19,
+    "native_probability": 0.9419437050819397,
+    "output": 0.9419439285993576,
+    "abs_error": 2.2351741790771484e-07
+  },
+  "validation|1|lut_out_30": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368552446365,
+    "abs_error": 2.2351741790771484e-07
+  },
+  "validation|1|lut_out_33": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551282212,
+    "abs_error": 2.2363383322954178e-07
+  },
+  "validation|1|lut_out_46": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551182168,
+    "abs_error": 2.2364383767126128e-07
+  },
+  "validation|1|out_4": {
+    "case": "random_1_256",
+    "head": 6,
+    "coordinate": [
+      0,
+      0,
+      90,
+      61
+    ],
+    "input": 0.7123254537582397,
+    "required_input_bits": 23,
+    "native_probability": 0.03125,
+    "output": 0.0,
+    "abs_error": 0.03125
+  },
+  "validation|1|out_8": {
+    "case": "random_4_128",
+    "head": 8,
+    "coordinate": [
+      0,
+      0,
+      55,
+      49
+    ],
+    "input": -2.333303451538086,
+    "required_input_bits": 19,
+    "native_probability": 0.021484375,
+    "output": 0.0234375,
+    "abs_error": 0.001953125
+  },
+  "validation|1|out_12": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      132,
+      132
+    ],
+    "input": 5.993891716003418,
+    "required_input_bits": 20,
+    "native_probability": 0.9571533799171448,
+    "output": 0.95703125,
+    "abs_error": 0.0001221299171447754
+  },
+  "validation|1|out_16": {
+    "case": "random_0_128",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      53,
+      53
+    ],
+    "input": 3.2290754318237305,
+    "required_input_bits": 20,
+    "native_probability": 0.879661500453949,
+    "output": 0.879669189453125,
+    "abs_error": 7.68899917602539e-06
+  },
+  "validation|1|out_24": {
+    "case": "random_3_128",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      42,
+      42
+    ],
+    "input": 4.413061141967773,
+    "required_input_bits": 19,
+    "native_probability": 0.9419437050819397,
+    "output": 0.9419439435005188,
+    "abs_error": 2.384185791015625e-07
+  },
+  "validation|1|out_27": {
+    "case": "random_3_128",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      42,
+      42
+    ],
+    "input": 4.413061141967773,
+    "required_input_bits": 19,
+    "native_probability": 0.9419437050819397,
+    "output": 0.9419439285993576,
+    "abs_error": 2.2351741790771484e-07
+  },
+  "validation|1|out_30": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368552446365,
+    "abs_error": 2.2351741790771484e-07
+  },
+  "validation|1|out_33": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551282212,
+    "abs_error": 2.2363383322954178e-07
+  },
+  "validation|1|out_46": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551182168,
+    "abs_error": 2.2364383767126128e-07
+  },
+  "validation|1|all_4": {
+    "case": "text_1",
+    "head": 4,
+    "coordinate": [
+      0,
+      0,
+      2,
+      0
+    ],
+    "input": -0.34889721870422363,
+    "required_input_bits": 22,
+    "native_probability": 0.8106309175491333,
+    "output": 0.75,
+    "abs_error": 0.0606309175491333
+  },
+  "validation|1|all_8": {
+    "case": "random_5_8",
+    "head": 4,
+    "coordinate": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "input": -0.20573261380195618,
+    "required_input_bits": 25,
+    "native_probability": 0.8983434438705444,
+    "output": 0.89453125,
+    "abs_error": 0.0038121938705444336
+  },
+  "validation|1|all_12": {
+    "case": "random_0_64",
+    "head": 3,
+    "coordinate": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "input": -0.08116472512483597,
+    "required_input_bits": 27,
+    "native_probability": 0.6052241325378418,
+    "output": 0.60546875,
+    "abs_error": 0.0002446174621582031
+  },
+  "validation|1|all_16": {
+    "case": "random_3_32",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      20,
+      20
+    ],
+    "input": 1.8817394971847534,
+    "required_input_bits": 23,
+    "native_probability": 0.7884069085121155,
+    "output": 0.788421630859375,
+    "abs_error": 1.4722347259521484e-05
+  },
+  "validation|1|all_24": {
+    "case": "random_3_128",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      42,
+      42
+    ],
+    "input": 4.413061141967773,
+    "required_input_bits": 19,
+    "native_probability": 0.9419437050819397,
+    "output": 0.9419439435005188,
+    "abs_error": 2.384185791015625e-07
+  },
+  "validation|1|all_27": {
+    "case": "random_3_128",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      42,
+      42
+    ],
+    "input": 4.413061141967773,
+    "required_input_bits": 19,
+    "native_probability": 0.9419437050819397,
+    "output": 0.9419439285993576,
+    "abs_error": 2.2351741790771484e-07
+  },
+  "validation|1|all_30": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368552446365,
+    "abs_error": 2.2351741790771484e-07
+  },
+  "validation|1|all_33": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551282212,
+    "abs_error": 2.2363383322954178e-07
+  },
+  "validation|1|all_46": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551182168,
+    "abs_error": 2.2364383767126128e-07
+  },
+  "validation|1|diagnostic_float64": {
+    "case": "random_6_256",
+    "head": 11,
+    "coordinate": [
+      0,
+      0,
+      92,
+      92
+    ],
+    "input": 5.288145065307617,
+    "required_input_bits": 19,
+    "native_probability": 0.9501370787620544,
+    "output": 0.9501368551182223,
+    "abs_error": 2.2364383212014616e-07
+  }
+}

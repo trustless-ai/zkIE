@@ -1,0 +1,499 @@
+{
+  "scope": "Scalar Exp; offline reconstructed inputs; NumPy float64 exp approximations, not certified or native. Sample maxima are not global worst cases.",
+  "domain": [
+    -192,
+    0
+  ],
+  "epsilon": "0",
+  "rounding": "nearest ties to even",
+  "baseline": "fixed 8 input fractional bits, 8 output fractional bits; output RNE(256*exp(RNE(256*x)/256))/256 using NumPy float64 as proxy",
+  "metric": "absolute error from common NumPy float64 exp(x); E_H is furthest tight interval endpoint; per-sample positive E_H - E_Q is an approximate pointwise counterexample, not a global worst-case counterexample",
+  "source_sha256": {
+    "report.json": "c745489921b4f78bfc025a045669cb4e80f2a7af26d2378f97a6a9a4fae44e03",
+    "seed-173-raw.npz": "f4198ece111a19ac0027743c346171637f6774d56cfce72db4ce88e462797bac",
+    "seed-2026-raw.npz": "25acc424858327fcb0ea8d41507c066df3c9d0e52d01cdb91a099d0293599963",
+    "seed-65537-raw.npz": "2a3dd396477a49f0f452eec88c407c76c04a764df2ac10732b77450052fe5315"
+  },
+  "cases": [
+    {
+      "seed": 173,
+      "input_bits": 9,
+      "output_bits": 8,
+      "count": 339168,
+      "union_key_count": 19378,
+      "key_artifact": "keys-9-8.npz",
+      "key_artifact_sha256": "32182df997f78765d166e21a3137e32da0bf86ce19fe5063599084dc943cbb46",
+      "sample_baseline_max_proxy": 0.0036518086204800904,
+      "sample_baseline_argmax_index": 93658,
+      "sample_baseline_argmax_coordinates": [
+        2,
+        0,
+        9,
+        53,
+        53
+      ],
+      "sample_hint_max_proxy": 0.0037321070797947664,
+      "sample_hint_argmax_index": 184678,
+      "sample_hint_argmax_coordinates": [
+        4,
+        0,
+        11,
+        6,
+        1
+      ],
+      "difference_of_sample_maxima_proxy": 8.029845931467605e-05,
+      "pointwise_failure_count_proxy": 8181,
+      "max_pointwise_difference_proxy": 0.003557964159589533,
+      "max_pointwise_difference_argmax_index": 184678,
+      "max_pointwise_difference_argmax_coordinates": [
+        4,
+        0,
+        11,
+        6,
+        1
+      ],
+      "artifact": "seed-173-9-8.npz",
+      "artifact_sha256": "514812c56b17b2ccf28e2965b83382ef391ea95f390a182811524280cf83ba20"
+    },
+    {
+      "seed": 2026,
+      "input_bits": 9,
+      "output_bits": 8,
+      "count": 339168,
+      "union_key_count": 19378,
+      "key_artifact": "keys-9-8.npz",
+      "key_artifact_sha256": "32182df997f78765d166e21a3137e32da0bf86ce19fe5063599084dc943cbb46",
+      "sample_baseline_max_proxy": 0.0036518086204800904,
+      "sample_baseline_argmax_index": 78884,
+      "sample_baseline_argmax_coordinates": [
+        2,
+        0,
+        9,
+        53,
+        53
+      ],
+      "sample_hint_max_proxy": 0.0037321070797947664,
+      "sample_hint_argmax_index": 184448,
+      "sample_hint_argmax_coordinates": [
+        4,
+        0,
+        11,
+        6,
+        1
+      ],
+      "difference_of_sample_maxima_proxy": 8.029845931467605e-05,
+      "pointwise_failure_count_proxy": 8238,
+      "max_pointwise_difference_proxy": 0.003557964159589533,
+      "max_pointwise_difference_argmax_index": 184448,
+      "max_pointwise_difference_argmax_coordinates": [
+        4,
+        0,
+        11,
+        6,
+        1
+      ],
+      "artifact": "seed-2026-9-8.npz",
+      "artifact_sha256": "fd551aa83e0b651c71010a32436aafd57e5913ec48f83f709171138936b491a7"
+    },
+    {
+      "seed": 65537,
+      "input_bits": 9,
+      "output_bits": 8,
+      "count": 339168,
+      "union_key_count": 19378,
+      "key_artifact": "keys-9-8.npz",
+      "key_artifact_sha256": "32182df997f78765d166e21a3137e32da0bf86ce19fe5063599084dc943cbb46",
+      "sample_baseline_max_proxy": 0.0036128678052937957,
+      "sample_baseline_argmax_index": 166054,
+      "sample_baseline_argmax_coordinates": [
+        3,
+        7,
+        7,
+        112,
+        99
+      ],
+      "sample_hint_max_proxy": 0.0037321070797947664,
+      "sample_hint_argmax_index": 186922,
+      "sample_hint_argmax_coordinates": [
+        4,
+        0,
+        11,
+        6,
+        1
+      ],
+      "difference_of_sample_maxima_proxy": 0.00011923927450097072,
+      "pointwise_failure_count_proxy": 8256,
+      "max_pointwise_difference_proxy": 0.003557964159589533,
+      "max_pointwise_difference_argmax_index": 186922,
+      "max_pointwise_difference_argmax_coordinates": [
+        4,
+        0,
+        11,
+        6,
+        1
+      ],
+      "artifact": "seed-65537-9-8.npz",
+      "artifact_sha256": "5018e1687c851eaa2d75c211974c65fe5683585640da856a538e7c40925a08d3"
+    },
+    {
+      "seed": 173,
+      "input_bits": 8,
+      "output_bits": 9,
+      "count": 339168,
+      "union_key_count": 11981,
+      "key_artifact": "keys-8-9.npz",
+      "key_artifact_sha256": "6e5ea89132d750159c747bc3c4e1491ffe3d88a97b400f9cc0ea8afd258bc421",
+      "sample_baseline_max_proxy": 0.0036518086204800904,
+      "sample_baseline_argmax_index": 93658,
+      "sample_baseline_argmax_coordinates": [
+        2,
+        0,
+        9,
+        53,
+        53
+      ],
+      "sample_hint_max_proxy": 0.004637404596046224,
+      "sample_hint_argmax_index": 138712,
+      "sample_hint_argmax_coordinates": [
+        3,
+        0,
+        5,
+        79,
+        54
+      ],
+      "difference_of_sample_maxima_proxy": 0.0009855959755661337,
+      "pointwise_failure_count_proxy": 36083,
+      "max_pointwise_difference_proxy": 0.00390625,
+      "max_pointwise_difference_argmax_index": 4484,
+      "max_pointwise_difference_argmax_coordinates": [
+        0,
+        7,
+        10,
+        9,
+        2
+      ],
+      "artifact": "seed-173-8-9.npz",
+      "artifact_sha256": "4cd814aedae4c00301de26a14592cac4eff686df0547f5ceec1e206ae7f72a39"
+    },
+    {
+      "seed": 2026,
+      "input_bits": 8,
+      "output_bits": 9,
+      "count": 339168,
+      "union_key_count": 11981,
+      "key_artifact": "keys-8-9.npz",
+      "key_artifact_sha256": "6e5ea89132d750159c747bc3c4e1491ffe3d88a97b400f9cc0ea8afd258bc421",
+      "sample_baseline_max_proxy": 0.0036518086204800904,
+      "sample_baseline_argmax_index": 78884,
+      "sample_baseline_argmax_coordinates": [
+        2,
+        0,
+        9,
+        53,
+        53
+      ],
+      "sample_hint_max_proxy": 0.004675551321148164,
+      "sample_hint_argmax_index": 119381,
+      "sample_hint_argmax_coordinates": [
+        2,
+        5,
+        5,
+        17,
+        10
+      ],
+      "difference_of_sample_maxima_proxy": 0.0010237427006680733,
+      "pointwise_failure_count_proxy": 36073,
+      "max_pointwise_difference_proxy": 0.00390625,
+      "max_pointwise_difference_argmax_index": 9228,
+      "max_pointwise_difference_argmax_coordinates": [
+        0,
+        11,
+        8,
+        11,
+        2
+      ],
+      "artifact": "seed-2026-8-9.npz",
+      "artifact_sha256": "99eb5b17d4876a7052642a043854c9319fcf8b707070b79ae29ae471937a41ff"
+    },
+    {
+      "seed": 65537,
+      "input_bits": 8,
+      "output_bits": 9,
+      "count": 339168,
+      "union_key_count": 11981,
+      "key_artifact": "keys-8-9.npz",
+      "key_artifact_sha256": "6e5ea89132d750159c747bc3c4e1491ffe3d88a97b400f9cc0ea8afd258bc421",
+      "sample_baseline_max_proxy": 0.0036128678052937957,
+      "sample_baseline_argmax_index": 166054,
+      "sample_baseline_argmax_coordinates": [
+        3,
+        7,
+        7,
+        112,
+        99
+      ],
+      "sample_hint_max_proxy": 0.004675551321148164,
+      "sample_hint_argmax_index": 42357,
+      "sample_hint_argmax_coordinates": [
+        1,
+        5,
+        5,
+        17,
+        10
+      ],
+      "difference_of_sample_maxima_proxy": 0.001062683515854368,
+      "pointwise_failure_count_proxy": 36050,
+      "max_pointwise_difference_proxy": 0.00390625,
+      "max_pointwise_difference_argmax_index": 2262,
+      "max_pointwise_difference_argmax_coordinates": [
+        0,
+        3,
+        1,
+        13,
+        0
+      ],
+      "artifact": "seed-65537-8-9.npz",
+      "artifact_sha256": "0ddc1a07e0efcf58a9654aa150884be2872c7eda3e1ef2434c31b5a41cae0ad9"
+    },
+    {
+      "seed": 173,
+      "input_bits": 9,
+      "output_bits": 9,
+      "count": 339168,
+      "union_key_count": 19378,
+      "key_artifact": "keys-9-9.npz",
+      "key_artifact_sha256": "33b9d64bec2e55123270b3db8f789730c866dc352682e1e47c2d70804dd1d229",
+      "sample_baseline_max_proxy": 0.0036518086204800904,
+      "sample_baseline_argmax_index": 93658,
+      "sample_baseline_argmax_coordinates": [
+        2,
+        0,
+        9,
+        53,
+        53
+      ],
+      "sample_hint_max_proxy": 0.002885518438976886,
+      "sample_hint_argmax_index": 14427,
+      "sample_hint_argmax_coordinates": [
+        0,
+        1,
+        2,
+        14,
+        14
+      ],
+      "difference_of_sample_maxima_proxy": -0.0007662901815032042,
+      "pointwise_failure_count_proxy": 11348,
+      "max_pointwise_difference_proxy": 0.001953125,
+      "max_pointwise_difference_argmax_index": 1709,
+      "max_pointwise_difference_argmax_coordinates": [
+        0,
+        1,
+        10,
+        6,
+        4
+      ],
+      "artifact": "seed-173-9-9.npz",
+      "artifact_sha256": "aa4c05be34f1d4942edfb40510d9d5ef8fd58ba47b2f2cf1665e395a372c7929"
+    },
+    {
+      "seed": 2026,
+      "input_bits": 9,
+      "output_bits": 9,
+      "count": 339168,
+      "union_key_count": 19378,
+      "key_artifact": "keys-9-9.npz",
+      "key_artifact_sha256": "33b9d64bec2e55123270b3db8f789730c866dc352682e1e47c2d70804dd1d229",
+      "sample_baseline_max_proxy": 0.0036518086204800904,
+      "sample_baseline_argmax_index": 78884,
+      "sample_baseline_argmax_coordinates": [
+        2,
+        0,
+        9,
+        53,
+        53
+      ],
+      "sample_hint_max_proxy": 0.002885518438976886,
+      "sample_hint_argmax_index": 6489,
+      "sample_hint_argmax_coordinates": [
+        0,
+        1,
+        2,
+        14,
+        14
+      ],
+      "difference_of_sample_maxima_proxy": -0.0007662901815032042,
+      "pointwise_failure_count_proxy": 11338,
+      "max_pointwise_difference_proxy": 0.001953125,
+      "max_pointwise_difference_argmax_index": 226,
+      "max_pointwise_difference_argmax_coordinates": [
+        0,
+        11,
+        0,
+        9,
+        1
+      ],
+      "artifact": "seed-2026-9-9.npz",
+      "artifact_sha256": "208393977b678ced8bf2146f2129cc8ccad282addc2879d0c1c0981dc2c96b40"
+    },
+    {
+      "seed": 65537,
+      "input_bits": 9,
+      "output_bits": 9,
+      "count": 339168,
+      "union_key_count": 19378,
+      "key_artifact": "keys-9-9.npz",
+      "key_artifact_sha256": "33b9d64bec2e55123270b3db8f789730c866dc352682e1e47c2d70804dd1d229",
+      "sample_baseline_max_proxy": 0.0036128678052937957,
+      "sample_baseline_argmax_index": 166054,
+      "sample_baseline_argmax_coordinates": [
+        3,
+        7,
+        7,
+        112,
+        99
+      ],
+      "sample_hint_max_proxy": 0.002885518438976886,
+      "sample_hint_argmax_index": 5360,
+      "sample_hint_argmax_coordinates": [
+        0,
+        1,
+        2,
+        14,
+        14
+      ],
+      "difference_of_sample_maxima_proxy": -0.0007273493663169095,
+      "pointwise_failure_count_proxy": 11264,
+      "max_pointwise_difference_proxy": 0.001953125,
+      "max_pointwise_difference_argmax_index": 645,
+      "max_pointwise_difference_argmax_coordinates": [
+        0,
+        2,
+        5,
+        12,
+        11
+      ],
+      "artifact": "seed-65537-9-9.npz",
+      "artifact_sha256": "75ee0fd940726e60b50730810b858a36f7b7218eeae27e18cede11de661b3c0f"
+    },
+    {
+      "seed": 173,
+      "input_bits": 10,
+      "output_bits": 8,
+      "count": 339168,
+      "union_key_count": 31788,
+      "key_artifact": "keys-10-8.npz",
+      "key_artifact_sha256": "7e279436b4449b3e81a3578666e368848362ed0779773ed670678b49db4b8ab9",
+      "sample_baseline_max_proxy": 0.0036518086204800904,
+      "sample_baseline_argmax_index": 93658,
+      "sample_baseline_argmax_coordinates": [
+        2,
+        0,
+        9,
+        53,
+        53
+      ],
+      "sample_hint_max_proxy": 0.00283101079193393,
+      "sample_hint_argmax_index": 24696,
+      "sample_hint_argmax_coordinates": [
+        1,
+        1,
+        2,
+        16,
+        13
+      ],
+      "difference_of_sample_maxima_proxy": -0.0008207978285461603,
+      "pointwise_failure_count_proxy": 3363,
+      "max_pointwise_difference_proxy": 0.0017404371994604872,
+      "max_pointwise_difference_argmax_index": 9947,
+      "max_pointwise_difference_argmax_coordinates": [
+        0,
+        0,
+        2,
+        13,
+        8
+      ],
+      "artifact": "seed-173-10-8.npz",
+      "artifact_sha256": "1db02e3bdbc1739eaa49e5c45b24e0ddd8238428423590703b543bdfabe51939"
+    },
+    {
+      "seed": 2026,
+      "input_bits": 10,
+      "output_bits": 8,
+      "count": 339168,
+      "union_key_count": 31788,
+      "key_artifact": "keys-10-8.npz",
+      "key_artifact_sha256": "7e279436b4449b3e81a3578666e368848362ed0779773ed670678b49db4b8ab9",
+      "sample_baseline_max_proxy": 0.0036518086204800904,
+      "sample_baseline_argmax_index": 78884,
+      "sample_baseline_argmax_coordinates": [
+        2,
+        0,
+        9,
+        53,
+        53
+      ],
+      "sample_hint_max_proxy": 0.0028233435997302436,
+      "sample_hint_argmax_index": 3602,
+      "sample_hint_argmax_coordinates": [
+        0,
+        0,
+        2,
+        13,
+        8
+      ],
+      "difference_of_sample_maxima_proxy": -0.0008284650207498467,
+      "pointwise_failure_count_proxy": 3424,
+      "max_pointwise_difference_proxy": 0.0017404371994604872,
+      "max_pointwise_difference_argmax_index": 3602,
+      "max_pointwise_difference_argmax_coordinates": [
+        0,
+        0,
+        2,
+        13,
+        8
+      ],
+      "artifact": "seed-2026-10-8.npz",
+      "artifact_sha256": "9cd27e495bf1a114a368cac6f7b62d36cfd8274e23f8ee60ad483aeca2dce3b9"
+    },
+    {
+      "seed": 65537,
+      "input_bits": 10,
+      "output_bits": 8,
+      "count": 339168,
+      "union_key_count": 31788,
+      "key_artifact": "keys-10-8.npz",
+      "key_artifact_sha256": "7e279436b4449b3e81a3578666e368848362ed0779773ed670678b49db4b8ab9",
+      "sample_baseline_max_proxy": 0.0036128678052937957,
+      "sample_baseline_argmax_index": 166054,
+      "sample_baseline_argmax_coordinates": [
+        3,
+        7,
+        7,
+        112,
+        99
+      ],
+      "sample_hint_max_proxy": 0.00283101079193393,
+      "sample_hint_argmax_index": 57796,
+      "sample_hint_argmax_coordinates": [
+        1,
+        1,
+        2,
+        16,
+        13
+      ],
+      "difference_of_sample_maxima_proxy": -0.0007818570133598657,
+      "pointwise_failure_count_proxy": 3473,
+      "max_pointwise_difference_proxy": 0.0017404371994604872,
+      "max_pointwise_difference_argmax_index": 5439,
+      "max_pointwise_difference_argmax_coordinates": [
+        0,
+        0,
+        2,
+        13,
+        8
+      ],
+      "artifact": "seed-65537-10-8.npz",
+      "artifact_sha256": "62d3b319bf162aeb6e0ed1f3dc4ccef81663cecb1d24b90f30e219cbfb2b5df3"
+    }
+  ]
+}

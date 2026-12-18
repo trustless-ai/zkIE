@@ -1,0 +1,399 @@
+{
+  "rule": "smallest table with calibration summed absolute error at most 2, 10, or 100 times all-27, no upper failures or cutoff mismatches; tie-break lower error. Relative research thresholds are not application budgets",
+  "baseline": "27-27-27-27-27",
+  "candidates": [
+    {
+      "config": [
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "calibration_error_ratio": 6.839390547430605,
+      "table_entries": 290727001,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "calibration_error_ratio": 1.0,
+      "table_entries": 2604913914,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        27,
+        27,
+        12,
+        27,
+        27
+      ],
+      "calibration_error_ratio": 348.131458445965,
+      "table_entries": 79496,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        27,
+        27,
+        14,
+        27,
+        27
+      ],
+      "calibration_error_ratio": 87.01992463117199,
+      "table_entries": 317983,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        27,
+        27,
+        16,
+        27,
+        27
+      ],
+      "calibration_error_ratio": 21.9506466284418,
+      "table_entries": 1271931,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        27,
+        27,
+        18,
+        27,
+        27
+      ],
+      "calibration_error_ratio": 5.788150411547986,
+      "table_entries": 5087723,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        27,
+        27,
+        20,
+        27,
+        27
+      ],
+      "calibration_error_ratio": 1.906483584975753,
+      "table_entries": 20350890,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        27,
+        27,
+        22,
+        27,
+        27
+      ],
+      "calibration_error_ratio": 1.1081764197425474,
+      "table_entries": 81403560,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        27,
+        27,
+        24,
+        27,
+        27
+      ],
+      "calibration_error_ratio": 1.007666473069873,
+      "table_entries": 325614240,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        24,
+        24,
+        12,
+        24,
+        24
+      ],
+      "calibration_error_ratio": 349.568592031449,
+      "table_entries": 70979,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        24,
+        24,
+        16,
+        24,
+        24
+      ],
+      "calibration_error_ratio": 25.100845279673237,
+      "table_entries": 1135653,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        24,
+        24,
+        20,
+        24,
+        24
+      ],
+      "calibration_error_ratio": 7.375513538216253,
+      "table_entries": 18170438,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        30,
+        30,
+        12,
+        30,
+        30
+      ],
+      "calibration_error_ratio": 348.0105729000159,
+      "table_entries": 88014,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        30,
+        30,
+        16,
+        30,
+        30
+      ],
+      "calibration_error_ratio": 21.727829267753098,
+      "table_entries": 1408209,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        30,
+        30,
+        20,
+        30,
+        30
+      ],
+      "calibration_error_ratio": 1.421868106207433,
+      "table_entries": 22531343,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        24,
+        30,
+        12,
+        27,
+        24
+      ],
+      "calibration_error_ratio": 349.6041574556263,
+      "table_entries": 79496,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        24,
+        30,
+        16,
+        27,
+        24
+      ],
+      "calibration_error_ratio": 25.178916872445196,
+      "table_entries": 1271931,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        24,
+        30,
+        20,
+        27,
+        24
+      ],
+      "calibration_error_ratio": 7.4753667062438875,
+      "table_entries": 20350890,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        30,
+        24,
+        12,
+        24,
+        27
+      ],
+      "calibration_error_ratio": 349.5685714609078,
+      "table_entries": 70979,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        30,
+        24,
+        16,
+        24,
+        27
+      ],
+      "calibration_error_ratio": 25.10085062177662,
+      "table_entries": 1135653,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        30,
+        24,
+        20,
+        24,
+        27
+      ],
+      "calibration_error_ratio": 7.375081411145692,
+      "table_entries": 18170438,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        27,
+        27,
+        12,
+        20,
+        20
+      ],
+      "calibration_error_ratio": 399.5416277294376,
+      "table_entries": 59622,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        27,
+        27,
+        16,
+        20,
+        20
+      ],
+      "calibration_error_ratio": 115.09611578859618,
+      "table_entries": 953948,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        27,
+        27,
+        20,
+        20,
+        20
+      ],
+      "calibration_error_ratio": 105.87910386228519,
+      "table_entries": 15263168,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        27,
+        27,
+        12,
+        24,
+        30
+      ],
+      "calibration_error_ratio": 349.5686067331664,
+      "table_entries": 70979,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        27,
+        27,
+        16,
+        24,
+        30
+      ],
+      "calibration_error_ratio": 25.100552234601047,
+      "table_entries": 1135653,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    {
+      "config": [
+        27,
+        27,
+        20,
+        24,
+        30
+      ],
+      "calibration_error_ratio": 7.372042186009206,
+      "table_entries": 18170438,
+      "upper_failure": 0,
+      "mismatch": 0
+    }
+  ],
+  "chosen": {
+    "high": {
+      "config": [
+        27,
+        27,
+        20,
+        27,
+        27
+      ],
+      "calibration_error_ratio": 1.906483584975753,
+      "table_entries": 20350890,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    "balanced": {
+      "config": [
+        27,
+        27,
+        18,
+        27,
+        27
+      ],
+      "calibration_error_ratio": 5.788150411547986,
+      "table_entries": 5087723,
+      "upper_failure": 0,
+      "mismatch": 0
+    },
+    "low_cost": {
+      "config": [
+        27,
+        27,
+        14,
+        27,
+        27
+      ],
+      "calibration_error_ratio": 87.01992463117199,
+      "table_entries": 317983,
+      "upper_failure": 0,
+      "mismatch": 0
+    }
+  },
+  "calibration_records_sha256": "a11ac3c84e451909c9ff633b1a24e98b3f82b0142f2002684e6799712cdb07fe"
+}

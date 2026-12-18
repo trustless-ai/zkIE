@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="90" y="28" font-family="sans-serif" font-size="18">Validation: input exact coverage and output match</text>
+<path d="M90 65 V425 H940" fill="none" stroke="black"/>
+<text x="90" y="495" font-family="sans-serif" font-size="13">fractional bits (frozen calibration-derived grid)</text>
+<text x="90" y="50" font-family="sans-serif" font-size="12">fraction of valid values</text>
+<text x="5" y="429.0" font-size="11">0.00</text><path d="M90 425.0 H940" stroke="#ddd"/>
+<text x="5" y="357.0" font-size="11">0.20</text><path d="M90 353.0 H940" stroke="#ddd"/>
+<text x="5" y="285.0" font-size="11">0.40</text><path d="M90 281.0 H940" stroke="#ddd"/>
+<text x="5" y="213.0" font-size="11">0.60</text><path d="M90 209.0 H940" stroke="#ddd"/>
+<text x="5" y="141.0" font-size="11">0.80</text><path d="M90 137.0 H940" stroke="#ddd"/>
+<text x="5" y="69.0" font-size="11">1.00</text><path d="M90 65.0 H940" stroke="#ddd"/>
+<text x="83.0" y="444" font-size="11">4</text>
+<text x="164.0" y="444" font-size="11">8</text>
+<text x="244.9" y="444" font-size="11">12</text>
+<text x="325.9" y="444" font-size="11">16</text>
+<text x="487.8" y="444" font-size="11">24</text>
+<text x="548.5" y="444" font-size="11">27</text>
+<text x="609.2" y="444" font-size="11">30</text>
+<text x="669.9" y="444" font-size="11">33</text>
+<text x="933.0" y="444" font-size="11">46</text>
+<polyline points="90.0,425.0 171.0,425.0 251.9,424.6 332.9,418.0 494.8,79.5 555.5,66.8 616.2,65.2 676.9,65.0 940.0,65.0" fill="none" stroke="#176b87" stroke-width="2"/>
+<circle cx="90.0" cy="425.0" r="3" fill="#176b87"/>
+<circle cx="171.0" cy="425.0" r="3" fill="#176b87"/>
+<circle cx="251.9" cy="424.6" r="3" fill="#176b87"/>
+<circle cx="332.9" cy="418.0" r="3" fill="#176b87"/>
+<circle cx="494.8" cy="79.5" r="3" fill="#176b87"/>
+<circle cx="555.5" cy="66.8" r="3" fill="#176b87"/>
+<circle cx="616.2" cy="65.2" r="3" fill="#176b87"/>
+<circle cx="676.9" cy="65.0" r="3" fill="#176b87"/>
+<circle cx="940.0" cy="65.0" r="3" fill="#176b87"/>
+<text x="90" y="462" fill="#176b87" font-size="12">Layer 0 input</text>
+<polyline points="90.0,425.0 171.0,425.0 251.9,424.6 332.9,418.8 494.8,83.7 555.5,67.3 616.2,65.3 676.9,65.0 940.0,65.0" fill="none" stroke="#db5a26" stroke-width="2"/>
+<circle cx="90.0" cy="425.0" r="3" fill="#db5a26"/>
+<circle cx="171.0" cy="425.0" r="3" fill="#db5a26"/>
+<circle cx="251.9" cy="424.6" r="3" fill="#db5a26"/>
+<circle cx="332.9" cy="418.8" r="3" fill="#db5a26"/>
+<circle cx="494.8" cy="83.7" r="3" fill="#db5a26"/>
+<circle cx="555.5" cy="67.3" r="3" fill="#db5a26"/>
+<circle cx="616.2" cy="65.3" r="3" fill="#db5a26"/>
+<circle cx="676.9" cy="65.0" r="3" fill="#db5a26"/>
+<circle cx="940.0" cy="65.0" r="3" fill="#db5a26"/>
+<text x="295" y="462" fill="#db5a26" font-size="12">Layer 1 input</text>
+<polyline points="90.0,65.8 171.0,66.2 251.9,66.2 332.9,66.3 494.8,69.2 555.5,88.6 616.2,167.5 676.9,272.0 940.0,390.0" fill="none" stroke="#7b2cbf" stroke-width="2"/>
+<circle cx="90.0" cy="65.8" r="3" fill="#7b2cbf"/>
+<circle cx="171.0" cy="66.2" r="3" fill="#7b2cbf"/>
+<circle cx="251.9" cy="66.2" r="3" fill="#7b2cbf"/>
+<circle cx="332.9" cy="66.3" r="3" fill="#7b2cbf"/>
+<circle cx="494.8" cy="69.2" r="3" fill="#7b2cbf"/>
+<circle cx="555.5" cy="88.6" r="3" fill="#7b2cbf"/>
+<circle cx="616.2" cy="167.5" r="3" fill="#7b2cbf"/>
+<circle cx="676.9" cy="272.0" r="3" fill="#7b2cbf"/>
+<circle cx="940.0" cy="390.0" r="3" fill="#7b2cbf"/>
+<text x="500" y="462" fill="#7b2cbf" font-size="12">Layer 0 output match</text>
+<polyline points="90.0,66.0 171.0,66.5 251.9,66.4 332.9,66.4 494.8,69.6 555.5,94.1 616.2,189.2 676.9,315.0 940.0,417.9" fill="none" stroke="#40916c" stroke-width="2"/>
+<circle cx="90.0" cy="66.0" r="3" fill="#40916c"/>
+<circle cx="171.0" cy="66.5" r="3" fill="#40916c"/>
+<circle cx="251.9" cy="66.4" r="3" fill="#40916c"/>
+<circle cx="332.9" cy="66.4" r="3" fill="#40916c"/>
+<circle cx="494.8" cy="69.6" r="3" fill="#40916c"/>
+<circle cx="555.5" cy="94.1" r="3" fill="#40916c"/>
+<circle cx="616.2" cy="189.2" r="3" fill="#40916c"/>
+<circle cx="676.9" cy="315.0" r="3" fill="#40916c"/>
+<circle cx="940.0" cy="417.9" r="3" fill="#40916c"/>
+<text x="705" y="462" fill="#40916c" font-size="12">Layer 1 output match</text>
+</svg>

@@ -1,0 +1,768 @@
+{
+  "bounds": [
+    {
+      "input_bits": 12,
+      "exp_bits": 16,
+      "zero_at_or_below": -48266,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -96531,
+      "zero_raw_grid_boundary_den": 8192,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        1.52587890625e-05,
+        1.0,
+        1.000244140625
+      ],
+      "reduced_entries": 48266,
+      "old_entries": 241665,
+      "reduced_bytes": 386128,
+      "old_bytes": 1933320
+    },
+    {
+      "input_bits": 14,
+      "exp_bits": 16,
+      "zero_at_or_below": -193061,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -386121,
+      "zero_raw_grid_boundary_den": 32768,
+      "midpoint_inclusive": false,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        1.52587890625e-05,
+        1.0,
+        1.00006103515625
+      ],
+      "reduced_entries": 193061,
+      "old_entries": 966657,
+      "reduced_bytes": 1544488,
+      "old_bytes": 7733256
+    },
+    {
+      "input_bits": 16,
+      "exp_bits": 16,
+      "zero_at_or_below": -772244,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -1544487,
+      "zero_raw_grid_boundary_den": 131072,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        1.52587890625e-05,
+        1.0,
+        1.0000152587890625
+      ],
+      "reduced_entries": 772244,
+      "old_entries": 3866625,
+      "reduced_bytes": 6177952,
+      "old_bytes": 30933000
+    },
+    {
+      "input_bits": 18,
+      "exp_bits": 16,
+      "zero_at_or_below": -3088975,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -6177949,
+      "zero_raw_grid_boundary_den": 524288,
+      "midpoint_inclusive": false,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        1.52587890625e-05,
+        1.0,
+        1.0
+      ],
+      "reduced_entries": 3088975,
+      "old_entries": 15466497,
+      "reduced_bytes": 24711800,
+      "old_bytes": 123731976
+    },
+    {
+      "input_bits": 20,
+      "exp_bits": 16,
+      "zero_at_or_below": -12355898,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -24711795,
+      "zero_raw_grid_boundary_den": 2097152,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        1.52587890625e-05,
+        1.0,
+        1.0
+      ],
+      "reduced_entries": 12355898,
+      "old_entries": 61865985,
+      "reduced_bytes": 98847184,
+      "old_bytes": 494927880
+    },
+    {
+      "input_bits": 22,
+      "exp_bits": 16,
+      "zero_at_or_below": -49423590,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -98847179,
+      "zero_raw_grid_boundary_den": 8388608,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        1.52587890625e-05,
+        1.0,
+        1.0
+      ],
+      "reduced_entries": 49423590,
+      "old_entries": 247463937,
+      "reduced_bytes": 395388720,
+      "old_bytes": 1979711496
+    },
+    {
+      "input_bits": 24,
+      "exp_bits": 16,
+      "zero_at_or_below": -197694360,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -395388719,
+      "zero_raw_grid_boundary_den": 33554432,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        1.52587890625e-05,
+        1.0,
+        1.0
+      ],
+      "reduced_entries": 197694360,
+      "old_entries": 989855745,
+      "reduced_bytes": 1581554880,
+      "old_bytes": 7918845960
+    },
+    {
+      "input_bits": 12,
+      "exp_bits": 20,
+      "zero_at_or_below": -59622,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -119243,
+      "zero_raw_grid_boundary_den": 8192,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        9.5367431640625e-07,
+        1.0,
+        1.000244140625
+      ],
+      "reduced_entries": 59622,
+      "old_entries": 241665,
+      "reduced_bytes": 476976,
+      "old_bytes": 1933320
+    },
+    {
+      "input_bits": 14,
+      "exp_bits": 20,
+      "zero_at_or_below": -238487,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -476973,
+      "zero_raw_grid_boundary_den": 32768,
+      "midpoint_inclusive": false,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        9.5367431640625e-07,
+        1.0,
+        1.00006103515625
+      ],
+      "reduced_entries": 238487,
+      "old_entries": 966657,
+      "reduced_bytes": 1907896,
+      "old_bytes": 7733256
+    },
+    {
+      "input_bits": 16,
+      "exp_bits": 20,
+      "zero_at_or_below": -953948,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -1907895,
+      "zero_raw_grid_boundary_den": 131072,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        9.5367431640625e-07,
+        1.0,
+        1.0000152587890625
+      ],
+      "reduced_entries": 953948,
+      "old_entries": 3866625,
+      "reduced_bytes": 7631584,
+      "old_bytes": 30933000
+    },
+    {
+      "input_bits": 18,
+      "exp_bits": 20,
+      "zero_at_or_below": -3815792,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -7631583,
+      "zero_raw_grid_boundary_den": 524288,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        9.5367431640625e-07,
+        1.0,
+        1.0000038146972656
+      ],
+      "reduced_entries": 3815792,
+      "old_entries": 15466497,
+      "reduced_bytes": 30526336,
+      "old_bytes": 123731976
+    },
+    {
+      "input_bits": 20,
+      "exp_bits": 20,
+      "zero_at_or_below": -15263168,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -30526335,
+      "zero_raw_grid_boundary_den": 2097152,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        9.5367431640625e-07,
+        1.0,
+        1.0000009536743164
+      ],
+      "reduced_entries": 15263168,
+      "old_entries": 61865985,
+      "reduced_bytes": 122105344,
+      "old_bytes": 494927880
+    },
+    {
+      "input_bits": 22,
+      "exp_bits": 20,
+      "zero_at_or_below": -61052670,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -122105339,
+      "zero_raw_grid_boundary_den": 8388608,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        9.5367431640625e-07,
+        1.0,
+        1.0
+      ],
+      "reduced_entries": 61052670,
+      "old_entries": 247463937,
+      "reduced_bytes": 488421360,
+      "old_bytes": 1979711496
+    },
+    {
+      "input_bits": 24,
+      "exp_bits": 20,
+      "zero_at_or_below": -244210680,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -488421359,
+      "zero_raw_grid_boundary_den": 33554432,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        9.5367431640625e-07,
+        1.0,
+        1.0
+      ],
+      "reduced_entries": 244210680,
+      "old_entries": 989855745,
+      "reduced_bytes": 1953685440,
+      "old_bytes": 7918845960
+    },
+    {
+      "input_bits": 12,
+      "exp_bits": 24,
+      "zero_at_or_below": -70979,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -141957,
+      "zero_raw_grid_boundary_den": 8192,
+      "midpoint_inclusive": false,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        5.960464477539063e-08,
+        1.0,
+        1.0002442002296448
+      ],
+      "reduced_entries": 70979,
+      "old_entries": 241665,
+      "reduced_bytes": 567832,
+      "old_bytes": 1933320
+    },
+    {
+      "input_bits": 14,
+      "exp_bits": 24,
+      "zero_at_or_below": -283914,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -567827,
+      "zero_raw_grid_boundary_den": 32768,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        5.960464477539063e-08,
+        1.0,
+        1.00006103515625
+      ],
+      "reduced_entries": 283914,
+      "old_entries": 966657,
+      "reduced_bytes": 2271312,
+      "old_bytes": 7733256
+    },
+    {
+      "input_bits": 16,
+      "exp_bits": 24,
+      "zero_at_or_below": -1135653,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -2271305,
+      "zero_raw_grid_boundary_den": 131072,
+      "midpoint_inclusive": false,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        5.960464477539063e-08,
+        1.0,
+        1.0000152587890625
+      ],
+      "reduced_entries": 1135653,
+      "old_entries": 3866625,
+      "reduced_bytes": 9085224,
+      "old_bytes": 30933000
+    },
+    {
+      "input_bits": 18,
+      "exp_bits": 24,
+      "zero_at_or_below": -4542610,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -9085219,
+      "zero_raw_grid_boundary_den": 524288,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        5.960464477539063e-08,
+        1.0,
+        1.0000038146972656
+      ],
+      "reduced_entries": 4542610,
+      "old_entries": 15466497,
+      "reduced_bytes": 36340880,
+      "old_bytes": 123731976
+    },
+    {
+      "input_bits": 20,
+      "exp_bits": 24,
+      "zero_at_or_below": -18170438,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -36340875,
+      "zero_raw_grid_boundary_den": 2097152,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        5.960464477539063e-08,
+        1.0,
+        1.0000009536743164
+      ],
+      "reduced_entries": 18170438,
+      "old_entries": 61865985,
+      "reduced_bytes": 145363504,
+      "old_bytes": 494927880
+    },
+    {
+      "input_bits": 22,
+      "exp_bits": 24,
+      "zero_at_or_below": -72681750,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -145363499,
+      "zero_raw_grid_boundary_den": 8388608,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        5.960464477539063e-08,
+        1.0,
+        1.000000238418579
+      ],
+      "reduced_entries": 72681750,
+      "old_entries": 247463937,
+      "reduced_bytes": 581454000,
+      "old_bytes": 1979711496
+    },
+    {
+      "input_bits": 24,
+      "exp_bits": 24,
+      "zero_at_or_below": -290727000,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -581453999,
+      "zero_raw_grid_boundary_den": 33554432,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        5.960464477539063e-08,
+        1.0,
+        1.0000000596046448
+      ],
+      "reduced_entries": 290727000,
+      "old_entries": 989855745,
+      "reduced_bytes": 2325816000,
+      "old_bytes": 7918845960
+    },
+    {
+      "input_bits": 12,
+      "exp_bits": 27,
+      "zero_at_or_below": -79496,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -158991,
+      "zero_raw_grid_boundary_den": 8192,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        7.450580596923828e-09,
+        1.0,
+        1.0002441704273224
+      ],
+      "reduced_entries": 79496,
+      "old_entries": 241665,
+      "reduced_bytes": 635968,
+      "old_bytes": 1933320
+    },
+    {
+      "input_bits": 14,
+      "exp_bits": 27,
+      "zero_at_or_below": -317983,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -635965,
+      "zero_raw_grid_boundary_den": 32768,
+      "midpoint_inclusive": false,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        7.450580596923828e-09,
+        1.0,
+        1.00006103515625
+      ],
+      "reduced_entries": 317983,
+      "old_entries": 966657,
+      "reduced_bytes": 2543864,
+      "old_bytes": 7733256
+    },
+    {
+      "input_bits": 16,
+      "exp_bits": 27,
+      "zero_at_or_below": -1271931,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -2543861,
+      "zero_raw_grid_boundary_den": 131072,
+      "midpoint_inclusive": false,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        7.450580596923828e-09,
+        1.0,
+        1.0000152587890625
+      ],
+      "reduced_entries": 1271931,
+      "old_entries": 3866625,
+      "reduced_bytes": 10175448,
+      "old_bytes": 30933000
+    },
+    {
+      "input_bits": 18,
+      "exp_bits": 27,
+      "zero_at_or_below": -5087723,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -10175445,
+      "zero_raw_grid_boundary_den": 524288,
+      "midpoint_inclusive": false,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        7.450580596923828e-09,
+        1.0,
+        1.0000038146972656
+      ],
+      "reduced_entries": 5087723,
+      "old_entries": 15466497,
+      "reduced_bytes": 40701784,
+      "old_bytes": 123731976
+    },
+    {
+      "input_bits": 20,
+      "exp_bits": 27,
+      "zero_at_or_below": -20350890,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -40701779,
+      "zero_raw_grid_boundary_den": 2097152,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        7.450580596923828e-09,
+        1.0,
+        1.0000009536743164
+      ],
+      "reduced_entries": 20350890,
+      "old_entries": 61865985,
+      "reduced_bytes": 162807120,
+      "old_bytes": 494927880
+    },
+    {
+      "input_bits": 22,
+      "exp_bits": 27,
+      "zero_at_or_below": -81403560,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -162807119,
+      "zero_raw_grid_boundary_den": 8388608,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        7.450580596923828e-09,
+        1.0,
+        1.000000238418579
+      ],
+      "reduced_entries": 81403560,
+      "old_entries": 247463937,
+      "reduced_bytes": 651228480,
+      "old_bytes": 1979711496
+    },
+    {
+      "input_bits": 24,
+      "exp_bits": 27,
+      "zero_at_or_below": -325614240,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -651228479,
+      "zero_raw_grid_boundary_den": 33554432,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        7.450580596923828e-09,
+        1.0,
+        1.0000000596046448
+      ],
+      "reduced_entries": 325614240,
+      "old_entries": 989855745,
+      "reduced_bytes": 2604913920,
+      "old_bytes": 7918845960
+    },
+    {
+      "input_bits": 12,
+      "exp_bits": 30,
+      "zero_at_or_below": -88014,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -176027,
+      "zero_raw_grid_boundary_den": 8192,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        9.313225746154785e-10,
+        1.0,
+        1.0002441704273224
+      ],
+      "reduced_entries": 88014,
+      "old_entries": 241665,
+      "reduced_bytes": 704112,
+      "old_bytes": 1933320
+    },
+    {
+      "input_bits": 14,
+      "exp_bits": 30,
+      "zero_at_or_below": -352053,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -704105,
+      "zero_raw_grid_boundary_den": 32768,
+      "midpoint_inclusive": false,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        9.313225746154785e-10,
+        1.0,
+        1.0000610370188951
+      ],
+      "reduced_entries": 352053,
+      "old_entries": 966657,
+      "reduced_bytes": 2816424,
+      "old_bytes": 7733256
+    },
+    {
+      "input_bits": 16,
+      "exp_bits": 30,
+      "zero_at_or_below": -1408209,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -2816417,
+      "zero_raw_grid_boundary_den": 131072,
+      "midpoint_inclusive": false,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        9.313225746154785e-10,
+        1.0,
+        1.0000152587890625
+      ],
+      "reduced_entries": 1408209,
+      "old_entries": 3866625,
+      "reduced_bytes": 11265672,
+      "old_bytes": 30933000
+    },
+    {
+      "input_bits": 18,
+      "exp_bits": 30,
+      "zero_at_or_below": -5632836,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -11265671,
+      "zero_raw_grid_boundary_den": 524288,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        9.313225746154785e-10,
+        1.0,
+        1.0000038146972656
+      ],
+      "reduced_entries": 5632836,
+      "old_entries": 15466497,
+      "reduced_bytes": 45062688,
+      "old_bytes": 123731976
+    },
+    {
+      "input_bits": 20,
+      "exp_bits": 30,
+      "zero_at_or_below": -22531343,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -45062685,
+      "zero_raw_grid_boundary_den": 2097152,
+      "midpoint_inclusive": false,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        9.313225746154785e-10,
+        1.0,
+        1.0000009536743164
+      ],
+      "reduced_entries": 22531343,
+      "old_entries": 61865985,
+      "reduced_bytes": 180250744,
+      "old_bytes": 494927880
+    },
+    {
+      "input_bits": 22,
+      "exp_bits": 30,
+      "zero_at_or_below": -90125370,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -180250739,
+      "zero_raw_grid_boundary_den": 8388608,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        9.313225746154785e-10,
+        1.0,
+        1.000000238418579
+      ],
+      "reduced_entries": 90125370,
+      "old_entries": 247463937,
+      "reduced_bytes": 721002960,
+      "old_bytes": 1979711496
+    },
+    {
+      "input_bits": 24,
+      "exp_bits": 30,
+      "zero_at_or_below": -360501480,
+      "upper": 0,
+      "zero_raw_grid_boundary_num": -721002959,
+      "zero_raw_grid_boundary_den": 33554432,
+      "midpoint_inclusive": true,
+      "adjacent_outputs": [
+        0.0,
+        0.0,
+        9.313225746154785e-10,
+        1.0,
+        1.0000000596046448
+      ],
+      "reduced_entries": 360501480,
+      "old_entries": 989855745,
+      "reduced_bytes": 2884011840,
+      "old_bytes": 7918845960
+    }
+  ],
+  "measured": [
+    {
+      "input_bits": 12,
+      "output_bits": 27,
+      "entries": 79496,
+      "array_bytes": 635968,
+      "build_seconds": 0.001549056963995099,
+      "queries": 1000000,
+      "lookup_seconds": 0.003078131005167961,
+      "lookup_checksum": 6893305112463,
+      "sha256": "d60e48f071d085f73d59325436f4da5e5d2cdd4ef5a404b3311ea151a77cf9ea",
+      "file": "table_12_27.npy"
+    },
+    {
+      "input_bits": 14,
+      "output_bits": 27,
+      "entries": 317983,
+      "array_bytes": 2543864,
+      "build_seconds": 0.004572175908833742,
+      "queries": 1000000,
+      "lookup_seconds": 0.004579508909955621,
+      "lookup_checksum": 6892676054646,
+      "sha256": "8d1446eb609fcd87e3101c14b556807e1642b13cf265c0d13a99b1d12a7a8ca4",
+      "file": "table_14_27.npy"
+    },
+    {
+      "input_bits": 16,
+      "output_bits": 27,
+      "entries": 1271931,
+      "array_bytes": 10175448,
+      "build_seconds": 0.011098244925960898,
+      "queries": 1000000,
+      "lookup_seconds": 0.004130376968532801,
+      "lookup_checksum": 6892126960373,
+      "sha256": "06c645e90ee25310397eb971529adfc542d4385ff7a5d84e0efeea875ce76f3a",
+      "file": "table_16_27.npy"
+    },
+    {
+      "input_bits": 18,
+      "output_bits": 27,
+      "entries": 5087723,
+      "array_bytes": 40701784,
+      "build_seconds": 0.042209564009681344,
+      "queries": 1000000,
+      "lookup_seconds": 0.005584617843851447,
+      "lookup_checksum": 6892318486577,
+      "sha256": "dbf5e5885aaca6ed183bebe50d40b2f3ca8803411f6eaa24f76c52ff023a64b4",
+      "file": "table_18_27.npy"
+    },
+    {
+      "input_bits": 20,
+      "output_bits": 27,
+      "entries": 20350890,
+      "array_bytes": 162807120,
+      "build_seconds": 0.1894212500192225,
+      "queries": 1000000,
+      "lookup_seconds": 0.011079403106123209,
+      "lookup_checksum": 6892357302934,
+      "sha256": "57090297b2d49614e1e455ae2784bf38552f49c120e55472064e31408912b68e",
+      "file": "table_20_27.npy"
+    }
+  ],
+  "platform": "Linux-6.6.102-8.0.2.alnx4.x86_64-x86_64-with-glibc2.38",
+  "scope": "single-thread NumPy build and index only; file write, commitment and proof excluded; float64 exp/RNE numerical values"
+}

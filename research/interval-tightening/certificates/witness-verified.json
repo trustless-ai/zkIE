@@ -1,0 +1,1395 @@
+{
+  "scope": "continuous exact Exp, fixed 8/8 baseline, witness derived from saved offline x; no native kernel claim",
+  "index": 93658,
+  "coordinates": [
+    2,
+    0,
+    9,
+    53,
+    53
+  ],
+  "x": "-63597/1048576",
+  "baseline_x_integer": -16,
+  "baseline_y_integer": 240,
+  "reference_interval": [
+    "1234811878847994687638821014082888503293669213219073984771233666056055654843566331694484761936651221544460124893451060739502808536974923417393077587315405342632291663431921/1312022000635535264839584319234502442573907960832454738013118357137088637281925452891494911333395379417252687038567390340804011092284444839347502941892147353634209792000000",
+    "64990098886736562507306369162257289647035221748372314991282465194038412538312262914308849415268376416683829547793423139224479955491362238577171572680901725395623054368791/69053789507133434991557069433394865398626734780655512527006229323004665120101339625868153228073441021960667738871967912673895320646549728386710681152218281770221568000000"
+  ],
+  "baseline_absolute_error_lower": "4791253252180376851710714800542463380630499938647667883935206240035057391761219608708282561593053340785730794794132294999048137958256380504793579291517198600219983431921/1312022000635535264839584319234502442573907960832454738013118357137088637281925452891494911333395379417252687038567390340804011092284444839347502941892147353634209792000000",
+  "lower_decimal": 0.003651808620480086,
+  "search_max_bits": 20,
+  "certificate_minimum_added_bits": 2,
+  "minimum_candidates": [
+    {
+      "b": 9,
+      "p": 9,
+      "delta_input_bits": 1,
+      "delta_output_bits": 1,
+      "hint_upper": "3/1024",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 10,
+      "p": 8,
+      "delta_input_bits": 2,
+      "delta_output_bits": 0,
+      "hint_upper": "3/1024",
+      "hint_upper_le_witness_lower": true
+    }
+  ],
+  "records": [
+    {
+      "b": 8,
+      "p": 8,
+      "delta_input_bits": 0,
+      "delta_output_bits": 0,
+      "hint_upper": "3/512",
+      "hint_upper_le_witness_lower": false
+    },
+    {
+      "b": 8,
+      "p": 9,
+      "delta_input_bits": 0,
+      "delta_output_bits": 1,
+      "hint_upper": "5/1024",
+      "hint_upper_le_witness_lower": false
+    },
+    {
+      "b": 8,
+      "p": 10,
+      "delta_input_bits": 0,
+      "delta_output_bits": 2,
+      "hint_upper": "9/2048",
+      "hint_upper_le_witness_lower": false
+    },
+    {
+      "b": 8,
+      "p": 11,
+      "delta_input_bits": 0,
+      "delta_output_bits": 3,
+      "hint_upper": "17/4096",
+      "hint_upper_le_witness_lower": false
+    },
+    {
+      "b": 8,
+      "p": 12,
+      "delta_input_bits": 0,
+      "delta_output_bits": 4,
+      "hint_upper": "33/8192",
+      "hint_upper_le_witness_lower": false
+    },
+    {
+      "b": 8,
+      "p": 13,
+      "delta_input_bits": 0,
+      "delta_output_bits": 5,
+      "hint_upper": "65/16384",
+      "hint_upper_le_witness_lower": false
+    },
+    {
+      "b": 8,
+      "p": 14,
+      "delta_input_bits": 0,
+      "delta_output_bits": 6,
+      "hint_upper": "129/32768",
+      "hint_upper_le_witness_lower": false
+    },
+    {
+      "b": 8,
+      "p": 15,
+      "delta_input_bits": 0,
+      "delta_output_bits": 7,
+      "hint_upper": "257/65536",
+      "hint_upper_le_witness_lower": false
+    },
+    {
+      "b": 8,
+      "p": 16,
+      "delta_input_bits": 0,
+      "delta_output_bits": 8,
+      "hint_upper": "513/131072",
+      "hint_upper_le_witness_lower": false
+    },
+    {
+      "b": 8,
+      "p": 17,
+      "delta_input_bits": 0,
+      "delta_output_bits": 9,
+      "hint_upper": "1025/262144",
+      "hint_upper_le_witness_lower": false
+    },
+    {
+      "b": 8,
+      "p": 18,
+      "delta_input_bits": 0,
+      "delta_output_bits": 10,
+      "hint_upper": "2049/524288",
+      "hint_upper_le_witness_lower": false
+    },
+    {
+      "b": 8,
+      "p": 19,
+      "delta_input_bits": 0,
+      "delta_output_bits": 11,
+      "hint_upper": "4097/1048576",
+      "hint_upper_le_witness_lower": false
+    },
+    {
+      "b": 8,
+      "p": 20,
+      "delta_input_bits": 0,
+      "delta_output_bits": 12,
+      "hint_upper": "8193/2097152",
+      "hint_upper_le_witness_lower": false
+    },
+    {
+      "b": 9,
+      "p": 8,
+      "delta_input_bits": 1,
+      "delta_output_bits": 0,
+      "hint_upper": "1/256",
+      "hint_upper_le_witness_lower": false
+    },
+    {
+      "b": 9,
+      "p": 9,
+      "delta_input_bits": 1,
+      "delta_output_bits": 1,
+      "hint_upper": "3/1024",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 9,
+      "p": 10,
+      "delta_input_bits": 1,
+      "delta_output_bits": 2,
+      "hint_upper": "5/2048",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 9,
+      "p": 11,
+      "delta_input_bits": 1,
+      "delta_output_bits": 3,
+      "hint_upper": "9/4096",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 9,
+      "p": 12,
+      "delta_input_bits": 1,
+      "delta_output_bits": 4,
+      "hint_upper": "17/8192",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 9,
+      "p": 13,
+      "delta_input_bits": 1,
+      "delta_output_bits": 5,
+      "hint_upper": "33/16384",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 9,
+      "p": 14,
+      "delta_input_bits": 1,
+      "delta_output_bits": 6,
+      "hint_upper": "65/32768",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 9,
+      "p": 15,
+      "delta_input_bits": 1,
+      "delta_output_bits": 7,
+      "hint_upper": "129/65536",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 9,
+      "p": 16,
+      "delta_input_bits": 1,
+      "delta_output_bits": 8,
+      "hint_upper": "257/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 9,
+      "p": 17,
+      "delta_input_bits": 1,
+      "delta_output_bits": 9,
+      "hint_upper": "513/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 9,
+      "p": 18,
+      "delta_input_bits": 1,
+      "delta_output_bits": 10,
+      "hint_upper": "1025/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 9,
+      "p": 19,
+      "delta_input_bits": 1,
+      "delta_output_bits": 11,
+      "hint_upper": "2049/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 9,
+      "p": 20,
+      "delta_input_bits": 1,
+      "delta_output_bits": 12,
+      "hint_upper": "4097/2097152",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 10,
+      "p": 8,
+      "delta_input_bits": 2,
+      "delta_output_bits": 0,
+      "hint_upper": "3/1024",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 10,
+      "p": 9,
+      "delta_input_bits": 2,
+      "delta_output_bits": 1,
+      "hint_upper": "1/512",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 10,
+      "p": 10,
+      "delta_input_bits": 2,
+      "delta_output_bits": 2,
+      "hint_upper": "3/2048",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 10,
+      "p": 11,
+      "delta_input_bits": 2,
+      "delta_output_bits": 3,
+      "hint_upper": "5/4096",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 10,
+      "p": 12,
+      "delta_input_bits": 2,
+      "delta_output_bits": 4,
+      "hint_upper": "9/8192",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 10,
+      "p": 13,
+      "delta_input_bits": 2,
+      "delta_output_bits": 5,
+      "hint_upper": "17/16384",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 10,
+      "p": 14,
+      "delta_input_bits": 2,
+      "delta_output_bits": 6,
+      "hint_upper": "33/32768",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 10,
+      "p": 15,
+      "delta_input_bits": 2,
+      "delta_output_bits": 7,
+      "hint_upper": "65/65536",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 10,
+      "p": 16,
+      "delta_input_bits": 2,
+      "delta_output_bits": 8,
+      "hint_upper": "129/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 10,
+      "p": 17,
+      "delta_input_bits": 2,
+      "delta_output_bits": 9,
+      "hint_upper": "257/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 10,
+      "p": 18,
+      "delta_input_bits": 2,
+      "delta_output_bits": 10,
+      "hint_upper": "513/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 10,
+      "p": 19,
+      "delta_input_bits": 2,
+      "delta_output_bits": 11,
+      "hint_upper": "1025/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 10,
+      "p": 20,
+      "delta_input_bits": 2,
+      "delta_output_bits": 12,
+      "hint_upper": "2049/2097152",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 11,
+      "p": 8,
+      "delta_input_bits": 3,
+      "delta_output_bits": 0,
+      "hint_upper": "5/2048",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 11,
+      "p": 9,
+      "delta_input_bits": 3,
+      "delta_output_bits": 1,
+      "hint_upper": "3/2048",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 11,
+      "p": 10,
+      "delta_input_bits": 3,
+      "delta_output_bits": 2,
+      "hint_upper": "1/1024",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 11,
+      "p": 11,
+      "delta_input_bits": 3,
+      "delta_output_bits": 3,
+      "hint_upper": "3/4096",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 11,
+      "p": 12,
+      "delta_input_bits": 3,
+      "delta_output_bits": 4,
+      "hint_upper": "5/8192",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 11,
+      "p": 13,
+      "delta_input_bits": 3,
+      "delta_output_bits": 5,
+      "hint_upper": "9/16384",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 11,
+      "p": 14,
+      "delta_input_bits": 3,
+      "delta_output_bits": 6,
+      "hint_upper": "17/32768",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 11,
+      "p": 15,
+      "delta_input_bits": 3,
+      "delta_output_bits": 7,
+      "hint_upper": "33/65536",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 11,
+      "p": 16,
+      "delta_input_bits": 3,
+      "delta_output_bits": 8,
+      "hint_upper": "65/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 11,
+      "p": 17,
+      "delta_input_bits": 3,
+      "delta_output_bits": 9,
+      "hint_upper": "129/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 11,
+      "p": 18,
+      "delta_input_bits": 3,
+      "delta_output_bits": 10,
+      "hint_upper": "257/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 11,
+      "p": 19,
+      "delta_input_bits": 3,
+      "delta_output_bits": 11,
+      "hint_upper": "513/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 11,
+      "p": 20,
+      "delta_input_bits": 3,
+      "delta_output_bits": 12,
+      "hint_upper": "1025/2097152",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 12,
+      "p": 8,
+      "delta_input_bits": 4,
+      "delta_output_bits": 0,
+      "hint_upper": "9/4096",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 12,
+      "p": 9,
+      "delta_input_bits": 4,
+      "delta_output_bits": 1,
+      "hint_upper": "5/4096",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 12,
+      "p": 10,
+      "delta_input_bits": 4,
+      "delta_output_bits": 2,
+      "hint_upper": "3/4096",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 12,
+      "p": 11,
+      "delta_input_bits": 4,
+      "delta_output_bits": 3,
+      "hint_upper": "1/2048",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 12,
+      "p": 12,
+      "delta_input_bits": 4,
+      "delta_output_bits": 4,
+      "hint_upper": "3/8192",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 12,
+      "p": 13,
+      "delta_input_bits": 4,
+      "delta_output_bits": 5,
+      "hint_upper": "5/16384",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 12,
+      "p": 14,
+      "delta_input_bits": 4,
+      "delta_output_bits": 6,
+      "hint_upper": "9/32768",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 12,
+      "p": 15,
+      "delta_input_bits": 4,
+      "delta_output_bits": 7,
+      "hint_upper": "17/65536",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 12,
+      "p": 16,
+      "delta_input_bits": 4,
+      "delta_output_bits": 8,
+      "hint_upper": "33/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 12,
+      "p": 17,
+      "delta_input_bits": 4,
+      "delta_output_bits": 9,
+      "hint_upper": "65/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 12,
+      "p": 18,
+      "delta_input_bits": 4,
+      "delta_output_bits": 10,
+      "hint_upper": "129/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 12,
+      "p": 19,
+      "delta_input_bits": 4,
+      "delta_output_bits": 11,
+      "hint_upper": "257/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 12,
+      "p": 20,
+      "delta_input_bits": 4,
+      "delta_output_bits": 12,
+      "hint_upper": "513/2097152",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 13,
+      "p": 8,
+      "delta_input_bits": 5,
+      "delta_output_bits": 0,
+      "hint_upper": "17/8192",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 13,
+      "p": 9,
+      "delta_input_bits": 5,
+      "delta_output_bits": 1,
+      "hint_upper": "9/8192",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 13,
+      "p": 10,
+      "delta_input_bits": 5,
+      "delta_output_bits": 2,
+      "hint_upper": "5/8192",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 13,
+      "p": 11,
+      "delta_input_bits": 5,
+      "delta_output_bits": 3,
+      "hint_upper": "3/8192",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 13,
+      "p": 12,
+      "delta_input_bits": 5,
+      "delta_output_bits": 4,
+      "hint_upper": "1/4096",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 13,
+      "p": 13,
+      "delta_input_bits": 5,
+      "delta_output_bits": 5,
+      "hint_upper": "3/16384",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 13,
+      "p": 14,
+      "delta_input_bits": 5,
+      "delta_output_bits": 6,
+      "hint_upper": "5/32768",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 13,
+      "p": 15,
+      "delta_input_bits": 5,
+      "delta_output_bits": 7,
+      "hint_upper": "9/65536",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 13,
+      "p": 16,
+      "delta_input_bits": 5,
+      "delta_output_bits": 8,
+      "hint_upper": "17/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 13,
+      "p": 17,
+      "delta_input_bits": 5,
+      "delta_output_bits": 9,
+      "hint_upper": "33/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 13,
+      "p": 18,
+      "delta_input_bits": 5,
+      "delta_output_bits": 10,
+      "hint_upper": "65/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 13,
+      "p": 19,
+      "delta_input_bits": 5,
+      "delta_output_bits": 11,
+      "hint_upper": "129/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 13,
+      "p": 20,
+      "delta_input_bits": 5,
+      "delta_output_bits": 12,
+      "hint_upper": "257/2097152",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 14,
+      "p": 8,
+      "delta_input_bits": 6,
+      "delta_output_bits": 0,
+      "hint_upper": "33/16384",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 14,
+      "p": 9,
+      "delta_input_bits": 6,
+      "delta_output_bits": 1,
+      "hint_upper": "17/16384",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 14,
+      "p": 10,
+      "delta_input_bits": 6,
+      "delta_output_bits": 2,
+      "hint_upper": "9/16384",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 14,
+      "p": 11,
+      "delta_input_bits": 6,
+      "delta_output_bits": 3,
+      "hint_upper": "5/16384",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 14,
+      "p": 12,
+      "delta_input_bits": 6,
+      "delta_output_bits": 4,
+      "hint_upper": "3/16384",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 14,
+      "p": 13,
+      "delta_input_bits": 6,
+      "delta_output_bits": 5,
+      "hint_upper": "1/8192",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 14,
+      "p": 14,
+      "delta_input_bits": 6,
+      "delta_output_bits": 6,
+      "hint_upper": "3/32768",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 14,
+      "p": 15,
+      "delta_input_bits": 6,
+      "delta_output_bits": 7,
+      "hint_upper": "5/65536",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 14,
+      "p": 16,
+      "delta_input_bits": 6,
+      "delta_output_bits": 8,
+      "hint_upper": "9/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 14,
+      "p": 17,
+      "delta_input_bits": 6,
+      "delta_output_bits": 9,
+      "hint_upper": "17/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 14,
+      "p": 18,
+      "delta_input_bits": 6,
+      "delta_output_bits": 10,
+      "hint_upper": "33/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 14,
+      "p": 19,
+      "delta_input_bits": 6,
+      "delta_output_bits": 11,
+      "hint_upper": "65/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 14,
+      "p": 20,
+      "delta_input_bits": 6,
+      "delta_output_bits": 12,
+      "hint_upper": "129/2097152",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 15,
+      "p": 8,
+      "delta_input_bits": 7,
+      "delta_output_bits": 0,
+      "hint_upper": "65/32768",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 15,
+      "p": 9,
+      "delta_input_bits": 7,
+      "delta_output_bits": 1,
+      "hint_upper": "33/32768",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 15,
+      "p": 10,
+      "delta_input_bits": 7,
+      "delta_output_bits": 2,
+      "hint_upper": "17/32768",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 15,
+      "p": 11,
+      "delta_input_bits": 7,
+      "delta_output_bits": 3,
+      "hint_upper": "9/32768",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 15,
+      "p": 12,
+      "delta_input_bits": 7,
+      "delta_output_bits": 4,
+      "hint_upper": "5/32768",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 15,
+      "p": 13,
+      "delta_input_bits": 7,
+      "delta_output_bits": 5,
+      "hint_upper": "3/32768",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 15,
+      "p": 14,
+      "delta_input_bits": 7,
+      "delta_output_bits": 6,
+      "hint_upper": "1/16384",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 15,
+      "p": 15,
+      "delta_input_bits": 7,
+      "delta_output_bits": 7,
+      "hint_upper": "3/65536",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 15,
+      "p": 16,
+      "delta_input_bits": 7,
+      "delta_output_bits": 8,
+      "hint_upper": "5/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 15,
+      "p": 17,
+      "delta_input_bits": 7,
+      "delta_output_bits": 9,
+      "hint_upper": "9/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 15,
+      "p": 18,
+      "delta_input_bits": 7,
+      "delta_output_bits": 10,
+      "hint_upper": "17/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 15,
+      "p": 19,
+      "delta_input_bits": 7,
+      "delta_output_bits": 11,
+      "hint_upper": "33/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 15,
+      "p": 20,
+      "delta_input_bits": 7,
+      "delta_output_bits": 12,
+      "hint_upper": "65/2097152",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 16,
+      "p": 8,
+      "delta_input_bits": 8,
+      "delta_output_bits": 0,
+      "hint_upper": "129/65536",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 16,
+      "p": 9,
+      "delta_input_bits": 8,
+      "delta_output_bits": 1,
+      "hint_upper": "65/65536",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 16,
+      "p": 10,
+      "delta_input_bits": 8,
+      "delta_output_bits": 2,
+      "hint_upper": "33/65536",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 16,
+      "p": 11,
+      "delta_input_bits": 8,
+      "delta_output_bits": 3,
+      "hint_upper": "17/65536",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 16,
+      "p": 12,
+      "delta_input_bits": 8,
+      "delta_output_bits": 4,
+      "hint_upper": "9/65536",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 16,
+      "p": 13,
+      "delta_input_bits": 8,
+      "delta_output_bits": 5,
+      "hint_upper": "5/65536",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 16,
+      "p": 14,
+      "delta_input_bits": 8,
+      "delta_output_bits": 6,
+      "hint_upper": "3/65536",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 16,
+      "p": 15,
+      "delta_input_bits": 8,
+      "delta_output_bits": 7,
+      "hint_upper": "1/32768",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 16,
+      "p": 16,
+      "delta_input_bits": 8,
+      "delta_output_bits": 8,
+      "hint_upper": "3/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 16,
+      "p": 17,
+      "delta_input_bits": 8,
+      "delta_output_bits": 9,
+      "hint_upper": "5/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 16,
+      "p": 18,
+      "delta_input_bits": 8,
+      "delta_output_bits": 10,
+      "hint_upper": "9/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 16,
+      "p": 19,
+      "delta_input_bits": 8,
+      "delta_output_bits": 11,
+      "hint_upper": "17/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 16,
+      "p": 20,
+      "delta_input_bits": 8,
+      "delta_output_bits": 12,
+      "hint_upper": "33/2097152",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 17,
+      "p": 8,
+      "delta_input_bits": 9,
+      "delta_output_bits": 0,
+      "hint_upper": "257/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 17,
+      "p": 9,
+      "delta_input_bits": 9,
+      "delta_output_bits": 1,
+      "hint_upper": "129/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 17,
+      "p": 10,
+      "delta_input_bits": 9,
+      "delta_output_bits": 2,
+      "hint_upper": "65/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 17,
+      "p": 11,
+      "delta_input_bits": 9,
+      "delta_output_bits": 3,
+      "hint_upper": "33/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 17,
+      "p": 12,
+      "delta_input_bits": 9,
+      "delta_output_bits": 4,
+      "hint_upper": "17/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 17,
+      "p": 13,
+      "delta_input_bits": 9,
+      "delta_output_bits": 5,
+      "hint_upper": "9/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 17,
+      "p": 14,
+      "delta_input_bits": 9,
+      "delta_output_bits": 6,
+      "hint_upper": "5/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 17,
+      "p": 15,
+      "delta_input_bits": 9,
+      "delta_output_bits": 7,
+      "hint_upper": "3/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 17,
+      "p": 16,
+      "delta_input_bits": 9,
+      "delta_output_bits": 8,
+      "hint_upper": "1/65536",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 17,
+      "p": 17,
+      "delta_input_bits": 9,
+      "delta_output_bits": 9,
+      "hint_upper": "3/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 17,
+      "p": 18,
+      "delta_input_bits": 9,
+      "delta_output_bits": 10,
+      "hint_upper": "5/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 17,
+      "p": 19,
+      "delta_input_bits": 9,
+      "delta_output_bits": 11,
+      "hint_upper": "9/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 17,
+      "p": 20,
+      "delta_input_bits": 9,
+      "delta_output_bits": 12,
+      "hint_upper": "17/2097152",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 18,
+      "p": 8,
+      "delta_input_bits": 10,
+      "delta_output_bits": 0,
+      "hint_upper": "513/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 18,
+      "p": 9,
+      "delta_input_bits": 10,
+      "delta_output_bits": 1,
+      "hint_upper": "257/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 18,
+      "p": 10,
+      "delta_input_bits": 10,
+      "delta_output_bits": 2,
+      "hint_upper": "129/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 18,
+      "p": 11,
+      "delta_input_bits": 10,
+      "delta_output_bits": 3,
+      "hint_upper": "65/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 18,
+      "p": 12,
+      "delta_input_bits": 10,
+      "delta_output_bits": 4,
+      "hint_upper": "33/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 18,
+      "p": 13,
+      "delta_input_bits": 10,
+      "delta_output_bits": 5,
+      "hint_upper": "17/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 18,
+      "p": 14,
+      "delta_input_bits": 10,
+      "delta_output_bits": 6,
+      "hint_upper": "9/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 18,
+      "p": 15,
+      "delta_input_bits": 10,
+      "delta_output_bits": 7,
+      "hint_upper": "5/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 18,
+      "p": 16,
+      "delta_input_bits": 10,
+      "delta_output_bits": 8,
+      "hint_upper": "3/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 18,
+      "p": 17,
+      "delta_input_bits": 10,
+      "delta_output_bits": 9,
+      "hint_upper": "1/131072",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 18,
+      "p": 18,
+      "delta_input_bits": 10,
+      "delta_output_bits": 10,
+      "hint_upper": "3/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 18,
+      "p": 19,
+      "delta_input_bits": 10,
+      "delta_output_bits": 11,
+      "hint_upper": "5/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 18,
+      "p": 20,
+      "delta_input_bits": 10,
+      "delta_output_bits": 12,
+      "hint_upper": "9/2097152",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 19,
+      "p": 8,
+      "delta_input_bits": 11,
+      "delta_output_bits": 0,
+      "hint_upper": "1025/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 19,
+      "p": 9,
+      "delta_input_bits": 11,
+      "delta_output_bits": 1,
+      "hint_upper": "513/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 19,
+      "p": 10,
+      "delta_input_bits": 11,
+      "delta_output_bits": 2,
+      "hint_upper": "257/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 19,
+      "p": 11,
+      "delta_input_bits": 11,
+      "delta_output_bits": 3,
+      "hint_upper": "129/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 19,
+      "p": 12,
+      "delta_input_bits": 11,
+      "delta_output_bits": 4,
+      "hint_upper": "65/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 19,
+      "p": 13,
+      "delta_input_bits": 11,
+      "delta_output_bits": 5,
+      "hint_upper": "33/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 19,
+      "p": 14,
+      "delta_input_bits": 11,
+      "delta_output_bits": 6,
+      "hint_upper": "17/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 19,
+      "p": 15,
+      "delta_input_bits": 11,
+      "delta_output_bits": 7,
+      "hint_upper": "9/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 19,
+      "p": 16,
+      "delta_input_bits": 11,
+      "delta_output_bits": 8,
+      "hint_upper": "5/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 19,
+      "p": 17,
+      "delta_input_bits": 11,
+      "delta_output_bits": 9,
+      "hint_upper": "3/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 19,
+      "p": 18,
+      "delta_input_bits": 11,
+      "delta_output_bits": 10,
+      "hint_upper": "1/262144",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 19,
+      "p": 19,
+      "delta_input_bits": 11,
+      "delta_output_bits": 11,
+      "hint_upper": "3/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 19,
+      "p": 20,
+      "delta_input_bits": 11,
+      "delta_output_bits": 12,
+      "hint_upper": "5/2097152",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 20,
+      "p": 8,
+      "delta_input_bits": 12,
+      "delta_output_bits": 0,
+      "hint_upper": "2049/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 20,
+      "p": 9,
+      "delta_input_bits": 12,
+      "delta_output_bits": 1,
+      "hint_upper": "1025/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 20,
+      "p": 10,
+      "delta_input_bits": 12,
+      "delta_output_bits": 2,
+      "hint_upper": "513/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 20,
+      "p": 11,
+      "delta_input_bits": 12,
+      "delta_output_bits": 3,
+      "hint_upper": "257/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 20,
+      "p": 12,
+      "delta_input_bits": 12,
+      "delta_output_bits": 4,
+      "hint_upper": "129/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 20,
+      "p": 13,
+      "delta_input_bits": 12,
+      "delta_output_bits": 5,
+      "hint_upper": "65/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 20,
+      "p": 14,
+      "delta_input_bits": 12,
+      "delta_output_bits": 6,
+      "hint_upper": "33/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 20,
+      "p": 15,
+      "delta_input_bits": 12,
+      "delta_output_bits": 7,
+      "hint_upper": "17/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 20,
+      "p": 16,
+      "delta_input_bits": 12,
+      "delta_output_bits": 8,
+      "hint_upper": "9/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 20,
+      "p": 17,
+      "delta_input_bits": 12,
+      "delta_output_bits": 9,
+      "hint_upper": "5/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 20,
+      "p": 18,
+      "delta_input_bits": 12,
+      "delta_output_bits": 10,
+      "hint_upper": "3/1048576",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 20,
+      "p": 19,
+      "delta_input_bits": 12,
+      "delta_output_bits": 11,
+      "hint_upper": "1/524288",
+      "hint_upper_le_witness_lower": true
+    },
+    {
+      "b": 20,
+      "p": 20,
+      "delta_input_bits": 12,
+      "delta_output_bits": 12,
+      "hint_upper": "3/2097152",
+      "hint_upper_le_witness_lower": true
+    }
+  ],
+  "caution": "certified sufficient candidates only; not proof of true minimum or exact extrema"
+}

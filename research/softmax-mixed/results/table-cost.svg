@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400"><rect width="100%" height="100%" fill="white"/><text x="75" y="25" font-family="sans-serif">Calculated reduced table entries</text><path d="M75 60 V310 H735" stroke="black" fill="none"/>
+<text x="4" y="314.0" font-size="11">1e4</text><path d="M75 310.0 H735" stroke="#ddd"/>
+<text x="4" y="264.0" font-size="11">1e5</text><path d="M75 260.0 H735" stroke="#ddd"/>
+<text x="4" y="214.0" font-size="11">1e6</text><path d="M75 210.0 H735" stroke="#ddd"/>
+<text x="4" y="164.0" font-size="11">1e7</text><path d="M75 160.0 H735" stroke="#ddd"/>
+<text x="4" y="114.0" font-size="11">1e8</text><path d="M75 110.0 H735" stroke="#ddd"/>
+<text x="4" y="64.0" font-size="11">1e9</text><path d="M75 60.0 H735" stroke="#ddd"/>
+<text x="69" y="330" font-size="12">12</text>
+<text x="179" y="330" font-size="12">14</text>
+<text x="289" y="330" font-size="12">16</text>
+<text x="399" y="330" font-size="12">18</text>
+<text x="509" y="330" font-size="12">20</text>
+<text x="619" y="330" font-size="12">22</text>
+<text x="729" y="330" font-size="12">24</text>
+<polyline points="75,265.0 185,234.9 295,204.8 405,174.7 515,144.6 625,114.5 735,84.4" fill="none" stroke="#175f87" stroke-width="2"/><text x="80" y="370" fill="#175f87" font-size="12">entries</text>
+<text x="75" y="350" font-size="12">EXP input fraction bits</text></svg>

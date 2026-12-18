@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400"><rect width="100%" height="100%" fill="white"/><text x="75" y="25" font-family="sans-serif">Maximum row L1</text><path d="M75 60 V310 H735" stroke="black" fill="none"/>
+<text x="4" y="314.0" font-size="11">1e-6</text><path d="M75 310.0 H735" stroke="#ddd"/>
+<text x="4" y="230.7" font-size="11">1e-5</text><path d="M75 226.7 H735" stroke="#ddd"/>
+<text x="4" y="147.3" font-size="11">1e-4</text><path d="M75 143.3 H735" stroke="#ddd"/>
+<text x="4" y="64.0" font-size="11">1e-3</text><path d="M75 60.0 H735" stroke="#ddd"/>
+<text x="69" y="330" font-size="12">12</text>
+<text x="179" y="330" font-size="12">14</text>
+<text x="289" y="330" font-size="12">16</text>
+<text x="399" y="330" font-size="12">18</text>
+<text x="509" y="330" font-size="12">20</text>
+<text x="619" y="330" font-size="12">22</text>
+<text x="729" y="330" font-size="12">24</text>
+<polyline points="75,136.1 185,185.5 295,232.5 405,271.9 515,294.5 625,303.2 735,303.2" fill="none" stroke="#175f87" stroke-width="2"/><text x="80" y="370" fill="#175f87" font-size="12">N=512 layer 0</text>
+<polyline points="75,136.5 185,186.4 295,233.1 405,272.4 515,296.4 625,303.7 735,306.0" fill="none" stroke="#cf5a20" stroke-width="2"/><text x="230" y="370" fill="#cf5a20" font-size="12">N=512 layer 1</text>
+<polyline points="75,135.8 185,184.2 295,228.4 405,261.3 515,276.0 625,282.7 735,283.2" fill="none" stroke="#7932a0" stroke-width="2"/><text x="380" y="370" fill="#7932a0" font-size="12">N=1024 layer 0</text>
+<polyline points="75,136.7 185,185.2 295,229.5 405,261.5 515,277.0 625,282.4 735,282.9" fill="none" stroke="#318850" stroke-width="2"/><text x="530" y="370" fill="#318850" font-size="12">N=1024 layer 1</text>
+<text x="75" y="350" font-size="12">EXP input fraction bits</text></svg>

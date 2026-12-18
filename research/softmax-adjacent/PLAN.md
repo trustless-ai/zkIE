@@ -1,0 +1,11 @@
+# Adjacent-grid Softmax study plan
+
+Before observing new data, fix t=27 and b=12..32. Reuse the four prior 512/1024 cases, capture independent 512 and 1024 cases with a new frozen seed, both layers and all heads. Compare A=RNE(native same-forward P), B=RNE(ideal-softmax(RNE(X,t))), C=RNE(ideal-softmax(X)); original X/P/V and mask remain intact. Use stable float64 reconstruction as an approximation and escalate near-half-grid points in precision; count any unresolved point, retain failures, do not substitute native Hint. No EXP lookup, intermediate C quantization, compensation or production proof.
+
+Derive the strict ideal b<=t+2 upper guarantee, tie parity and finite-domain conditions; use rational inequalities to check b=t+3 counterexample. Give conditional budget lower bounds for point, row L1, row sum and same-V, and relate these to the proven upper only where assumptions hold. Analyze allowed D in {-1,0,1}, range/nonnegative/sum and Goldilocks encoding, worst-case row and downstream bounds with and without coupled sums; identify feasibility when center or honest output is not exactly normalized. Record per-head/split/length jump and row distributions, native/ideal differences, examples, scripts and hashes. Native numerical observations are not certified bounds or a proof of actual execution.
+
+Use a unique coord grant (requested 90 minutes, <=4 CPU, <=12 GiB per process); new capture and all experiment work only on test host, no Luna resources. Preserve previous work, publish only reports/scripts/aggregates, no private task links, do not enter Step 4 or merge. Release resource when done or blocked.
+
+## Review checkpoint
+
+The strict universal ideal limit, rational counterexample, conditional budget screens, six-case three-path sweep, new independent 512/1024 captures, precision escalation, row-freedom enumeration, analytical witness and reproducibility manifests are complete. In the tested data 12..22 have no observed A−B violations, while the example conservative ideal-budget interval is 24..29; this is not an impossibility proof. Native error certification, an approved budget, proof relations and proof cost remain open. The data does not constitute complete Model acceptance; a Gist-writing interface was unavailable.

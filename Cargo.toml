@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/zkie-core", "crates/zkie-graph", "crates/zkie-engine", "models/poc-mul"]
+resolver = "2"

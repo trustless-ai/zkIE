@@ -1,0 +1,1026 @@
+[
+  {
+    "config": "x_4",
+    "bits": {
+      "x": 4,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "x_8",
+    "bits": {
+      "x": 8,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "x_12",
+    "bits": {
+      "x": 12,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "x_16",
+    "bits": {
+      "x": 16,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "x_24",
+    "bits": {
+      "x": 24,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "x_27",
+    "bits": {
+      "x": 27,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "x_30",
+    "bits": {
+      "x": 30,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "x_33",
+    "bits": {
+      "x": 33,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "x_46",
+    "bits": {
+      "x": 46,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "c_4",
+    "bits": {
+      "x": 40,
+      "c": 4,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "c_8",
+    "bits": {
+      "x": 40,
+      "c": 8,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "c_12",
+    "bits": {
+      "x": 40,
+      "c": 12,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "c_16",
+    "bits": {
+      "x": 40,
+      "c": 16,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "c_24",
+    "bits": {
+      "x": 40,
+      "c": 24,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "c_27",
+    "bits": {
+      "x": 40,
+      "c": 27,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "c_30",
+    "bits": {
+      "x": 40,
+      "c": 30,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "c_33",
+    "bits": {
+      "x": 40,
+      "c": 33,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "c_46",
+    "bits": {
+      "x": 40,
+      "c": 46,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_in_4",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 4,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "945",
+    "estimated_bytes_at_8_per_entry": "7560",
+    "observed_materialization": {
+      "input_fraction_bits": 4,
+      "output_fraction_bits": 40,
+      "integer_index_lower": -928,
+      "integer_index_upper": 16,
+      "entries": 945,
+      "array_bytes": 7560,
+      "npy_file_bytes": 7688,
+      "temporary_index_and_value_bytes": 22680,
+      "construct_seconds": 4.481500945985317e-05,
+      "file_sha256": "0df6ff3787253f9a23f555d17acb1e9258cf09cf01ddbca1291733089bd09040",
+      "validation": "10000 deterministic indices or all if smaller; same float64 NumPy expression, not a directed-rounding certificate",
+      "static_commitment_or_proof": "not measured"
+    },
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_in_8",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 8,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "15105",
+    "estimated_bytes_at_8_per_entry": "120840",
+    "observed_materialization": {
+      "input_fraction_bits": 8,
+      "output_fraction_bits": 40,
+      "integer_index_lower": -14848,
+      "integer_index_upper": 256,
+      "entries": 15105,
+      "array_bytes": 120840,
+      "npy_file_bytes": 120968,
+      "temporary_index_and_value_bytes": 362520,
+      "construct_seconds": 0.00014598993584513664,
+      "file_sha256": "35c7168620b1156c76f0e423a02f59999a23badec3eab4f7984abba7146f4dac",
+      "validation": "10000 deterministic indices or all if smaller; same float64 NumPy expression, not a directed-rounding certificate",
+      "static_commitment_or_proof": "not measured"
+    },
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_in_12",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 12,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "241665",
+    "estimated_bytes_at_8_per_entry": "1933320",
+    "observed_materialization": {
+      "input_fraction_bits": 12,
+      "output_fraction_bits": 40,
+      "integer_index_lower": -237568,
+      "integer_index_upper": 4096,
+      "entries": 241665,
+      "array_bytes": 1933320,
+      "npy_file_bytes": 1933448,
+      "temporary_index_and_value_bytes": 5799960,
+      "construct_seconds": 0.004066413035616279,
+      "file_sha256": "3aa705e364659f09b316e525e95a79142b941b235e0ed6dcdc1b5bd4443af514",
+      "validation": "10000 deterministic indices or all if smaller; same float64 NumPy expression, not a directed-rounding certificate",
+      "static_commitment_or_proof": "not measured"
+    },
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_in_16",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 16,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "3866625",
+    "estimated_bytes_at_8_per_entry": "30933000",
+    "observed_materialization": {
+      "input_fraction_bits": 16,
+      "output_fraction_bits": 40,
+      "integer_index_lower": -3801088,
+      "integer_index_upper": 65536,
+      "entries": 3866625,
+      "array_bytes": 30933000,
+      "npy_file_bytes": 30933128,
+      "temporary_index_and_value_bytes": 92799000,
+      "construct_seconds": 0.030201966874301434,
+      "file_sha256": "4ed1bfc4da6ea8cced1ac43bb57d83b480ec1dd1522715565b75ff707b0e8e4d",
+      "validation": "10000 deterministic indices or all if smaller; same float64 NumPy expression, not a directed-rounding certificate",
+      "static_commitment_or_proof": "not measured"
+    },
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_in_24",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 24,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "989855745",
+    "estimated_bytes_at_8_per_entry": "7918845960",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_in_27",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 27,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "7918845953",
+    "estimated_bytes_at_8_per_entry": "63350767624",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_in_30",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 30,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "63350767617",
+    "estimated_bytes_at_8_per_entry": "506806140936",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_in_33",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 33,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "506806140929",
+    "estimated_bytes_at_8_per_entry": "4054449127432",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_in_46",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 46,
+      "lut_out": 40,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "4151755906482177",
+    "estimated_bytes_at_8_per_entry": "33214047251857416",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_out_4",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 4,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_out_8",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 8,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_out_12",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 12,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_out_16",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 16,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_out_24",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 24,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_out_27",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 27,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_out_30",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 30,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_out_33",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 33,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "lut_out_46",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 46,
+      "out": 40
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "out_4",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 4
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "out_8",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 8
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "out_12",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 12
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "out_16",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 16
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "out_24",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 24
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "out_27",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 27
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "out_30",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 30
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "out_33",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 33
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "out_46",
+    "bits": {
+      "x": 40,
+      "c": 40,
+      "lut_in": 40,
+      "lut_out": 40,
+      "out": 46
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "64871186038785",
+    "estimated_bytes_at_8_per_entry": "518969488310280",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "all_4",
+    "bits": {
+      "x": 4,
+      "c": 4,
+      "lut_in": 4,
+      "lut_out": 4,
+      "out": 4
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "945",
+    "estimated_bytes_at_8_per_entry": "7560",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "all_8",
+    "bits": {
+      "x": 8,
+      "c": 8,
+      "lut_in": 8,
+      "lut_out": 8,
+      "out": 8
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "15105",
+    "estimated_bytes_at_8_per_entry": "120840",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "all_12",
+    "bits": {
+      "x": 12,
+      "c": 12,
+      "lut_in": 12,
+      "lut_out": 12,
+      "out": 12
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "241665",
+    "estimated_bytes_at_8_per_entry": "1933320",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "all_16",
+    "bits": {
+      "x": 16,
+      "c": 16,
+      "lut_in": 16,
+      "lut_out": 16,
+      "out": 16
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "3866625",
+    "estimated_bytes_at_8_per_entry": "30933000",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "all_24",
+    "bits": {
+      "x": 24,
+      "c": 24,
+      "lut_in": 24,
+      "lut_out": 24,
+      "out": 24
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "989855745",
+    "estimated_bytes_at_8_per_entry": "7918845960",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "all_27",
+    "bits": {
+      "x": 27,
+      "c": 27,
+      "lut_in": 27,
+      "lut_out": 27,
+      "out": 27
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "7918845953",
+    "estimated_bytes_at_8_per_entry": "63350767624",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "all_30",
+    "bits": {
+      "x": 30,
+      "c": 30,
+      "lut_in": 30,
+      "lut_out": 30,
+      "out": 30
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "63350767617",
+    "estimated_bytes_at_8_per_entry": "506806140936",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "all_33",
+    "bits": {
+      "x": 33,
+      "c": 33,
+      "lut_in": 33,
+      "lut_out": 33,
+      "out": 33
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "506806140929",
+    "estimated_bytes_at_8_per_entry": "4054449127432",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  },
+  {
+    "config": "all_46",
+    "bits": {
+      "x": 46,
+      "c": 46,
+      "lut_in": 46,
+      "lut_out": 46,
+      "out": 46
+    },
+    "grid_domain": [
+      -58,
+      1
+    ],
+    "entries": "4151755906482177",
+    "estimated_bytes_at_8_per_entry": "33214047251857416",
+    "observed_materialization": null,
+    "note": "fixed grid; no static commitment or proof; lookup may be shared across layers"
+  }
+]

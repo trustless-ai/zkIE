@@ -1,0 +1,450 @@
+{
+  "embedding.token.input": {
+    "fractional_bits": 0,
+    "observed_max_abs": 50256.0,
+    "scaled_abs_max_ceiling": "50256",
+    "signed_bits": 17,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "embedding.token.output": {
+    "fractional_bits": 50,
+    "observed_max_abs": 1.785156488418579,
+    "scaled_abs_max_ceiling": "2009907524009984",
+    "signed_bits": 52,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "embedding.position.input": {
+    "fractional_bits": 0,
+    "observed_max_abs": 255.0,
+    "scaled_abs_max_ceiling": "255",
+    "signed_bits": 9,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "embedding.position.output": {
+    "fractional_bits": 48,
+    "observed_max_abs": 4.538113594055176,
+    "scaled_abs_max_ceiling": "1277365418196992",
+    "signed_bits": 52,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "embedding.sum_dropout.input": {
+    "fractional_bits": 39,
+    "observed_max_abs": 4.7714762687683105,
+    "scaled_abs_max_ceiling": "2623146819584",
+    "signed_bits": 43,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "embedding.sum_dropout.output": {
+    "fractional_bits": 39,
+    "observed_max_abs": 4.7714762687683105,
+    "scaled_abs_max_ceiling": "2623146819584",
+    "signed_bits": 43,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.ln1.input": {
+    "fractional_bits": 39,
+    "observed_max_abs": 4.7714762687683105,
+    "scaled_abs_max_ceiling": "2623146819584",
+    "signed_bits": 43,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.ln1.output": {
+    "fractional_bits": 52,
+    "observed_max_abs": 0.8676024079322815,
+    "scaled_abs_max_ceiling": "3907333881069568",
+    "signed_bits": 53,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.attn.c_attn.input": {
+    "fractional_bits": 52,
+    "observed_max_abs": 0.8676024079322815,
+    "scaled_abs_max_ceiling": "3907333881069568",
+    "signed_bits": 53,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.attn.c_attn.output": {
+    "fractional_bits": 37,
+    "observed_max_abs": 9.273904800415039,
+    "scaled_abs_max_ceiling": "1274595770368",
+    "signed_bits": 42,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.attn.c_attn.q": {
+    "fractional_bits": 35,
+    "observed_max_abs": 8.568647384643555,
+    "scaled_abs_max_ceiling": "294416482304",
+    "signed_bits": 40,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.attn.c_attn.k": {
+    "fractional_bits": 34,
+    "observed_max_abs": 9.273904800415039,
+    "scaled_abs_max_ceiling": "159324471296",
+    "signed_bits": 39,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.attn.c_attn.v": {
+    "fractional_bits": 37,
+    "observed_max_abs": 3.4290523529052734,
+    "scaled_abs_max_ceiling": "471285366784",
+    "signed_bits": 40,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.softmax.input.valid": {
+    "fractional_bits": 41,
+    "observed_max_abs": 38.87239074707031,
+    "scaled_abs_max_ceiling": "85481291251712",
+    "signed_bits": 48,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.softmax.output": {
+    "fractional_bits": 104,
+    "observed_max_abs": 1.0,
+    "scaled_abs_max_ceiling": "20282409603651670423947251286016",
+    "signed_bits": 106,
+    "fits_centered_goldilocks": false,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.attn.c_proj.input": {
+    "fractional_bits": 48,
+    "observed_max_abs": 1.8349682092666626,
+    "scaled_abs_max_ceiling": "516497633968128",
+    "signed_bits": 50,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.attn.c_proj.output": {
+    "fractional_bits": 36,
+    "observed_max_abs": 19.417789459228516,
+    "scaled_abs_max_ceiling": "1334380331008",
+    "signed_bits": 42,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.attn.input": {
+    "fractional_bits": 52,
+    "observed_max_abs": 0.8676024079322815,
+    "scaled_abs_max_ceiling": "3907333881069568",
+    "signed_bits": 53,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.attn.output": {
+    "fractional_bits": 36,
+    "observed_max_abs": 19.417789459228516,
+    "scaled_abs_max_ceiling": "1334380331008",
+    "signed_bits": 42,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.ln2.input": {
+    "fractional_bits": 36,
+    "observed_max_abs": 19.167102813720703,
+    "scaled_abs_max_ceiling": "1317153275904",
+    "signed_bits": 42,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.ln2.output": {
+    "fractional_bits": 49,
+    "observed_max_abs": 2.8049685955047607,
+    "scaled_abs_max_ceiling": "1579056940187648",
+    "signed_bits": 52,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.mlp.c_fc.input": {
+    "fractional_bits": 49,
+    "observed_max_abs": 2.8049685955047607,
+    "scaled_abs_max_ceiling": "1579056940187648",
+    "signed_bits": 52,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.mlp.c_fc.output": {
+    "fractional_bits": 36,
+    "observed_max_abs": 13.099893569946289,
+    "scaled_abs_max_ceiling": "900217831424",
+    "signed_bits": 41,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.mlp.act.input": {
+    "fractional_bits": 36,
+    "observed_max_abs": 13.099893569946289,
+    "scaled_abs_max_ceiling": "900217831424",
+    "signed_bits": 41,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.mlp.act.output": {
+    "fractional_bits": 47,
+    "observed_max_abs": 13.099893569946289,
+    "scaled_abs_max_ceiling": "1843646118756352",
+    "signed_bits": 52,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.mlp.c_proj.input": {
+    "fractional_bits": 47,
+    "observed_max_abs": 13.099893569946289,
+    "scaled_abs_max_ceiling": "1843646118756352",
+    "signed_bits": 52,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.mlp.c_proj.output": {
+    "fractional_bits": 32,
+    "observed_max_abs": 120.03620910644531,
+    "scaled_abs_max_ceiling": "515551592448",
+    "signed_bits": 40,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.mlp.input": {
+    "fractional_bits": 49,
+    "observed_max_abs": 2.8049685955047607,
+    "scaled_abs_max_ceiling": "1579056940187648",
+    "signed_bits": 52,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.mlp.output": {
+    "fractional_bits": 32,
+    "observed_max_abs": 120.03620910644531,
+    "scaled_abs_max_ceiling": "515551592448",
+    "signed_bits": 40,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.block.input": {
+    "fractional_bits": 39,
+    "observed_max_abs": 4.7714762687683105,
+    "scaled_abs_max_ceiling": "2623146819584",
+    "signed_bits": 43,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer0.block.output": {
+    "fractional_bits": 32,
+    "observed_max_abs": 120.54725646972656,
+    "scaled_abs_max_ceiling": "517746524160",
+    "signed_bits": 40,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.ln1.input": {
+    "fractional_bits": 32,
+    "observed_max_abs": 120.54725646972656,
+    "scaled_abs_max_ceiling": "517746524160",
+    "signed_bits": 40,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.ln1.output": {
+    "fractional_bits": 48,
+    "observed_max_abs": 3.0434446334838867,
+    "scaled_abs_max_ceiling": "856653507330048",
+    "signed_bits": 51,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.attn.c_attn.input": {
+    "fractional_bits": 48,
+    "observed_max_abs": 3.0434446334838867,
+    "scaled_abs_max_ceiling": "856653507330048",
+    "signed_bits": 51,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.attn.c_attn.output": {
+    "fractional_bits": 35,
+    "observed_max_abs": 8.717889785766602,
+    "scaled_abs_max_ceiling": "299544412160",
+    "signed_bits": 40,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.attn.c_attn.q": {
+    "fractional_bits": 35,
+    "observed_max_abs": 8.177907943725586,
+    "scaled_abs_max_ceiling": "280990777344",
+    "signed_bits": 40,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.attn.c_attn.k": {
+    "fractional_bits": 35,
+    "observed_max_abs": 8.717889785766602,
+    "scaled_abs_max_ceiling": "299544412160",
+    "signed_bits": 40,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.attn.c_attn.v": {
+    "fractional_bits": 35,
+    "observed_max_abs": 5.188459396362305,
+    "scaled_abs_max_ceiling": "178274107392",
+    "signed_bits": 39,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.softmax.input.valid": {
+    "fractional_bits": 46,
+    "observed_max_abs": 19.339113235473633,
+    "scaled_abs_max_ceiling": "1360869111889920",
+    "signed_bits": 52,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.softmax.output": {
+    "fractional_bits": 62,
+    "observed_max_abs": 1.0,
+    "scaled_abs_max_ceiling": "4611686018427387904",
+    "signed_bits": 64,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.attn.c_proj.input": {
+    "fractional_bits": 48,
+    "observed_max_abs": 3.7375664710998535,
+    "scaled_abs_max_ceiling": "1052031435407360",
+    "signed_bits": 51,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.attn.c_proj.output": {
+    "fractional_bits": 35,
+    "observed_max_abs": 32.72523498535156,
+    "scaled_abs_max_ceiling": "1124430512128",
+    "signed_bits": 42,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.attn.input": {
+    "fractional_bits": 48,
+    "observed_max_abs": 3.0434446334838867,
+    "scaled_abs_max_ceiling": "856653507330048",
+    "signed_bits": 51,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.attn.output": {
+    "fractional_bits": 35,
+    "observed_max_abs": 32.72523498535156,
+    "scaled_abs_max_ceiling": "1124430512128",
+    "signed_bits": 42,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.ln2.input": {
+    "fractional_bits": 31,
+    "observed_max_abs": 151.3209686279297,
+    "scaled_abs_max_ceiling": "324959305728",
+    "signed_bits": 40,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.ln2.output": {
+    "fractional_bits": 50,
+    "observed_max_abs": 6.600927829742432,
+    "scaled_abs_max_ceiling": "7431984028581888",
+    "signed_bits": 54,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.mlp.c_fc.input": {
+    "fractional_bits": 50,
+    "observed_max_abs": 6.600927829742432,
+    "scaled_abs_max_ceiling": "7431984028581888",
+    "signed_bits": 54,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.mlp.c_fc.output": {
+    "fractional_bits": 35,
+    "observed_max_abs": 18.569007873535156,
+    "scaled_abs_max_ceiling": "638026252288",
+    "signed_bits": 41,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.mlp.act.input": {
+    "fractional_bits": 35,
+    "observed_max_abs": 18.569007873535156,
+    "scaled_abs_max_ceiling": "638026252288",
+    "signed_bits": 41,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.mlp.act.output": {
+    "fractional_bits": 48,
+    "observed_max_abs": 18.569007873535156,
+    "scaled_abs_max_ceiling": "5226711058743296",
+    "signed_bits": 54,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.mlp.c_proj.input": {
+    "fractional_bits": 48,
+    "observed_max_abs": 18.569007873535156,
+    "scaled_abs_max_ceiling": "5226711058743296",
+    "signed_bits": 54,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.mlp.c_proj.output": {
+    "fractional_bits": 34,
+    "observed_max_abs": 530.13134765625,
+    "scaled_abs_max_ceiling": "9107587203072",
+    "signed_bits": 45,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.mlp.input": {
+    "fractional_bits": 50,
+    "observed_max_abs": 6.600927829742432,
+    "scaled_abs_max_ceiling": "7431984028581888",
+    "signed_bits": 54,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.mlp.output": {
+    "fractional_bits": 34,
+    "observed_max_abs": 530.13134765625,
+    "scaled_abs_max_ceiling": "9107587203072",
+    "signed_bits": 45,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.block.input": {
+    "fractional_bits": 32,
+    "observed_max_abs": 120.54725646972656,
+    "scaled_abs_max_ceiling": "517746524160",
+    "signed_bits": 40,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  },
+  "layer1.block.output": {
+    "fractional_bits": 30,
+    "observed_max_abs": 640.1971435546875,
+    "scaled_abs_max_ceiling": "687406448640",
+    "signed_bits": 41,
+    "fits_centered_goldilocks": true,
+    "selection": "maximum exact fractional bits and maximum absolute value observed on calibration only"
+  }
+}

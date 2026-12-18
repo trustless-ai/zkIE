@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="390"><rect width="100%" height="100%" fill="white"/><text x="70" y="24" font-family="sans-serif">1024: newly zeroed native probability mass per row</text><path d="M70 60 V300 H710" stroke="black" fill="none"/>
+<text x="2" y="304.0" font-size="11">1e-8</text><path d="M70 300.0 H710" stroke="#ddd"/>
+<text x="2" y="264.0" font-size="11">1e-7</text><path d="M70 260.0 H710" stroke="#ddd"/>
+<text x="2" y="224.0" font-size="11">1e-6</text><path d="M70 220.0 H710" stroke="#ddd"/>
+<text x="2" y="184.0" font-size="11">1e-5</text><path d="M70 180.0 H710" stroke="#ddd"/>
+<text x="2" y="144.0" font-size="11">1e-4</text><path d="M70 140.0 H710" stroke="#ddd"/>
+<text x="2" y="104.0" font-size="11">1e-3</text><path d="M70 100.0 H710" stroke="#ddd"/>
+<text x="2" y="64.0" font-size="11">1e-2</text><path d="M70 60.0 H710" stroke="#ddd"/>
+<text x="63" y="320" font-size="10">12</text>
+<text x="147" y="320" font-size="10">14</text>
+<text x="231" y="320" font-size="10">16</text>
+<text x="315" y="320" font-size="10">18</text>
+<text x="399" y="320" font-size="10">20</text>
+<text x="441" y="320" font-size="10">21</text>
+<text x="483" y="320" font-size="10">22</text>
+<text x="525" y="320" font-size="10">23</text>
+<text x="567" y="320" font-size="10">24</text>
+<text x="609" y="320" font-size="10">25</text>
+<text x="651" y="320" font-size="10">26</text>
+<text x="693" y="320" font-size="10">27</text>
+<polyline points="70,75.7 154,101.9 238,128.0 322,157.8 406,189.6 448,205.2 490,220.6 532,235.5 574,250.2 616,265.1 658,279.9 700,293.9" fill="none" stroke="#175f87" stroke-width="2"/><text x="70" y="355" fill="#175f87" font-size="11">input 18, EXP=Hint</text>
+<polyline points="70,75.7 154,101.9 238,128.0 322,157.8 406,189.6 448,205.2 490,220.6 532,235.5 574,250.2 616,265.1 658,279.9 700,293.9" fill="none" stroke="#ce5b24" stroke-width="2"/><text x="350" y="355" fill="#ce5b24" font-size="11">input 20, EXP=Hint</text>
+<polyline points="70,75.7 154,101.9 238,128.0 322,157.8 406,189.4 448,204.8 490,219.9 532,234.2 574,247.7 616,260.3 658,271.3 700,293.9" fill="none" stroke="#7932a0" stroke-width="2"/><text x="70" y="371" fill="#7932a0" font-size="11">input 18, EXP=27</text>
+<polyline points="70,75.7 154,101.9 238,128.0 322,157.8 406,189.4 448,204.8 490,219.9 532,234.2 574,247.7 616,260.3 658,271.3 700,293.9" fill="none" stroke="#318850" stroke-width="2"/><text x="350" y="371" fill="#318850" font-size="11">input 20, EXP=27</text>
+<text x="70" y="337" font-size="12">final Hint fraction bits</text></svg>

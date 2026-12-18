@@ -1,0 +1,1170 @@
+{
+  "source": "native FP32 softmax input, calibration split only; both layers valid causal positions",
+  "count": 8736264,
+  "histogram": [
+    0,
+    5,
+    5,
+    16,
+    16,
+    42,
+    90,
+    166,
+    321,
+    574,
+    1239,
+    2434,
+    5113,
+    10011,
+    19930,
+    39819,
+    79681,
+    159254,
+    319143,
+    637393,
+    1195122,
+    1819940,
+    2360224,
+    1209881,
+    468345,
+    209234,
+    99413,
+    49478,
+    24532,
+    12416,
+    6219,
+    3045,
+    1660,
+    747,
+    380,
+    186,
+    98,
+    36,
+    33,
+    11,
+    6,
+    4,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "by_layer_histogram": {
+    "0": [
+      0,
+      2,
+      4,
+      8,
+      5,
+      24,
+      54,
+      92,
+      169,
+      292,
+      661,
+      1291,
+      2776,
+      5309,
+      10615,
+      21243,
+      42362,
+      84534,
+      170058,
+      338733,
+      599292,
+      863004,
+      1237076,
+      605595,
+      208714,
+      90006,
+      43346,
+      21536,
+      10734,
+      5295,
+      2640,
+      1321,
+      692,
+      316,
+      165,
+      86,
+      43,
+      18,
+      10,
+      6,
+      2,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "1": [
+      0,
+      3,
+      1,
+      8,
+      11,
+      18,
+      36,
+      74,
+      152,
+      282,
+      578,
+      1143,
+      2337,
+      4702,
+      9315,
+      18576,
+      37319,
+      74720,
+      149085,
+      298660,
+      595830,
+      956936,
+      1123148,
+      604286,
+      259631,
+      119228,
+      56067,
+      27942,
+      13798,
+      7121,
+      3579,
+      1724,
+      968,
+      431,
+      215,
+      100,
+      55,
+      18,
+      23,
+      5,
+      4,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "percentile_bits": {
+    "0.9": 24,
+    "0.95": 24,
+    "0.99": 27,
+    "0.999": 30,
+    "0.9999": 33,
+    "1.0": 46
+  },
+  "levels": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    27,
+    30,
+    33,
+    46
+  ],
+  "calibration_min_reconstructed_x_minus_C": -55.92458053878144,
+  "table_domain": [
+    -58,
+    1
+  ],
+  "domain_policy": "[-ceil observed magnitude - 2, 1] is an empirical finite deployment candidate with failure for any out-of-range value, not a global guarantee",
+  "rounding": "RNE ties-to-even",
+  "reference_bits": 40,
+  "reference_bits_note": "single-axis comparison control, not native exactness or a selected acceptable precision",
+  "configurations": [
+    {
+      "id": "x_4",
+      "axis": "x",
+      "bits": {
+        "x": 4,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "x_8",
+      "axis": "x",
+      "bits": {
+        "x": 8,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "x_12",
+      "axis": "x",
+      "bits": {
+        "x": 12,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "x_16",
+      "axis": "x",
+      "bits": {
+        "x": 16,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "x_24",
+      "axis": "x",
+      "bits": {
+        "x": 24,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "x_27",
+      "axis": "x",
+      "bits": {
+        "x": 27,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "x_30",
+      "axis": "x",
+      "bits": {
+        "x": 30,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "x_33",
+      "axis": "x",
+      "bits": {
+        "x": 33,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "x_46",
+      "axis": "x",
+      "bits": {
+        "x": 46,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "c_4",
+      "axis": "c",
+      "bits": {
+        "x": 40,
+        "c": 4,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "c_8",
+      "axis": "c",
+      "bits": {
+        "x": 40,
+        "c": 8,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "c_12",
+      "axis": "c",
+      "bits": {
+        "x": 40,
+        "c": 12,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "c_16",
+      "axis": "c",
+      "bits": {
+        "x": 40,
+        "c": 16,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "c_24",
+      "axis": "c",
+      "bits": {
+        "x": 40,
+        "c": 24,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "c_27",
+      "axis": "c",
+      "bits": {
+        "x": 40,
+        "c": 27,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "c_30",
+      "axis": "c",
+      "bits": {
+        "x": 40,
+        "c": 30,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "c_33",
+      "axis": "c",
+      "bits": {
+        "x": 40,
+        "c": 33,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "c_46",
+      "axis": "c",
+      "bits": {
+        "x": 40,
+        "c": 46,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_in_4",
+      "axis": "lut_in",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 4,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_in_8",
+      "axis": "lut_in",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 8,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_in_12",
+      "axis": "lut_in",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 12,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_in_16",
+      "axis": "lut_in",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 16,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_in_24",
+      "axis": "lut_in",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 24,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_in_27",
+      "axis": "lut_in",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 27,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_in_30",
+      "axis": "lut_in",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 30,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_in_33",
+      "axis": "lut_in",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 33,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_in_46",
+      "axis": "lut_in",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 46,
+        "lut_out": 40,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_out_4",
+      "axis": "lut_out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 4,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_out_8",
+      "axis": "lut_out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 8,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_out_12",
+      "axis": "lut_out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 12,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_out_16",
+      "axis": "lut_out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 16,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_out_24",
+      "axis": "lut_out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 24,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_out_27",
+      "axis": "lut_out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 27,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_out_30",
+      "axis": "lut_out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 30,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_out_33",
+      "axis": "lut_out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 33,
+        "out": 40
+      }
+    },
+    {
+      "id": "lut_out_46",
+      "axis": "lut_out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 46,
+        "out": 40
+      }
+    },
+    {
+      "id": "out_4",
+      "axis": "out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 4
+      }
+    },
+    {
+      "id": "out_8",
+      "axis": "out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 8
+      }
+    },
+    {
+      "id": "out_12",
+      "axis": "out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 12
+      }
+    },
+    {
+      "id": "out_16",
+      "axis": "out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 16
+      }
+    },
+    {
+      "id": "out_24",
+      "axis": "out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 24
+      }
+    },
+    {
+      "id": "out_27",
+      "axis": "out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 27
+      }
+    },
+    {
+      "id": "out_30",
+      "axis": "out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 30
+      }
+    },
+    {
+      "id": "out_33",
+      "axis": "out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 33
+      }
+    },
+    {
+      "id": "out_46",
+      "axis": "out",
+      "bits": {
+        "x": 40,
+        "c": 40,
+        "lut_in": 40,
+        "lut_out": 40,
+        "out": 46
+      }
+    },
+    {
+      "id": "all_4",
+      "axis": "all",
+      "bits": {
+        "x": 4,
+        "c": 4,
+        "lut_in": 4,
+        "lut_out": 4,
+        "out": 4
+      }
+    },
+    {
+      "id": "all_8",
+      "axis": "all",
+      "bits": {
+        "x": 8,
+        "c": 8,
+        "lut_in": 8,
+        "lut_out": 8,
+        "out": 8
+      }
+    },
+    {
+      "id": "all_12",
+      "axis": "all",
+      "bits": {
+        "x": 12,
+        "c": 12,
+        "lut_in": 12,
+        "lut_out": 12,
+        "out": 12
+      }
+    },
+    {
+      "id": "all_16",
+      "axis": "all",
+      "bits": {
+        "x": 16,
+        "c": 16,
+        "lut_in": 16,
+        "lut_out": 16,
+        "out": 16
+      }
+    },
+    {
+      "id": "all_24",
+      "axis": "all",
+      "bits": {
+        "x": 24,
+        "c": 24,
+        "lut_in": 24,
+        "lut_out": 24,
+        "out": 24
+      }
+    },
+    {
+      "id": "all_27",
+      "axis": "all",
+      "bits": {
+        "x": 27,
+        "c": 27,
+        "lut_in": 27,
+        "lut_out": 27,
+        "out": 27
+      }
+    },
+    {
+      "id": "all_30",
+      "axis": "all",
+      "bits": {
+        "x": 30,
+        "c": 30,
+        "lut_in": 30,
+        "lut_out": 30,
+        "out": 30
+      }
+    },
+    {
+      "id": "all_33",
+      "axis": "all",
+      "bits": {
+        "x": 33,
+        "c": 33,
+        "lut_in": 33,
+        "lut_out": 33,
+        "out": 33
+      }
+    },
+    {
+      "id": "all_46",
+      "axis": "all",
+      "bits": {
+        "x": 46,
+        "c": 46,
+        "lut_in": 46,
+        "lut_out": 46,
+        "out": 46
+      }
+    },
+    {
+      "id": "diagnostic_float64",
+      "axis": "diagnostic",
+      "bits": null
+    }
+  ],
+  "calibration_case_ids": [
+    "edge_0",
+    "edge_1",
+    "edge_2",
+    "random_0_1",
+    "random_0_128",
+    "random_0_16",
+    "random_0_2",
+    "random_0_256",
+    "random_0_32",
+    "random_0_64",
+    "random_0_8",
+    "random_1_1",
+    "random_1_128",
+    "random_1_16",
+    "random_1_2",
+    "random_1_256",
+    "random_1_32",
+    "random_1_64",
+    "random_1_8",
+    "random_2_1",
+    "random_2_128",
+    "random_2_16",
+    "random_2_2",
+    "random_2_256",
+    "random_2_32",
+    "random_2_64",
+    "random_2_8",
+    "random_3_1",
+    "random_3_128",
+    "random_3_16",
+    "random_3_2",
+    "random_3_256",
+    "random_3_32",
+    "random_3_64",
+    "random_3_8",
+    "random_4_1",
+    "random_4_128",
+    "random_4_16",
+    "random_4_2",
+    "random_4_256",
+    "random_4_32",
+    "random_4_64",
+    "random_4_8",
+    "random_5_1",
+    "random_5_128",
+    "random_5_16",
+    "random_5_2",
+    "random_5_256",
+    "random_5_32",
+    "random_5_64",
+    "random_5_8",
+    "random_6_1",
+    "random_6_128",
+    "random_6_16",
+    "random_6_2",
+    "random_6_256",
+    "random_6_32",
+    "random_6_64",
+    "random_6_8",
+    "random_7_1",
+    "random_7_128",
+    "random_7_16",
+    "random_7_2",
+    "random_7_256",
+    "random_7_32",
+    "random_7_64",
+    "random_7_8",
+    "text_0",
+    "text_1",
+    "text_2",
+    "text_3",
+    "text_4",
+    "text_5",
+    "text_6",
+    "text_7"
+  ],
+  "calibration_sequences": 75,
+  "frozen_before_new_validation_opened": true
+}

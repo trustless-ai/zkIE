@@ -1,0 +1,11 @@
+[package]
+name = "zkie-poc-mul"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[dependencies]
+zkie-core = { path = "../../crates/zkie-core" }
+zkie-graph = { path = "../../crates/zkie-graph" }
+zkie-engine = { path = "../../crates/zkie-engine" }
+p3-field = "=0.7.0"

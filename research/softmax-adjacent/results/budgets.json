@@ -1,0 +1,139 @@
+[
+  {
+    "item_budget": 1e-05,
+    "row_l1_budget": 0.001,
+    "row_sum_budget": 0.001,
+    "attention_budget": 0.001,
+    "N": 1024,
+    "assumed_abs_v": 8,
+    "native_eta_hypothesis": 0.0,
+    "sufficient_budget_bits": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "ideal_guarantee_intersection": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "holdout_zero_observed_failure_intersection": [],
+    "semantics": "sufficient upper bounds and one held-out sample screen; empty intersection does not prove absolute impossibility"
+  },
+  {
+    "item_budget": 1e-05,
+    "row_l1_budget": 0.001,
+    "row_sum_budget": 0.001,
+    "attention_budget": 1e-05,
+    "N": 1024,
+    "assumed_abs_v": 8,
+    "native_eta_hypothesis": 0.0,
+    "sufficient_budget_bits": [],
+    "ideal_guarantee_intersection": [],
+    "holdout_zero_observed_failure_intersection": [],
+    "semantics": "sufficient upper bounds and one held-out sample screen; empty intersection does not prove absolute impossibility"
+  },
+  {
+    "item_budget": 1e-05,
+    "row_l1_budget": 0.001,
+    "row_sum_budget": 0.001,
+    "attention_budget": 0.005,
+    "N": 1024,
+    "assumed_abs_v": 8,
+    "native_eta_hypothesis": 0.0,
+    "sufficient_budget_bits": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "ideal_guarantee_intersection": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "holdout_zero_observed_failure_intersection": [
+      22
+    ],
+    "semantics": "sufficient upper bounds and one held-out sample screen; empty intersection does not prove absolute impossibility"
+  },
+  {
+    "item_budget": 1e-05,
+    "row_l1_budget": 0.001,
+    "row_sum_budget": 0.001,
+    "attention_budget": 0.001,
+    "N": 1024,
+    "assumed_abs_v": 8,
+    "native_eta_hypothesis": 3e-07,
+    "sufficient_budget_bits": [],
+    "ideal_guarantee_intersection": [],
+    "holdout_zero_observed_failure_intersection": [],
+    "semantics": "sufficient upper bounds and one held-out sample screen; empty intersection does not prove absolute impossibility"
+  },
+  {
+    "item_budget": 1e-05,
+    "row_l1_budget": 0.001,
+    "row_sum_budget": 0.001,
+    "attention_budget": 1e-05,
+    "N": 1024,
+    "assumed_abs_v": 8,
+    "native_eta_hypothesis": 3e-07,
+    "sufficient_budget_bits": [],
+    "ideal_guarantee_intersection": [],
+    "holdout_zero_observed_failure_intersection": [],
+    "semantics": "sufficient upper bounds and one held-out sample screen; empty intersection does not prove absolute impossibility"
+  },
+  {
+    "item_budget": 1e-05,
+    "row_l1_budget": 0.001,
+    "row_sum_budget": 0.001,
+    "attention_budget": 0.005,
+    "N": 1024,
+    "assumed_abs_v": 8,
+    "native_eta_hypothesis": 3e-07,
+    "sufficient_budget_bits": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "ideal_guarantee_intersection": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "holdout_zero_observed_failure_intersection": [],
+    "semantics": "sufficient upper bounds and one held-out sample screen; empty intersection does not prove absolute impossibility"
+  }
+]

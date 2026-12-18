@@ -1,0 +1,22 @@
+{
+  "calibration|0": {
+    "max_abs": 3.4290523529052734,
+    "max_fractional_bits": 37,
+    "values": 3405312
+  },
+  "calibration|1": {
+    "max_abs": 5.188459396362305,
+    "max_fractional_bits": 35,
+    "values": 3405312
+  },
+  "validation|0": {
+    "max_abs": 3.4592504501342773,
+    "max_fractional_bits": 39,
+    "values": 3417600
+  },
+  "validation|1": {
+    "max_abs": 5.181554794311523,
+    "max_fractional_bits": 37,
+    "values": 3417600
+  }
+}

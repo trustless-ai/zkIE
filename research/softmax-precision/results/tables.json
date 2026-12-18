@@ -1,0 +1,58 @@
+[
+  {
+    "input_fraction_bits": 4,
+    "output_fraction_bits": 40,
+    "integer_index_lower": -928,
+    "integer_index_upper": 16,
+    "entries": 945,
+    "array_bytes": 7560,
+    "npy_file_bytes": 7688,
+    "temporary_index_and_value_bytes": 22680,
+    "construct_seconds": 4.481500945985317e-05,
+    "file_sha256": "0df6ff3787253f9a23f555d17acb1e9258cf09cf01ddbca1291733089bd09040",
+    "validation": "10000 deterministic indices or all if smaller; same float64 NumPy expression, not a directed-rounding certificate",
+    "static_commitment_or_proof": "not measured"
+  },
+  {
+    "input_fraction_bits": 8,
+    "output_fraction_bits": 40,
+    "integer_index_lower": -14848,
+    "integer_index_upper": 256,
+    "entries": 15105,
+    "array_bytes": 120840,
+    "npy_file_bytes": 120968,
+    "temporary_index_and_value_bytes": 362520,
+    "construct_seconds": 0.00014598993584513664,
+    "file_sha256": "35c7168620b1156c76f0e423a02f59999a23badec3eab4f7984abba7146f4dac",
+    "validation": "10000 deterministic indices or all if smaller; same float64 NumPy expression, not a directed-rounding certificate",
+    "static_commitment_or_proof": "not measured"
+  },
+  {
+    "input_fraction_bits": 12,
+    "output_fraction_bits": 40,
+    "integer_index_lower": -237568,
+    "integer_index_upper": 4096,
+    "entries": 241665,
+    "array_bytes": 1933320,
+    "npy_file_bytes": 1933448,
+    "temporary_index_and_value_bytes": 5799960,
+    "construct_seconds": 0.004066413035616279,
+    "file_sha256": "3aa705e364659f09b316e525e95a79142b941b235e0ed6dcdc1b5bd4443af514",
+    "validation": "10000 deterministic indices or all if smaller; same float64 NumPy expression, not a directed-rounding certificate",
+    "static_commitment_or_proof": "not measured"
+  },
+  {
+    "input_fraction_bits": 16,
+    "output_fraction_bits": 40,
+    "integer_index_lower": -3801088,
+    "integer_index_upper": 65536,
+    "entries": 3866625,
+    "array_bytes": 30933000,
+    "npy_file_bytes": 30933128,
+    "temporary_index_and_value_bytes": 92799000,
+    "construct_seconds": 0.030201966874301434,
+    "file_sha256": "4ed1bfc4da6ea8cced1ac43bb57d83b480ec1dd1522715565b75ff707b0e8e4d",
+    "validation": "10000 deterministic indices or all if smaller; same float64 NumPy expression, not a directed-rounding certificate",
+    "static_commitment_or_proof": "not measured"
+  }
+]

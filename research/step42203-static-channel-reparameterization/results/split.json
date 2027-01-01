@@ -1,0 +1,38 @@
+{
+  "seed": 4220307,
+  "calibration": [
+    "code-002",
+    "code-005",
+    "code-043",
+    "code-046",
+    "multilingual-002",
+    "multilingual-005",
+    "multilingual-043",
+    "multilingual-046",
+    "numbers-002",
+    "numbers-005",
+    "numbers-043",
+    "numbers-046",
+    "prose-002",
+    "prose-005",
+    "prose-043",
+    "prose-046",
+    "random-002",
+    "random-005",
+    "random-043",
+    "random-046",
+    "repeated-002",
+    "repeated-005",
+    "repeated-043",
+    "repeated-046"
+  ],
+  "counts": {
+    "old_holdout": 357,
+    "calibration": 24,
+    "new_holdout": 48
+  },
+  "new_first_ids": 48,
+  "all_unique_token_sequences": 429,
+  "no_test_refit": true,
+  "old_source_sha": "eb5f03905204fa190fd35b4a035af01778219c2e6a82f0f7451e7eb7e1f70b1c"
+}

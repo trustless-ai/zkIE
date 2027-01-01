@@ -1,0 +1,22 @@
+{
+  "/data/zkie/zkie-step42202-evidence/fixtures/exp-q14-q12.i64le": {
+    "sha256": "807850eab69b2ebb8a7d1436f940f24db09c81618e0aaaa2b4080e6856d80f24",
+    "bytes": 1572872,
+    "mtime_ns": 1798605520578423549
+  },
+  "/data/zkie/zkie-step42202-evidence/fixtures/exp-q14-q15.i64le": {
+    "sha256": "682bc9163c9ab37ee03b8d1f0790471897044bdc69424af16546622968e5eff0",
+    "bytes": 1572872,
+    "mtime_ns": 1798605520578423549
+  },
+  "/data/zkie/zkie-step42101-evidence/numeric/gelu-correction-q12-q14-c5.i64le": {
+    "sha256": "d439f46e70a994088efe4d7e1a1d54f8f1ae3772bd7f86420f24f5d624df6076",
+    "bytes": 163848,
+    "mtime_ns": 1798364202208270957
+  },
+  "/data/zkie/cache/hf/hub/models--openai-community--gpt2/snapshots/607a30d783dfa663caf39e06633721c8d4cfcd7e/config.json": {
+    "sha256": "0daed7749b4f02b8f76240d5444551d7b08712dab4d0adb8239c56ba823bb7b4",
+    "bytes": 665,
+    "mtime_ns": 1795669986024041159
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "executed_source": "1410cd0e9ed13b4712a0577a68e65058e7c3eb78",
+  "files": [
+    {
+      "path": "research/step42206-rotation-capacity/calibrate.py",
+      "sha256": "40745397461f6fd0d4dd7ee712bf0a002a73d221554316c80cc163901cf38cca",
+      "identical_to_inference_source": true
+    },
+    {
+      "path": "research/step42206-rotation-capacity/run.py",
+      "sha256": "cbed81216f3d3071e2b544348b3e12bf96b689d98fdcb6d2df6b7bf36045b475",
+      "identical_to_inference_source": true
+    },
+    {
+      "path": "research/step42206-rotation-capacity/prepare.py",
+      "sha256": "be89c87e67977dfac0cb27010584c40d5a0b466457512a8a6cc0cd116c356b60",
+      "identical_to_inference_source": true
+    },
+    {
+      "path": "research/common/block.py",
+      "sha256": "f2047536fac299eb16643eb2e01209d604b3d7808e01ba3384369b9f196a2682",
+      "identical_to_inference_source": true
+    },
+    {
+      "path": "research/common/dataset.py",
+      "sha256": "7b212c7309a056d6204e3c9327dd7b83e2900cd5b28139fa53ef1a3dd3ebfe3e",
+      "identical_to_inference_source": true
+    },
+    {
+      "path": "research/common/gpt2.py",
+      "sha256": "8d523faa37cf5e877c2131ddb47706ef0da81d99f2c300d3585539ac16ff7bbc",
+      "identical_to_inference_source": true
+    },
+    {
+      "path": "research/common/metrics.py",
+      "sha256": "f558967e5d82bc89ce781c07b10be7f36fcb8592f1bf8cc61989a9cae0d4224a",
+      "identical_to_inference_source": true
+    },
+    {
+      "path": "research/common/numeric.py",
+      "sha256": "ce869cb1b251d43bc9692706b79eb6baab1f79f568076f4da6179f9eae120f9f",
+      "identical_to_inference_source": true
+    },
+    {
+      "path": "research/common/observation.py",
+      "sha256": "dead9c61488e8001025a1fc25646c36c834301aee92bebfd9f4944ffaee787bf",
+      "identical_to_inference_source": true
+    },
+    {
+      "path": "research/common/orthogonal.py",
+      "sha256": "b5fc9f9bc27670c59f1b0c0fe15e08ec2a48dbb9665695b6edeab18410256352",
+      "identical_to_inference_source": true
+    },
+    {
+      "path": "research/common/precision.py",
+      "sha256": "7c1abb785ba91996ccd94d969c63d4ea3df43d9bd531349cad6dd80e9d0e68ec",
+      "identical_to_inference_source": true
+    },
+    {
+      "path": "research/common/ranges.py",
+      "sha256": "5042142b9eaa3c0e7d71246fa1592e732a17b52d761ae57da56c65c8c8a9d7ad",
+      "identical_to_inference_source": true
+    },
+    {
+      "path": "research/common/rotated.py",
+      "sha256": "2febab946debf452ba517a567fa798a97d430b1f5ecc6a924c4665b03096d55b",
+      "identical_to_inference_source": true
+    }
+  ]
+}

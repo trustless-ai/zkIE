@@ -1,0 +1,11 @@
+{
+  "python": "3.14.3",
+  "numpy": "2.5.1",
+  "platform": "Darwin",
+  "architecture": "arm64",
+  "test_code_commit": "c4c7d27d197505831191e7d318fbf321bd301ee9",
+  "test_entrypoints": 12,
+  "tests": 86,
+  "failed": 0,
+  "scope": "Research tests only; no production Rust tests or proofs"
+}

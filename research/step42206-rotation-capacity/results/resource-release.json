@@ -1,0 +1,9 @@
+{
+  "lease": "zkie-step42206-aggregate-20270101",
+  "status": "RELEASED",
+  "time": "2027-01-01T08:58:48+08:00",
+  "manager_ack": "No remaining task processes; remote checkout 3c8ec8f clean; 5344 evidence files rehashed with zero mismatches; other tasks untouched",
+  "record": "/data/coord/usage.log",
+  "initial_lease_overrun": "37m08s, explicitly retained in resource-grant.json and ERRORS.md",
+  "no_further_test_machine_use": true
+}

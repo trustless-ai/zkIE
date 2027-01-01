@@ -1,0 +1,26 @@
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 46846.05it/s]
+calibrated r1 0 [24, 24, 24] 23.98
+calibrated r1 1 [24, 24, 24] 23.96
+calibrated r1 2 [24, 24, 24] 23.87
+calibrated r1 3 [24, 23, 24] 23.79
+calibrated r1 4 [23, 22, 24] 23.93
+calibrated r1 5 [24, 23, 24] 23.86
+calibrated r1 6 [24, 23, 24] 23.88
+calibrated r1 7 [24, 23, 24] 23.91
+calibrated r1 8 [24, 23, 24] 23.95
+calibrated r1 9 [24, 23, 23] 23.95
+calibrated r1 10 [24, 24, 23] 24.11
+calibrated r1 11 [24, 24, 23] 24.06
+calibrated r1r2r3 0 [24, 24, 24] 24.02
+calibrated r1r2r3 1 [24, 24, 24] 23.99
+calibrated r1r2r3 2 [24, 23, 24] 23.87
+calibrated r1r2r3 3 [24, 23, 24] 23.91
+calibrated r1r2r3 4 [23, 22, 24] 24.16
+calibrated r1r2r3 5 [24, 24, 24] 23.89
+calibrated r1r2r3 6 [24, 23, 24] 24.0
+calibrated r1r2r3 7 [24, 24, 24] 23.87
+calibrated r1r2r3 8 [24, 24, 24] 24.02
+calibrated r1r2r3 9 [24, 24, 23] 24.04
+calibrated r1r2r3 10 [24, 24, 23] 24.1
+calibrated r1r2r3 11 [24, 24, 22] 24.14
+exit=0

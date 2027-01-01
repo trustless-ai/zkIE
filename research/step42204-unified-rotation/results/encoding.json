@@ -1,0 +1,5378 @@
+[
+  {
+    "mode": "unrotated",
+    "layer": 0,
+    "parameter": "g1",
+    "shape": [
+      768
+    ],
+    "min": 171,
+    "max": 1035,
+    "bits": 12,
+    "sha256": "3590720463c1eaaa558f7abb6f8c83bbd96b28dfa6c9d12007dfe9cc06690ddb"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 0,
+    "parameter": "b1",
+    "shape": [
+      768
+    ],
+    "min": -1060,
+    "max": 827,
+    "bits": 12,
+    "sha256": "cd33293e04186d42a944174b6f35fc12ccc3d087bcbf02abaa0af6509a2600cd"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 0,
+    "parameter": "g2",
+    "shape": [
+      768
+    ],
+    "min": 185,
+    "max": 6189,
+    "bits": 14,
+    "sha256": "f21519943a943ef6099e72742505a94ab7f1004b8043cf11c2a006508e63e254"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 0,
+    "parameter": "b2",
+    "shape": [
+      768
+    ],
+    "min": -2723,
+    "max": 3029,
+    "bits": 13,
+    "sha256": "e22a2322e8963bf865dabf469a977ded2764f85d0fb72c79a0779920438bfc2a"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 0,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -11648,
+    "max": 11451,
+    "bits": 15,
+    "sha256": "272098f0664c96cddae89e138003ea7844b3d2a5b791830b8d1a142167d71fee"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 0,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -5477,
+    "max": 4812,
+    "bits": 14,
+    "sha256": "5a56aaedc6b66893d3c86bfe9db916aca43863cc8798976db8d6523bfe66ffd6"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 0,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -13587,
+    "max": 12537,
+    "bits": 15,
+    "sha256": "d74918834b39be0e531f4ebd058ca23b7b2b5806a1be97898397086eb00dc22d"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 0,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -6044767037161472,
+    "max": 4571865985056768,
+    "bits": 54,
+    "sha256": "3eb0867e3f2d23e8fccc2727a725541d93c9f619e4e79e755b253b942284e3fc"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 0,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -9474,
+    "max": 18791,
+    "bits": 16,
+    "sha256": "1ed2b508bdaf4626d0d58c0aa1a8dc9234c7410d45068243b1a85c1a43fd6e14"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 0,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -3056,
+    "max": 1361,
+    "bits": 13,
+    "sha256": "8d1b4bb74414905a80e662606f75689bfb77a0d3c7927685b5f439668f3f9839"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 0,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -25163,
+    "max": 24841,
+    "bits": 16,
+    "sha256": "9ecb4afca1f019e3bc3653aa8a7d2ee3ba27ba16085b1322feb05e18b54a3aac"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 0,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -4214,
+    "max": 6059,
+    "bits": 14,
+    "sha256": "12e88e1e6dd8a19de76c4503facf366d7ddeeb8dadaff79606c26a8b065ec3c0"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 1,
+    "parameter": "g1",
+    "shape": [
+      768
+    ],
+    "min": 297,
+    "max": 2684,
+    "bits": 13,
+    "sha256": "407e2e46c27b7e98c69ae731817c94dbe8b357cfd0f97b0ae8adfaf402d98fa3"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 1,
+    "parameter": "b1",
+    "shape": [
+      768
+    ],
+    "min": -2722,
+    "max": 2184,
+    "bits": 13,
+    "sha256": "c99f1ec5415a59709b0b78db864d0d55a94fe1410d8ae2ad0ffd82406e55d0bd"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 1,
+    "parameter": "g2",
+    "shape": [
+      768
+    ],
+    "min": 230,
+    "max": 1853,
+    "bits": 12,
+    "sha256": "1322e5a40799b67137cb869838327c1a7cf84842ec75a0f975b12e72b2c6296c"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 1,
+    "parameter": "b2",
+    "shape": [
+      768
+    ],
+    "min": -2403,
+    "max": 1870,
+    "bits": 13,
+    "sha256": "47ba1250e0f026a52fbac40ada2d26618218eed6d16f716dac27a9552706a4ba"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 1,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -4412,
+    "max": 5072,
+    "bits": 14,
+    "sha256": "63d6789467b585994d8ba4833f1975c8bb863fca121a2ebcc5a97a10e8bf9106"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 1,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -7435,
+    "max": 7944,
+    "bits": 14,
+    "sha256": "522aea3360486570c95701b9c5b3dde018c215ed571a69f1176d2615fa4c44a9"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 1,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -19359,
+    "max": 16326,
+    "bits": 16,
+    "sha256": "8a289215bdbf7a3b32f8ba22b77a937f8b7ecd406b92cdf9a1e70d65b52863bc"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 1,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1203916779814912,
+    "max": 2816324409491456,
+    "bits": 53,
+    "sha256": "217a4271ae3024aedf1ff3752a72f2bfff0fbf76b90c22cef86dfc9a7e628ea4"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 1,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -7671,
+    "max": 9377,
+    "bits": 15,
+    "sha256": "e5eddcaf7ada5ec7f5d99ef831e5225f5d64dc39ef845481c2e845f034111112"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 1,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -2688,
+    "max": 1086,
+    "bits": 13,
+    "sha256": "3d0c9d75cfed38b4dfc4704679617a9b777f6738aa9de08182cccb8b6a20af4f"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 1,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -20195,
+    "max": 56264,
+    "bits": 17,
+    "sha256": "8313aa892f99b045cefb446f5ee11b9b57b8ea54804b1ad73252ad8256306cc5"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 1,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -2863,
+    "max": 6531,
+    "bits": 14,
+    "sha256": "6054614ebb8038a922b01469ef94108a9ccbcc43088b5dc1571a4a7580091887"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 2,
+    "parameter": "g1",
+    "shape": [
+      768
+    ],
+    "min": 188,
+    "max": 3868,
+    "bits": 13,
+    "sha256": "324a9e73dc2d03a9ff09a11157ab7ca1a0b33db21b9c0fb419dc8888767b6b68"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 2,
+    "parameter": "b1",
+    "shape": [
+      768
+    ],
+    "min": -2304,
+    "max": 4479,
+    "bits": 14,
+    "sha256": "86f6b69ff9d02929e5e30b7d7c8bf35a127218dd669e7a81272238bbb595dda0"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 2,
+    "parameter": "g2",
+    "shape": [
+      768
+    ],
+    "min": 173,
+    "max": 2988,
+    "bits": 13,
+    "sha256": "b987365f1cd599b77abd9cb322fbd91a9a33e8047edc871e2db6ba25efd69cfa"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 2,
+    "parameter": "b2",
+    "shape": [
+      768
+    ],
+    "min": -2650,
+    "max": 1516,
+    "bits": 13,
+    "sha256": "fe09f1e4b79a3ec4741e6531b07930f9c9246abfd3133553fbc5cdfbe4b7479f"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 2,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -6871,
+    "max": 6458,
+    "bits": 14,
+    "sha256": "4d0772a451be6808672ecf9de5401029b3583030646a4f22d7e0be3633b918af"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 2,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -5992,
+    "max": 4822,
+    "bits": 14,
+    "sha256": "7e879a5895c4ccbc61bcfd65c19b369fef03fde8d99d60871c1e8456501d335a"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 2,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -9403,
+    "max": 9088,
+    "bits": 15,
+    "sha256": "76edbfbbd67df2a2ffc4d8bc476871ca64ac276985ae458bbe28e0a8a4292b63"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 2,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1075271771881472,
+    "max": 1159370721198080,
+    "bits": 52,
+    "sha256": "fc147873798220c053afebfad7b7fbed70462bd5783350423a6c8e46f09e5e5e"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 2,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -24060,
+    "max": 43237,
+    "bits": 17,
+    "sha256": "b5fc9ec5b450cf6e9a780a4bad1d2a4276b01729cbaeb44932cb65476cb1a78d"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 2,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -2703,
+    "max": 7092,
+    "bits": 14,
+    "sha256": "4e4cef3b5c0789b50cfe3a51aecc02b2b82ed5746dfa6907ed1b3422cd69d230"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 2,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -11771,
+    "max": 61719,
+    "bits": 17,
+    "sha256": "7f866808337776d3f452b8573ac312e187c85568130a3d5d83471620f460107b"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 2,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1855,
+    "max": 6421,
+    "bits": 14,
+    "sha256": "194b57fa5090502eb86b00d62fb163651d6028a254551025064ca3eda4612946"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 3,
+    "parameter": "g1",
+    "shape": [
+      768
+    ],
+    "min": 231,
+    "max": 3144,
+    "bits": 13,
+    "sha256": "e85af8811dd3207178d3cc56888299eb7afafb4744325ccf8b02a34fca5170bb"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 3,
+    "parameter": "b1",
+    "shape": [
+      768
+    ],
+    "min": -1776,
+    "max": 7116,
+    "bits": 14,
+    "sha256": "b86ac876c5f2c5dcb0ea1af994aa43b4d334f74c1bc9aef49fd7f67a21af0301"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 3,
+    "parameter": "g2",
+    "shape": [
+      768
+    ],
+    "min": -1,
+    "max": 4753,
+    "bits": 14,
+    "sha256": "41bb2802718c9027f764a2000d3171d7346b3f4d87ae77722bd33adb395eb271"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 3,
+    "parameter": "b2",
+    "shape": [
+      768
+    ],
+    "min": -1792,
+    "max": 1781,
+    "bits": 12,
+    "sha256": "727abdbb7764569b109a0d3d36c8cde6f27484343dfcd0c969a77a59a2f2ee5a"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 3,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -7026,
+    "max": 7766,
+    "bits": 14,
+    "sha256": "3a6256f68895cdecf7baa82dc78b1040a86d20c28a95e7756d0bd66b52689f76"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 3,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -2739,
+    "max": 2916,
+    "bits": 13,
+    "sha256": "8fc6d82721182d6f590688238c49aec2b18b404f0954a594f2a00ca55763d870"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 3,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -8576,
+    "max": 5032,
+    "bits": 15,
+    "sha256": "12c1220cc5aa68ec0f6899a647644a19676b559b4b263fad71c5d92f546f01b3"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 3,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -2313100808159232,
+    "max": 1166811349385216,
+    "bits": 53,
+    "sha256": "f465f27d971f98037fb2d125057a5f30864d69190fd0ee1633715636de3d5f13"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 3,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -10829,
+    "max": 9356,
+    "bits": 15,
+    "sha256": "3463adb4bb3da72a261ef0573adfb92ccb354c52772819187283d88c6ae9d656"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 3,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -5023,
+    "max": 2117,
+    "bits": 14,
+    "sha256": "8186386950c2005822f84c98a0b1c29a349e1df5e042b1b48bf215976a586e84"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 3,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -16954,
+    "max": 70051,
+    "bits": 18,
+    "sha256": "2e9b4e351b9664d7a4255ac3ea00219b72bce859d969f6c8bc93df918095e941"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 3,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -2729,
+    "max": 7634,
+    "bits": 14,
+    "sha256": "80c75d4fb7a709ed3e7a29ff9f242b60fdcc1c08e10bf4d6dff21d7058372fe3"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 4,
+    "parameter": "g1",
+    "shape": [
+      768
+    ],
+    "min": 237,
+    "max": 2746,
+    "bits": 13,
+    "sha256": "926c080cc0050d1d3211c1d5452b15e164aba1ee4f1b8a398ec6eab4f1487fd5"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 4,
+    "parameter": "b1",
+    "shape": [
+      768
+    ],
+    "min": -2231,
+    "max": 6352,
+    "bits": 14,
+    "sha256": "e9a3a4b7f393ba5a2bb65e2a770c47672a0554f510232c525914a754f88c11a5"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 4,
+    "parameter": "g2",
+    "shape": [
+      768
+    ],
+    "min": 287,
+    "max": 4637,
+    "bits": 14,
+    "sha256": "30e6cd2e32730f3ad86e4e3baced8d0e6b69f4b690ee025e1bc363ead370208a"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 4,
+    "parameter": "b2",
+    "shape": [
+      768
+    ],
+    "min": -582,
+    "max": 585,
+    "bits": 11,
+    "sha256": "5af96bb34c655498054c22af53acbf78884da67a79f105babde9c0e970dca7d6"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 4,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -13656,
+    "max": 12697,
+    "bits": 15,
+    "sha256": "4ac9e1d646d84f62bd1975a59976b083ccc3820f68e0aba676c39b7985f47deb"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 4,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -10700,
+    "max": 11246,
+    "bits": 15,
+    "sha256": "8bf7c70e232a8cbe21f764c0a05a90ae3a30f24f70bb9f0cb66883e0dc28f586"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 4,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -7532,
+    "max": 7520,
+    "bits": 14,
+    "sha256": "4ef4d4c3481029e56a57f52856c5cf29bc7362299a47b1399196b93c5187bd52"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 4,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1447916824690688,
+    "max": 1161563570438144,
+    "bits": 52,
+    "sha256": "7ddde2fe7c67098aa7620ba914b9bd45ad216443fe624d3642a09562c645f63d"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 4,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -8853,
+    "max": 8274,
+    "bits": 15,
+    "sha256": "097ea49cd45540481ca42d825dd018cf60d0c565d8549031a6ccac5c0413ad07"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 4,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -1855,
+    "max": 3038,
+    "bits": 13,
+    "sha256": "3458b9ad568ac04d9cc8a1f9f0ea1a4f3b08c63d57171fb8a299f9d23be1ab0a"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 4,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -15330,
+    "max": 19567,
+    "bits": 16,
+    "sha256": "e06d8e97ca6262a01f82b63b7fb5fe3dffd7a7b2acaa1bd4f437c0cadaec7c9f"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 4,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -2737,
+    "max": 6425,
+    "bits": 14,
+    "sha256": "0702f6948251d718214de8afcbb43687557ae628b1d604c923fe83fb877198dc"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 5,
+    "parameter": "g1",
+    "shape": [
+      768
+    ],
+    "min": 354,
+    "max": 3149,
+    "bits": 13,
+    "sha256": "3236ceef513b8703f7ba5838d2606f78fc5e0020e35af838538cee00f20d38f3"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 5,
+    "parameter": "b1",
+    "shape": [
+      768
+    ],
+    "min": -1846,
+    "max": 4421,
+    "bits": 14,
+    "sha256": "e66fcff23a63b797d76d51d71469424cb3b95d3873bd7e92fad726c17c86dec3"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 5,
+    "parameter": "g2",
+    "shape": [
+      768
+    ],
+    "min": 176,
+    "max": 5808,
+    "bits": 14,
+    "sha256": "aecb2e92a4693fd96a4ee9d580ef50580c389e505d0ed668b4b5cd9310a26b6b"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 5,
+    "parameter": "b2",
+    "shape": [
+      768
+    ],
+    "min": -1247,
+    "max": 1302,
+    "bits": 12,
+    "sha256": "b32af572516e71fcfdeb201db6b83b4d3cabe2d34367ca0b36d7c2d4fc3faefa"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 5,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -5703,
+    "max": 5454,
+    "bits": 14,
+    "sha256": "be5dd5bd3d407e86088a573de84bfa80f03fa8417b31b1c271bdd5c0f1e8bf50"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 5,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -2291,
+    "max": 1943,
+    "bits": 13,
+    "sha256": "3946336ec596be401c1e8230a632d0351b497a5d61ccc68cb6dc558ec787b60f"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 5,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -8124,
+    "max": 6919,
+    "bits": 14,
+    "sha256": "fb0a32ce831e0199f1e7c592a3f6c7bad81a894de9ba2a0df750c5e3d3fb2fa0"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 5,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1582981466554368,
+    "max": 1337349736759296,
+    "bits": 52,
+    "sha256": "014c84d2070dc11334ff20a4bdedcc298443b6bc71174c44bbb0126574a91333"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 5,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -8047,
+    "max": 7216,
+    "bits": 14,
+    "sha256": "763b7c2f5050908bb8be3326ff23b73a48bf1b49e95c8ef28cfd8b1236fbfc79"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 5,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -1776,
+    "max": 2745,
+    "bits": 13,
+    "sha256": "858179dbdefd23a962d2b9769e949fa5820f4b8e3499db9dad4fc84bdc814f15"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 5,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -11635,
+    "max": 11194,
+    "bits": 15,
+    "sha256": "5b8af77997f22c75b7f812cd7fa145b126cc9d8e7b4f6f266cdde6134b08f0bf"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 5,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -2916,
+    "max": 5131,
+    "bits": 14,
+    "sha256": "c5a1dce1047e50003a9f7767361e70ffb76cca276f8d5ce6295d3aea6e0c8647"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 6,
+    "parameter": "g1",
+    "shape": [
+      768
+    ],
+    "min": 261,
+    "max": 3193,
+    "bits": 13,
+    "sha256": "2f8570be152604eff9bbb2a7e9c206b88c2d883a8b7e9c9fa516a91f74fafa8c"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 6,
+    "parameter": "b1",
+    "shape": [
+      768
+    ],
+    "min": -2602,
+    "max": 6232,
+    "bits": 14,
+    "sha256": "10a15f67679222a3e97b9d3fd8f81d24e89cb182ee87944c4db4c44e1e70e31d"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 6,
+    "parameter": "g2",
+    "shape": [
+      768
+    ],
+    "min": 174,
+    "max": 5488,
+    "bits": 14,
+    "sha256": "9851675bbcb1479214c2528e717f24e29e9109544ab3896ed29ffaf12c8a8291"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 6,
+    "parameter": "b2",
+    "shape": [
+      768
+    ],
+    "min": -1116,
+    "max": 1852,
+    "bits": 12,
+    "sha256": "d47ee524e4eb77303a1138b4ab6719ae3b5ee4b134998c5a62fc46ea0785f5ee"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 6,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -5684,
+    "max": 6661,
+    "bits": 14,
+    "sha256": "64c4549ed98a984eaf1bdae5c6deee33561108180e3a9aed27b555aca113d8f5"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 6,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -3324,
+    "max": 2967,
+    "bits": 13,
+    "sha256": "cea843c428dbf8724564e3ff4697a185c5d9bd9b889fe8cdef42f15f977cd864"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 6,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -7062,
+    "max": 7612,
+    "bits": 14,
+    "sha256": "e394abe84b9ca4937cfcc6bb2f1514e2702ae33738c9c2daca0176745e3f0074"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 6,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -703494034030592,
+    "max": 891640445140992,
+    "bits": 51,
+    "sha256": "e908b2a13a5be8bca88a1d6140e7747273b58709c99d43d3e5eed30af8445692"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 6,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -5036,
+    "max": 8736,
+    "bits": 15,
+    "sha256": "5a69250c4086d1fed1c57ff20cead9385e13f30ea3fdd526ba41b1c0dcd3b676"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 6,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -1766,
+    "max": 2795,
+    "bits": 13,
+    "sha256": "e3c5a550bee6605ee90f302be9b13894d0f8ef0654c775cc859d0c332deb1430"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 6,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -9192,
+    "max": 11346,
+    "bits": 15,
+    "sha256": "acf33643504c877f96c61aaf00724d2d29e128e3d54cd6c3d4bc56ea3519c741"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 6,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -2768,
+    "max": 4284,
+    "bits": 14,
+    "sha256": "3cd84289db407794badb72397f8d6b7a9de94f32970c7accc1e5364105877d1c"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 7,
+    "parameter": "g1",
+    "shape": [
+      768
+    ],
+    "min": 306,
+    "max": 3352,
+    "bits": 13,
+    "sha256": "086b524c1ac56cb7b2fed0ce28cc90147b22acd007878cf84447d941767ae65a"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 7,
+    "parameter": "b1",
+    "shape": [
+      768
+    ],
+    "min": -3237,
+    "max": 4900,
+    "bits": 14,
+    "sha256": "a9eb6ea173db946a53e16a0635a2acb3156b08eed74b90b4c982dbc5699a79ed"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 7,
+    "parameter": "g2",
+    "shape": [
+      768
+    ],
+    "min": 61,
+    "max": 5296,
+    "bits": 14,
+    "sha256": "865ccd120120702775b1b3e3dd1afb824c2a616780e1896d319e02db469cd8a6"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 7,
+    "parameter": "b2",
+    "shape": [
+      768
+    ],
+    "min": -1911,
+    "max": 2569,
+    "bits": 13,
+    "sha256": "a4b3ae4ba0139c6ed5037e673ea992421a1e7cbf0e802789adb020576ee988f3"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 7,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -6893,
+    "max": 7394,
+    "bits": 14,
+    "sha256": "94b32a02352d9d63db73dfa5bd34e410aec6a84c308c02307d8e0a5aaaf31832"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 7,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -3100,
+    "max": 2980,
+    "bits": 13,
+    "sha256": "9dcb73108f9e3981c5633c735fda2fac41965be185b775d94dc5ee380fef06a2"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 7,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -9152,
+    "max": 7852,
+    "bits": 15,
+    "sha256": "b77b6f3359f67bcb59c13820477f15fe6d29e0580885c0e4356c93aefb75131e"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 7,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1035403805065216,
+    "max": 1166732160925696,
+    "bits": 52,
+    "sha256": "fadd9423a85c0c27c00e82c4b1526263d344d9a8390d72f8df9bea54f4d84b80"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 7,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -3482,
+    "max": 5047,
+    "bits": 14,
+    "sha256": "08b8d3678c900d31d5ae5a2561caf20645e5ddf2044c2216fa34183ecacdf64c"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 7,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -2981,
+    "max": 3408,
+    "bits": 13,
+    "sha256": "9ee6799b3e946928e19bf9ce9988f2a43b18bde7ed832bf99e739ee38285ada5"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 7,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -18566,
+    "max": 17552,
+    "bits": 16,
+    "sha256": "0d6b1d8b2b68a8a45d525fb38d5951c33f21ef3f7f2337dd08ce453686fb4459"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 7,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -2972,
+    "max": 4821,
+    "bits": 14,
+    "sha256": "854cb4db5c892960fadbbe9997d53566c4a23c1957ab744b32bc4ce63d02e235"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 8,
+    "parameter": "g1",
+    "shape": [
+      768
+    ],
+    "min": 269,
+    "max": 3788,
+    "bits": 13,
+    "sha256": "65d1c7f8a45dd97c02df66d760a01d21c9fd729e94002cfa1876ba36fb9a05cd"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 8,
+    "parameter": "b1",
+    "shape": [
+      768
+    ],
+    "min": -3773,
+    "max": 5956,
+    "bits": 14,
+    "sha256": "564cbf1e93b59cddcedae7daf1e0a7ae166e6522ceefa57e0118a07353941a76"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 8,
+    "parameter": "g2",
+    "shape": [
+      768
+    ],
+    "min": 74,
+    "max": 4392,
+    "bits": 14,
+    "sha256": "9584ff92a2671b05c4356e75b2c5c898b61012cccbac6042d54222ce797c711d"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 8,
+    "parameter": "b2",
+    "shape": [
+      768
+    ],
+    "min": -2847,
+    "max": 1852,
+    "bits": 13,
+    "sha256": "5a1f676e3070fa8b35dcfe710403f8f1e69904b99ce7a863137584e308f29a72"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 8,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -7062,
+    "max": 7979,
+    "bits": 14,
+    "sha256": "c4e4bc7ba6611728fd96658cb2e72cea7c5fd6882c955f6f11e13635ab566954"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 8,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -3560,
+    "max": 3428,
+    "bits": 13,
+    "sha256": "4f027a89846858f6977218131d1cfe59f5416e8223d00592053a4ce87076cba6"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 8,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -8919,
+    "max": 12042,
+    "bits": 15,
+    "sha256": "6cbcbdfcc219549b9c43096b5dd43cae92e6c977157a643d15d13ff0b1f271da"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 8,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1052914386731008,
+    "max": 2606189644873728,
+    "bits": 53,
+    "sha256": "0fbe23c0fef472223b0f647125dc1b5f8acb1e479311031b06e27a65c39ed532"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 8,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -5006,
+    "max": 5957,
+    "bits": 14,
+    "sha256": "47756188b912a1b38ce30fef6b2a13a5e7e49e679067e7cd4757ea176c84cd3f"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 8,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -2178,
+    "max": 4068,
+    "bits": 13,
+    "sha256": "3a0053994de1dc0d11f7b528e8fb863a260e102221e9defe99339d44dcaeb634"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 8,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -14954,
+    "max": 22012,
+    "bits": 16,
+    "sha256": "fb5c54b9a68fd19c41e2c6a86aa9fa5a85bb2c47e286d2148f4b184c45ade279"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 8,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -3386,
+    "max": 4998,
+    "bits": 14,
+    "sha256": "a091bcfc145fab6a874e764bd5af415de3df3ec21a8982fb966f0d81199cf573"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 9,
+    "parameter": "g1",
+    "shape": [
+      768
+    ],
+    "min": 285,
+    "max": 3871,
+    "bits": 13,
+    "sha256": "63fc06da8634e5de071899429c524db5063dc6711edfda5f8707a3180822bded"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 9,
+    "parameter": "b1",
+    "shape": [
+      768
+    ],
+    "min": -4008,
+    "max": 5177,
+    "bits": 14,
+    "sha256": "b4bacf6e316f7473064082e4435e0306bb55c72b41949e4101f757c4bd9f56f5"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 9,
+    "parameter": "g2",
+    "shape": [
+      768
+    ],
+    "min": 73,
+    "max": 3881,
+    "bits": 13,
+    "sha256": "68c36d8129de3c6c9572091dc2378c1f2ad7a7a09d0d315890e7e4b6408bbbfa"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 9,
+    "parameter": "b2",
+    "shape": [
+      768
+    ],
+    "min": -2298,
+    "max": 2104,
+    "bits": 13,
+    "sha256": "9c6f085772579f69241a34d7937b83221089291b0fcba139be16dd4990b74034"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 9,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -7328,
+    "max": 8135,
+    "bits": 14,
+    "sha256": "9c931fb939a4948923aa920ce6876b83efeb77f6d9fbe6d9f95c72a87a858e0c"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 9,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -4270,
+    "max": 3293,
+    "bits": 14,
+    "sha256": "5525789a1359c7717c8eb6d77a4860cd5f5fe8d5ee307248421a032a1eb168b4"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 9,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -6798,
+    "max": 8138,
+    "bits": 14,
+    "sha256": "f94c0f24f81df4792d6a72ec388ca4e23f5ab994a20ab1c04506fe0fb50b2e93"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 9,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -2156116934918144,
+    "max": 4269441768488960,
+    "bits": 53,
+    "sha256": "3f1db780eaa8790879c500ee69b24ebb333eceecc9c96fe95c070bacf04c64d0"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 9,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -11394,
+    "max": 8659,
+    "bits": 15,
+    "sha256": "49c85022e4cbf586475ac08dcd549250733f3a63d83fef58d906af1d151208a6"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 9,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -1956,
+    "max": 2500,
+    "bits": 13,
+    "sha256": "02fde4226e54f35340bef388c6b3467a4c5efd76dc8daf27aeae8bfc65a31c14"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 9,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -22477,
+    "max": 19936,
+    "bits": 16,
+    "sha256": "d27d250329b8af97c1f81d5196dfb3ee2e95bc94924efb70aa37289b02ba65bb"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 9,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -5255,
+    "max": 6101,
+    "bits": 14,
+    "sha256": "68cbb87e8bec1456403c00944c999776db915792d101a24106265e4e54e3fc1b"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 10,
+    "parameter": "g1",
+    "shape": [
+      768
+    ],
+    "min": 307,
+    "max": 3774,
+    "bits": 13,
+    "sha256": "ffb7e650840267afcdbde7a4ccb3ee57b109ce750e02c7368c920f656d880684"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 10,
+    "parameter": "b1",
+    "shape": [
+      768
+    ],
+    "min": -2674,
+    "max": 4463,
+    "bits": 14,
+    "sha256": "1d978d026024389a1b9abd85c45478ce0b51d866988d64a0bf343769dd67632f"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 10,
+    "parameter": "g2",
+    "shape": [
+      768
+    ],
+    "min": 82,
+    "max": 4485,
+    "bits": 14,
+    "sha256": "d07ac9dd68b3971fd58d94dc34a0b65d296c3c3ad621c9556fff1bfa89daa5da"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 10,
+    "parameter": "b2",
+    "shape": [
+      768
+    ],
+    "min": -2460,
+    "max": 2832,
+    "bits": 13,
+    "sha256": "b23ab32cff537099469ec7c14aa5983baac9970e07d14cc99911a9bb445f3069"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 10,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -7757,
+    "max": 7356,
+    "bits": 14,
+    "sha256": "e83599c9ec5f7a41f94ad2fb1928a396386206fc5e2de7f0f6ee7ed12f1aee20"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 10,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -3753,
+    "max": 3158,
+    "bits": 13,
+    "sha256": "4ebca8029a5f3c3ca81735b505972f40a5686d930b2d1c241f5147728efb9a9e"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 10,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -16693,
+    "max": 17253,
+    "bits": 16,
+    "sha256": "e0a88709cd9fcdadbf6aa19d95c177041ab62ec83544be5681fdd9e5205bc653"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 10,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -6728114050695168,
+    "max": 8667330439544832,
+    "bits": 54,
+    "sha256": "67799840fc1858192c69547088f5677bf671c04290371beb4df93bd54a6ecec5"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 10,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -10459,
+    "max": 8736,
+    "bits": 15,
+    "sha256": "e7e4b9ad73afca1d2e19b8a48ea0a1c1ee24b2cc9522374aafcd700a74afb4ef"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 10,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -4394,
+    "max": 2969,
+    "bits": 14,
+    "sha256": "dfc432d44c3e3dce2ac45a224bb6cb10c7f6de12235d27956720e20aa7c5274b"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 10,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -45263,
+    "max": 38098,
+    "bits": 17,
+    "sha256": "3e878ad6f60a8d7959c94bb89b7cd070cccee3e589dce500ab7a6f6565916907"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 10,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -4410,
+    "max": 5490,
+    "bits": 14,
+    "sha256": "6da30ed0da73129b5b362c325fbeb770c3ada187c9e9f5dad12b824c3cfa6c65"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 11,
+    "parameter": "g1",
+    "shape": [
+      768
+    ],
+    "min": 435,
+    "max": 3923,
+    "bits": 13,
+    "sha256": "3ee7f1ced0773ff04378e44ecb7ef824e4854606f44c88cd4b13c108cf4cc840"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 11,
+    "parameter": "b1",
+    "shape": [
+      768
+    ],
+    "min": -1353,
+    "max": 4112,
+    "bits": 14,
+    "sha256": "f31dfb67d231d55fb78d7b10da7e83197d69ee344109c719d36089d99546dd3a"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 11,
+    "parameter": "g2",
+    "shape": [
+      768
+    ],
+    "min": 114,
+    "max": 5050,
+    "bits": 14,
+    "sha256": "310110de8c3f0032d252086172bfce9514fa9496d67a5ec5725bd66e9653e213"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 11,
+    "parameter": "b2",
+    "shape": [
+      768
+    ],
+    "min": -857,
+    "max": 1739,
+    "bits": 12,
+    "sha256": "ea846af36e661d897dfbaf4a468ea77bad68033856258cc1ab597ee9ffc398d8"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 11,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -9272,
+    "max": 9450,
+    "bits": 15,
+    "sha256": "c37836d91fee8c94402423e2491302fffc2354e631934222f454aee2b7789fb7"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 11,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -3296,
+    "max": 2454,
+    "bits": 13,
+    "sha256": "9f37297e5e7a8d7da2e3b6743cf3adee4f45f75108ccc96434df43b6c594251a"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 11,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -36380,
+    "max": 35649,
+    "bits": 17,
+    "sha256": "09ae6a4fd47cd11178301831bcaacbaecd7186c05ee6f6a3ce5979b0b27ac3d3"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 11,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -12098658732343296,
+    "max": 8187378044764160,
+    "bits": 55,
+    "sha256": "da254e62567cb64f85c566c82823ca77f5793803ef4d0afd23edd1287099800f"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 11,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -8048,
+    "max": 6933,
+    "bits": 14,
+    "sha256": "b46e473ddcd5edf3c9365876aa3c9f24d078153e4cb530c8cc95819356350532"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 11,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -4949,
+    "max": 2109,
+    "bits": 14,
+    "sha256": "81f349a0308998cd7870a3e6d5d50b356576ef6ef438c05628c2bdca514dd2ef"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 11,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -37730,
+    "max": 37463,
+    "bits": 17,
+    "sha256": "468cd4a9be88334e36182136bf30a7433fba177e29dd30e4579dd14959791977"
+  },
+  {
+    "mode": "unrotated",
+    "layer": 11,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1571,
+    "max": 1791,
+    "bits": 12,
+    "sha256": "1a809c84eea3bf2d3822e396a9c5ea34b8580b32a497e03701ac1318e6b517b7"
+  },
+  {
+    "mode": "r1",
+    "layer": 0,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1116,
+    "max": 1127,
+    "bits": 12,
+    "sha256": "cf5ac657eaa1f35872f33b12bc4221cda0070823cb3648d65347868e1eefa108"
+  },
+  {
+    "mode": "r1",
+    "layer": 0,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -10716,
+    "max": 10925,
+    "bits": 15,
+    "sha256": "afac58668c9d77d3c034b582b31a4149b6262f2b99d134d57296e73b104627ae"
+  },
+  {
+    "mode": "r1",
+    "layer": 0,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -4564,
+    "max": 4167,
+    "bits": 14,
+    "sha256": "acc44f03985e6723e63aebf4d0f03fda0809e4e066999f82b18c00f415a9fb9a"
+  },
+  {
+    "mode": "r1",
+    "layer": 0,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -22135,
+    "max": 4776,
+    "bits": 16,
+    "sha256": "e6b0f04dca7828c90eda5f66726f2822d6fbe8609125cf67acd108899bca3294"
+  },
+  {
+    "mode": "r1",
+    "layer": 0,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -3362,
+    "max": 3465,
+    "bits": 13,
+    "sha256": "4202d70ec350f6a9eb17782e70402475623aff34797698347fcf87c39846555d"
+  },
+  {
+    "mode": "r1",
+    "layer": 0,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1875448026398460,
+    "max": 1621544188190552,
+    "bits": 52,
+    "sha256": "bd4115fc83421ccd11319e10ce70e435fc41f381bd8f4996b042bff3ea893b30"
+  },
+  {
+    "mode": "r1",
+    "layer": 0,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -3168,
+    "max": 2750,
+    "bits": 13,
+    "sha256": "d18be4098e93ec719abde2d1fba126aab0955e6db336a10065f2fd7458bd238f"
+  },
+  {
+    "mode": "r1",
+    "layer": 0,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1313,
+    "max": 1115,
+    "bits": 12,
+    "sha256": "7f04f2bf022d04e6bf5984b2d35056432a057c5afe5710b58b0b68780653d94d"
+  },
+  {
+    "mode": "r1",
+    "layer": 1,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1162,
+    "max": 1108,
+    "bits": 12,
+    "sha256": "bb440a7fb6ee241b5b1161c3ded935942f6702623bd7e578c3823d5ff9eac3ce"
+  },
+  {
+    "mode": "r1",
+    "layer": 1,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -8097,
+    "max": 8229,
+    "bits": 15,
+    "sha256": "edd28efbec6f6a901fce26226c1b11124afbc29d0771697605a6a5a92a2c88b5"
+  },
+  {
+    "mode": "r1",
+    "layer": 1,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -3194,
+    "max": 2006,
+    "bits": 13,
+    "sha256": "85c8854bccf140e20cfd29b93d3e11f91f47e4b71c214e6fbbb6cc1017efc622"
+  },
+  {
+    "mode": "r1",
+    "layer": 1,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -6720,
+    "max": 4425,
+    "bits": 14,
+    "sha256": "8659f0f255ee7d783d32a5bd4621a255ed211d8f3c0498c5c7ae364d40a612d8"
+  },
+  {
+    "mode": "r1",
+    "layer": 1,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -4886,
+    "max": 4298,
+    "bits": 14,
+    "sha256": "9b6aa1bba48ffe590b50432d2b22f9e5a09ab02bdb3ed073db707ea522fba965"
+  },
+  {
+    "mode": "r1",
+    "layer": 1,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -652865987460764,
+    "max": 697186769662141,
+    "bits": 51,
+    "sha256": "fa8e384153efcf8b9820aa3dcac7d77be14941cd6e2f3dcfb8f306f08f2f61cc"
+  },
+  {
+    "mode": "r1",
+    "layer": 1,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -3171,
+    "max": 4793,
+    "bits": 14,
+    "sha256": "827da95e336b4cd3b9830e7c7da9823fc96fcf4922fdbafe507040c0e4dab101"
+  },
+  {
+    "mode": "r1",
+    "layer": 1,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1442,
+    "max": 1158,
+    "bits": 12,
+    "sha256": "8edcf18a87f0eeaf2668913ccc885a89046c2a5587e22eabb2ade7140052428a"
+  },
+  {
+    "mode": "r1",
+    "layer": 2,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1194,
+    "max": 1156,
+    "bits": 12,
+    "sha256": "7eebfa97cc26efcbaf7d0bbe03c6eef3fa31c26496d2bf4cdcf4efd0960b4749"
+  },
+  {
+    "mode": "r1",
+    "layer": 2,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -15876,
+    "max": 15501,
+    "bits": 15,
+    "sha256": "a7eb8e9b5f23b30617f84cf0656ed10c6fbddcef5dd6cc6ce7664f3e9d264413"
+  },
+  {
+    "mode": "r1",
+    "layer": 2,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -6636,
+    "max": 4524,
+    "bits": 14,
+    "sha256": "a46e66a7fa7eb0eaf5df55a748e3409256646cb5e79eecb3327a545bba44bd4b"
+  },
+  {
+    "mode": "r1",
+    "layer": 2,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -16847,
+    "max": 19455,
+    "bits": 16,
+    "sha256": "fab86f371effefa45709b5bb2c8efdaa43a473355f8d114feac6a5182424e86e"
+  },
+  {
+    "mode": "r1",
+    "layer": 2,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -4046,
+    "max": 3906,
+    "bits": 13,
+    "sha256": "17f9e2480dc4f10638f52779f83c6d8c6899d8e80658bff53db1b490b43d3acf"
+  },
+  {
+    "mode": "r1",
+    "layer": 2,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1007424685185571,
+    "max": 1007023887897930,
+    "bits": 51,
+    "sha256": "8aad73af476d66e09b1b53241f1a1ed4fb21163a6192e26a92b8f3e2be1a3336"
+  },
+  {
+    "mode": "r1",
+    "layer": 2,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -4062,
+    "max": 9549,
+    "bits": 15,
+    "sha256": "f1d7f01cf387373006ca1af9992436a9b99dde4e79987930d82a82102658f1c5"
+  },
+  {
+    "mode": "r1",
+    "layer": 2,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1581,
+    "max": 1161,
+    "bits": 12,
+    "sha256": "760ec03934b7dc0ee64b577b9c7b80e8ee62054ad3cab8a91f832ae1d23f3ce3"
+  },
+  {
+    "mode": "r1",
+    "layer": 3,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1395,
+    "max": 1057,
+    "bits": 12,
+    "sha256": "d44881b479fba8908e00cd10f0d368992308bdddeeda552e554e75345de35940"
+  },
+  {
+    "mode": "r1",
+    "layer": 3,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -12166,
+    "max": 12622,
+    "bits": 15,
+    "sha256": "2b75c66b065b92b0efe08be439780488532db7c3fade4e063b369ff9b55cb66f"
+  },
+  {
+    "mode": "r1",
+    "layer": 3,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -2315,
+    "max": 3219,
+    "bits": 13,
+    "sha256": "42d240d10e30b0114dc8ac852febe739f672a43fb291f3570a217618a75e0acf"
+  },
+  {
+    "mode": "r1",
+    "layer": 3,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -20090,
+    "max": 2337,
+    "bits": 16,
+    "sha256": "8359a92b126c5fd3a775a871cdcc312cb4991fe910b3abd67534dd761f9dd5d7"
+  },
+  {
+    "mode": "r1",
+    "layer": 3,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2111,
+    "max": 1942,
+    "bits": 13,
+    "sha256": "744bec5d1ed9a8e16412e242d4118ab5bfeffe94380aab9f958ec34e54e4cee4"
+  },
+  {
+    "mode": "r1",
+    "layer": 3,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -767507090395519,
+    "max": 746308609997140,
+    "bits": 51,
+    "sha256": "c35670d50afbff1366882dc393e2b943cb1ae8461c238687c8a517fa78dfa025"
+  },
+  {
+    "mode": "r1",
+    "layer": 3,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -4384,
+    "max": 4185,
+    "bits": 14,
+    "sha256": "ad78bbd3d1725dbf394c491f21e72a3e5ce04a915abb9ca5a6cd2f6263dab5ea"
+  },
+  {
+    "mode": "r1",
+    "layer": 3,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1553,
+    "max": 1441,
+    "bits": 12,
+    "sha256": "fcc94baf21a901b584cf302ac0854db8269b6277a4ad1cca513fa5a37dc710bb"
+  },
+  {
+    "mode": "r1",
+    "layer": 4,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1614,
+    "max": 1775,
+    "bits": 12,
+    "sha256": "e3322897a484e9fb8562df2b04f62a4a45500d2124e0dd62a5767efdad612434"
+  },
+  {
+    "mode": "r1",
+    "layer": 4,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -18898,
+    "max": 29031,
+    "bits": 16,
+    "sha256": "69a16e3c21de16c804ec00525b2eb9a2bb716e603b6d05e508972b02c6671643"
+  },
+  {
+    "mode": "r1",
+    "layer": 4,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -2262,
+    "max": 1009,
+    "bits": 13,
+    "sha256": "68f4fc73ac113139d3d39c6325cd9b846a33ad7d06f7226b07263634f2bd05db"
+  },
+  {
+    "mode": "r1",
+    "layer": 4,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -4681,
+    "max": 3166,
+    "bits": 14,
+    "sha256": "f69c07a212bc1b1536e938e7e63bbce6486d11ce2da3835a2f039cff635bef38"
+  },
+  {
+    "mode": "r1",
+    "layer": 4,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2210,
+    "max": 2183,
+    "bits": 13,
+    "sha256": "2628df3807ddec4bd033f39f6f7c4e9c4ebaaed9369e5cea3255264d48b47963"
+  },
+  {
+    "mode": "r1",
+    "layer": 4,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -632570385870673,
+    "max": 789148327915718,
+    "bits": 51,
+    "sha256": "ee3a80faf5d5ad11358056093401ad4fdb43b0982df8cc4bca3eeacbf64f56f8"
+  },
+  {
+    "mode": "r1",
+    "layer": 4,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -3141,
+    "max": 2590,
+    "bits": 13,
+    "sha256": "a21b11217da92054ab114e9c23881dbaaa1ed36bac20613f4d29edc7c50b066b"
+  },
+  {
+    "mode": "r1",
+    "layer": 4,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1598,
+    "max": 1990,
+    "bits": 12,
+    "sha256": "1d469b5dcf64d05741f55dbea58e6932494195ecc4d8f9d1afaf282c4ae9365b"
+  },
+  {
+    "mode": "r1",
+    "layer": 5,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -2040,
+    "max": 2209,
+    "bits": 13,
+    "sha256": "88d4a774f06d081e614d84154d77ce74f65601eaa9f1db0fb248c78b5691cb84"
+  },
+  {
+    "mode": "r1",
+    "layer": 5,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -5689,
+    "max": 5567,
+    "bits": 14,
+    "sha256": "f6d901b3026fec8808baf2c2df58ed6001aa9ab704f51439f69806b786089f2b"
+  },
+  {
+    "mode": "r1",
+    "layer": 5,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -1306,
+    "max": 1311,
+    "bits": 12,
+    "sha256": "2abf779d765de681b6c86989035c92deb4fb187d190fe3aeb7bb04003e039e64"
+  },
+  {
+    "mode": "r1",
+    "layer": 5,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -5042,
+    "max": 1969,
+    "bits": 14,
+    "sha256": "b1c5c9eb6a0a074145ce683f7f84e9f2d87adf060fa9492b701357193fa0e99d"
+  },
+  {
+    "mode": "r1",
+    "layer": 5,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2134,
+    "max": 2126,
+    "bits": 13,
+    "sha256": "4da1f4c450a5f7a0397a30ad96478b57076ca5d621ede223827cdae4fddef7a7"
+  },
+  {
+    "mode": "r1",
+    "layer": 5,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -720823656850993,
+    "max": 886743665045813,
+    "bits": 51,
+    "sha256": "0edae29602b1127f6cb16d7af34f238b2157254383b9e18b2a72b4a48411ce90"
+  },
+  {
+    "mode": "r1",
+    "layer": 5,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -2939,
+    "max": 3162,
+    "bits": 13,
+    "sha256": "fa392c496700096c10e9758c6b97e5b312be9f917435b2ec31057b8645a21fcd"
+  },
+  {
+    "mode": "r1",
+    "layer": 5,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1332,
+    "max": 1338,
+    "bits": 12,
+    "sha256": "6784a4232adbf9d692533d00c81e177a521f18dfd49cfd2a6069305224e8a36f"
+  },
+  {
+    "mode": "r1",
+    "layer": 6,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1555,
+    "max": 1584,
+    "bits": 12,
+    "sha256": "b505ca65fc89f236f507f79f4f145ebfa858af42795f574f885bcd9ef8847aa7"
+  },
+  {
+    "mode": "r1",
+    "layer": 6,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -8717,
+    "max": 8881,
+    "bits": 15,
+    "sha256": "9b4b17a2bbac4a52c8623ea612da4c5d67496b06fe132f9dd79bda46e07d5d28"
+  },
+  {
+    "mode": "r1",
+    "layer": 6,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -1238,
+    "max": 1193,
+    "bits": 12,
+    "sha256": "61c6d241384f0014160a464f2ac09b5f27763e2f91a53c1f7f58d005c0ef6538"
+  },
+  {
+    "mode": "r1",
+    "layer": 6,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -4900,
+    "max": 1450,
+    "bits": 14,
+    "sha256": "17c93100961c0733c608ffafb7896955d98ed1a786d0848bf5b63128089e8317"
+  },
+  {
+    "mode": "r1",
+    "layer": 6,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2821,
+    "max": 2607,
+    "bits": 13,
+    "sha256": "83dd0dbeb0c774f7b01812862dbb8169d7ab491d15acc1d5e65da5a6e4a0b5f8"
+  },
+  {
+    "mode": "r1",
+    "layer": 6,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -816477712952890,
+    "max": 908711911330175,
+    "bits": 51,
+    "sha256": "a60f7e78a967131fc2ec46da97f4c324a1bc1d4806f45f9972792445671e2002"
+  },
+  {
+    "mode": "r1",
+    "layer": 6,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -3742,
+    "max": 3273,
+    "bits": 13,
+    "sha256": "292b4595aeb181b519f1d45c8acddb85f9e9dbcff4290002688a22a6adc1ae4e"
+  },
+  {
+    "mode": "r1",
+    "layer": 6,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1416,
+    "max": 1519,
+    "bits": 12,
+    "sha256": "cc3271d990d1bb9a3edecdeb42523ae71cd8a3c99508eb2413bf239d08840896"
+  },
+  {
+    "mode": "r1",
+    "layer": 7,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -2124,
+    "max": 1674,
+    "bits": 13,
+    "sha256": "e12333ff62b1896a80f094533c9ff09c7ce6b7981de3431cde935929f9d8cf71"
+  },
+  {
+    "mode": "r1",
+    "layer": 7,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -8031,
+    "max": 5912,
+    "bits": 14,
+    "sha256": "ccf092e493070f423ee5891e898f26f4ac76d4cd6ffc2fbf002d48c5bb744475"
+  },
+  {
+    "mode": "r1",
+    "layer": 7,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -822,
+    "max": 948,
+    "bits": 11,
+    "sha256": "b231bf98c7ffe5f5c0dc1a63dd6cfc3cc9d9baa8511b4c149fa302e156b0259a"
+  },
+  {
+    "mode": "r1",
+    "layer": 7,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -6569,
+    "max": 2912,
+    "bits": 14,
+    "sha256": "7ca8bbd8f4c168a63a0702f5adfafd31490aa99154da03a48894a5addba51755"
+  },
+  {
+    "mode": "r1",
+    "layer": 7,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2586,
+    "max": 2961,
+    "bits": 13,
+    "sha256": "86202013b53cb3739c8941b2c8419b8eb4fef4e1335f0570b5c0b722f627d1c7"
+  },
+  {
+    "mode": "r1",
+    "layer": 7,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1094856549784086,
+    "max": 1044806712782892,
+    "bits": 51,
+    "sha256": "3384a61294213ca1f88ddd1af4d8f70285877f10bf1b35f87e639f36f0c41ee9"
+  },
+  {
+    "mode": "r1",
+    "layer": 7,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -3822,
+    "max": 4702,
+    "bits": 14,
+    "sha256": "d1be7002d7a1773a9684a3ae55ec21f196e0acbded967174410d3febaac629da"
+  },
+  {
+    "mode": "r1",
+    "layer": 7,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1780,
+    "max": 1755,
+    "bits": 12,
+    "sha256": "5fbac71c28f013c6eec7303c0362ac49143b396681108c08a95291f296b6e637"
+  },
+  {
+    "mode": "r1",
+    "layer": 8,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1419,
+    "max": 1468,
+    "bits": 12,
+    "sha256": "6e76f8201936c5c331511a47fc23430585cbb69e30ffe7fa897bb370d8deaa63"
+  },
+  {
+    "mode": "r1",
+    "layer": 8,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -8888,
+    "max": 8627,
+    "bits": 15,
+    "sha256": "516b7ad13ab4fa157a8f06a9a37dd3d18114e597dfc807db00d3bbf15dbbd53e"
+  },
+  {
+    "mode": "r1",
+    "layer": 8,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -881,
+    "max": 715,
+    "bits": 11,
+    "sha256": "e28c4dcf37d6bd78e1ccfbc9e13889b368ff4737e58c0612a83eeb424b52f2ab"
+  },
+  {
+    "mode": "r1",
+    "layer": 8,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -6825,
+    "max": 6409,
+    "bits": 14,
+    "sha256": "8453c20718079a39adc0d5d670881203e805406ebeac5fe1ac3b30e63d73a17a"
+  },
+  {
+    "mode": "r1",
+    "layer": 8,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -3082,
+    "max": 2518,
+    "bits": 13,
+    "sha256": "04bdb5de6cddcb3b56fca795550eea3fa9959b44a65da79206de5e6bc42f5791"
+  },
+  {
+    "mode": "r1",
+    "layer": 8,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1039183002756760,
+    "max": 840646728440980,
+    "bits": 51,
+    "sha256": "75230b9a43d50ad1f3a585c8233b136aab1541e817fbd25ed7adf7e246138671"
+  },
+  {
+    "mode": "r1",
+    "layer": 8,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -4684,
+    "max": 4561,
+    "bits": 14,
+    "sha256": "cc21787631ee16d2d20b7e23d48545946de4f16a6c85052cb19b77d099227d03"
+  },
+  {
+    "mode": "r1",
+    "layer": 8,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1846,
+    "max": 1764,
+    "bits": 12,
+    "sha256": "aaac002806691c089176c4af01971d343335d595eeb926a43a7df2db2e51d266"
+  },
+  {
+    "mode": "r1",
+    "layer": 9,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1737,
+    "max": 1812,
+    "bits": 12,
+    "sha256": "cc79f5c7a1dcb83841b9933b5b45d23bec5b2d389feb57a84ab581519bc9fdd6"
+  },
+  {
+    "mode": "r1",
+    "layer": 9,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -7917,
+    "max": 8464,
+    "bits": 15,
+    "sha256": "f5df0bc0cd37a41ca4bb4f1f7b3a88a69c3e179bbb2027afc40ec07f62990c9a"
+  },
+  {
+    "mode": "r1",
+    "layer": 9,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -955,
+    "max": 917,
+    "bits": 11,
+    "sha256": "7f187bb7202d5df4d345037a61994de9c31471f32c0d294c3082719edb0de5e0"
+  },
+  {
+    "mode": "r1",
+    "layer": 9,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -7213,
+    "max": 5053,
+    "bits": 14,
+    "sha256": "75085c170167137717c2cab566e177d405ee7dde1d1c82f7fe45153013f5a4a5"
+  },
+  {
+    "mode": "r1",
+    "layer": 9,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2967,
+    "max": 2967,
+    "bits": 13,
+    "sha256": "26b09efaa042ecf2d7338247912be7b5645379dc6146dfb148ae44f3a74baadd"
+  },
+  {
+    "mode": "r1",
+    "layer": 9,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1351017421952250,
+    "max": 1345637725221778,
+    "bits": 52,
+    "sha256": "8f085fb892725dcfc159fd8cdf93cdbbd68bdf639d45b7701a25506cb7a66cd9"
+  },
+  {
+    "mode": "r1",
+    "layer": 9,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -5479,
+    "max": 5097,
+    "bits": 14,
+    "sha256": "2604e58791266c3f7d1019ad6c04d2c569661b9a7d4f2af3679b0c5e500ff7d3"
+  },
+  {
+    "mode": "r1",
+    "layer": 9,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -2036,
+    "max": 2223,
+    "bits": 13,
+    "sha256": "1106e134b5e47bd3288a93ea01cad56fef3d5b49ede549e74befa99c3cc65fff"
+  },
+  {
+    "mode": "r1",
+    "layer": 10,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1705,
+    "max": 1789,
+    "bits": 12,
+    "sha256": "a46e26a0cac3573002647d5bdc4856037e2e51960ec5e51328622fb0987f7c76"
+  },
+  {
+    "mode": "r1",
+    "layer": 10,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -6952,
+    "max": 8673,
+    "bits": 15,
+    "sha256": "6aac1d36df04612848d1aeb73e424adb0308eb73e43a8ad2684679f00a6b77a6"
+  },
+  {
+    "mode": "r1",
+    "layer": 10,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -1558,
+    "max": 1746,
+    "bits": 12,
+    "sha256": "178dd656ab253e7884702da93bf59c7ac6ecaea071801541312febafe58f89db"
+  },
+  {
+    "mode": "r1",
+    "layer": 10,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -9211,
+    "max": 13610,
+    "bits": 15,
+    "sha256": "50f7b3f37156c4dbdc8f4a21cde6f624286b69edb7d7aedd5aeb863cd96310ff"
+  },
+  {
+    "mode": "r1",
+    "layer": 10,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -3235,
+    "max": 3872,
+    "bits": 13,
+    "sha256": "71b99f31140c2d7f630ad8ef1c3996259010e996a94e6c55506b1de020803056"
+  },
+  {
+    "mode": "r1",
+    "layer": 10,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1603416926589675,
+    "max": 1806320669245101,
+    "bits": 52,
+    "sha256": "5ae54953f2d5fcab4a8ed2c482c504d6495fc603a1411b4936babd96e2b78df7"
+  },
+  {
+    "mode": "r1",
+    "layer": 10,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -6930,
+    "max": 6714,
+    "bits": 14,
+    "sha256": "9522cdd1f355eedce153b83d340b77dfbc0c40d90e2a28ad4f52eb837a31880a"
+  },
+  {
+    "mode": "r1",
+    "layer": 10,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -2338,
+    "max": 2638,
+    "bits": 13,
+    "sha256": "2766aeffa0afb4b0259315605ce75855ba409b899ea25acb52fe7938b33c25b8"
+  },
+  {
+    "mode": "r1",
+    "layer": 11,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1918,
+    "max": 1859,
+    "bits": 12,
+    "sha256": "1d6d2600257776beee404deb5bae7e8b0e9defab40660c4abd12b89125e58afb"
+  },
+  {
+    "mode": "r1",
+    "layer": 11,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -6753,
+    "max": 6953,
+    "bits": 14,
+    "sha256": "b2bd4f54a354362892681ab2707d1a440c603fc441913232dc1551f39103afd5"
+  },
+  {
+    "mode": "r1",
+    "layer": 11,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -4948,
+    "max": 3982,
+    "bits": 14,
+    "sha256": "e7ecf5b4f5c90aa70deb8f4781159e3be0a891262048f7c7cad539d5a619afa3"
+  },
+  {
+    "mode": "r1",
+    "layer": 11,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -28127,
+    "max": 8724,
+    "bits": 16,
+    "sha256": "35a801adb5d586e42877c521f99df3adfaf46cf937c0aefd0da61b205953e5fc"
+  },
+  {
+    "mode": "r1",
+    "layer": 11,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -3733,
+    "max": 3626,
+    "bits": 13,
+    "sha256": "9c4bff52d9f3fb40e1ef2394ec15b83e240fad263be0d7470a4430e1fe2bcd72"
+  },
+  {
+    "mode": "r1",
+    "layer": 11,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -446388832208173,
+    "max": 387143011732571,
+    "bits": 50,
+    "sha256": "3d90badd0eda3ea38fc01928aee6c228deed4f5e6165873cc958b92ed8591312"
+  },
+  {
+    "mode": "r1",
+    "layer": 11,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -7581,
+    "max": 6880,
+    "bits": 14,
+    "sha256": "7a536d320de3e0e58e7ab035ac0169123cad23c7b70426ff0a8d9571714db13f"
+  },
+  {
+    "mode": "r1",
+    "layer": 11,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1523,
+    "max": 1393,
+    "bits": 12,
+    "sha256": "b68b66bb7af654fa3c2a46b985bc5ed0ef1a1521bec77a14941e481eb91a3e6a"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 0,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1002,
+    "max": 1143,
+    "bits": 12,
+    "sha256": "3a5dd08d256fc862aa5cd1cf1676df4256c1bc241428d7225ff0b34a9b884559"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 0,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -15872,
+    "max": 10321,
+    "bits": 15,
+    "sha256": "41fb996c4a5a874dc6b003f40ec7ed7ddd7eafaab85fe25153392a1fa5c19f4c"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 0,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -4564,
+    "max": 4167,
+    "bits": 14,
+    "sha256": "acc44f03985e6723e63aebf4d0f03fda0809e4e066999f82b18c00f415a9fb9a"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 0,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -22135,
+    "max": 4776,
+    "bits": 16,
+    "sha256": "e6b0f04dca7828c90eda5f66726f2822d6fbe8609125cf67acd108899bca3294"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 0,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -3362,
+    "max": 3465,
+    "bits": 13,
+    "sha256": "4202d70ec350f6a9eb17782e70402475623aff34797698347fcf87c39846555d"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 0,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1875448026398460,
+    "max": 1621544188190552,
+    "bits": 52,
+    "sha256": "bd4115fc83421ccd11319e10ce70e435fc41f381bd8f4996b042bff3ea893b30"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 0,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -3168,
+    "max": 2750,
+    "bits": 13,
+    "sha256": "d18be4098e93ec719abde2d1fba126aab0955e6db336a10065f2fd7458bd238f"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 0,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1313,
+    "max": 1115,
+    "bits": 12,
+    "sha256": "7f04f2bf022d04e6bf5984b2d35056432a057c5afe5710b58b0b68780653d94d"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 1,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1102,
+    "max": 1141,
+    "bits": 12,
+    "sha256": "8c2e3494b1664d597ed617c9f769b1b0e99714c138e64c99700fc093cd06659d"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 1,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -10442,
+    "max": 9822,
+    "bits": 15,
+    "sha256": "ac742e5101179fa7de344461a20e878be46757d12f771596ac15d3ee917e7f9d"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 1,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -3194,
+    "max": 2006,
+    "bits": 13,
+    "sha256": "85c8854bccf140e20cfd29b93d3e11f91f47e4b71c214e6fbbb6cc1017efc622"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 1,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -6720,
+    "max": 4425,
+    "bits": 14,
+    "sha256": "8659f0f255ee7d783d32a5bd4621a255ed211d8f3c0498c5c7ae364d40a612d8"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 1,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -4886,
+    "max": 4298,
+    "bits": 14,
+    "sha256": "9b6aa1bba48ffe590b50432d2b22f9e5a09ab02bdb3ed073db707ea522fba965"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 1,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -652865987460764,
+    "max": 697186769662141,
+    "bits": 51,
+    "sha256": "fa8e384153efcf8b9820aa3dcac7d77be14941cd6e2f3dcfb8f306f08f2f61cc"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 1,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -3171,
+    "max": 4793,
+    "bits": 14,
+    "sha256": "827da95e336b4cd3b9830e7c7da9823fc96fcf4922fdbafe507040c0e4dab101"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 1,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1442,
+    "max": 1158,
+    "bits": 12,
+    "sha256": "8edcf18a87f0eeaf2668913ccc885a89046c2a5587e22eabb2ade7140052428a"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 2,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1540,
+    "max": 1556,
+    "bits": 12,
+    "sha256": "f6c5edd34e962d71189df1e3f9bf022f7227f709f248572c00a9b05a3471decb"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 2,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -18003,
+    "max": 18833,
+    "bits": 16,
+    "sha256": "4ddb2aec95e41f07f923a2d98b33081a8943958b010479d2b53096fc2bcf2caa"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 2,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -6636,
+    "max": 4524,
+    "bits": 14,
+    "sha256": "a46e66a7fa7eb0eaf5df55a748e3409256646cb5e79eecb3327a545bba44bd4b"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 2,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -16847,
+    "max": 19455,
+    "bits": 16,
+    "sha256": "fab86f371effefa45709b5bb2c8efdaa43a473355f8d114feac6a5182424e86e"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 2,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -4046,
+    "max": 3906,
+    "bits": 13,
+    "sha256": "17f9e2480dc4f10638f52779f83c6d8c6899d8e80658bff53db1b490b43d3acf"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 2,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1007424685185571,
+    "max": 1007023887897930,
+    "bits": 51,
+    "sha256": "8aad73af476d66e09b1b53241f1a1ed4fb21163a6192e26a92b8f3e2be1a3336"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 2,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -4062,
+    "max": 9549,
+    "bits": 15,
+    "sha256": "f1d7f01cf387373006ca1af9992436a9b99dde4e79987930d82a82102658f1c5"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 2,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1581,
+    "max": 1161,
+    "bits": 12,
+    "sha256": "760ec03934b7dc0ee64b577b9c7b80e8ee62054ad3cab8a91f832ae1d23f3ce3"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 3,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1395,
+    "max": 1057,
+    "bits": 12,
+    "sha256": "d560041907a421c428630159cb8e31ac418c80fb628d8307bbbb2e6c23039aa7"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 3,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -13116,
+    "max": 13513,
+    "bits": 15,
+    "sha256": "0d1ea7427f4028cc134d6ec5d1c9c4a9226d6ba93d97199ad2cec4b6eb523c11"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 3,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -2315,
+    "max": 3219,
+    "bits": 13,
+    "sha256": "42d240d10e30b0114dc8ac852febe739f672a43fb291f3570a217618a75e0acf"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 3,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -20090,
+    "max": 2337,
+    "bits": 16,
+    "sha256": "8359a92b126c5fd3a775a871cdcc312cb4991fe910b3abd67534dd761f9dd5d7"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 3,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2111,
+    "max": 1942,
+    "bits": 13,
+    "sha256": "744bec5d1ed9a8e16412e242d4118ab5bfeffe94380aab9f958ec34e54e4cee4"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 3,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -767507090395519,
+    "max": 746308609997140,
+    "bits": 51,
+    "sha256": "c35670d50afbff1366882dc393e2b943cb1ae8461c238687c8a517fa78dfa025"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 3,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -4384,
+    "max": 4185,
+    "bits": 14,
+    "sha256": "ad78bbd3d1725dbf394c491f21e72a3e5ce04a915abb9ca5a6cd2f6263dab5ea"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 3,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1553,
+    "max": 1441,
+    "bits": 12,
+    "sha256": "fcc94baf21a901b584cf302ac0854db8269b6277a4ad1cca513fa5a37dc710bb"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 4,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1865,
+    "max": 1648,
+    "bits": 12,
+    "sha256": "2c51f03e30727597fb57ad3f7394f680850eb02035be013e92d77ab3439876ae"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 4,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -24424,
+    "max": 26923,
+    "bits": 16,
+    "sha256": "ad6e4924c1f5da17467da0ba0f084780d830990c2dea199781e756d970722241"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 4,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -2262,
+    "max": 1009,
+    "bits": 13,
+    "sha256": "68f4fc73ac113139d3d39c6325cd9b846a33ad7d06f7226b07263634f2bd05db"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 4,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -4681,
+    "max": 3166,
+    "bits": 14,
+    "sha256": "f69c07a212bc1b1536e938e7e63bbce6486d11ce2da3835a2f039cff635bef38"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 4,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2210,
+    "max": 2183,
+    "bits": 13,
+    "sha256": "2628df3807ddec4bd033f39f6f7c4e9c4ebaaed9369e5cea3255264d48b47963"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 4,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -632570385870673,
+    "max": 789148327915718,
+    "bits": 51,
+    "sha256": "ee3a80faf5d5ad11358056093401ad4fdb43b0982df8cc4bca3eeacbf64f56f8"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 4,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -3141,
+    "max": 2590,
+    "bits": 13,
+    "sha256": "a21b11217da92054ab114e9c23881dbaaa1ed36bac20613f4d29edc7c50b066b"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 4,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1598,
+    "max": 1990,
+    "bits": 12,
+    "sha256": "1d469b5dcf64d05741f55dbea58e6932494195ecc4d8f9d1afaf282c4ae9365b"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 5,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1834,
+    "max": 2209,
+    "bits": 13,
+    "sha256": "1d988aeb88a468119daa2413a5078dfc2db1ed2ce24890340b4844f87645a037"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 5,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -3656,
+    "max": 3470,
+    "bits": 13,
+    "sha256": "adaea49e13296078779bf6235340ec7babad6553e5b48500db30fc17a628fa8a"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 5,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -1306,
+    "max": 1311,
+    "bits": 12,
+    "sha256": "2abf779d765de681b6c86989035c92deb4fb187d190fe3aeb7bb04003e039e64"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 5,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -5042,
+    "max": 1969,
+    "bits": 14,
+    "sha256": "b1c5c9eb6a0a074145ce683f7f84e9f2d87adf060fa9492b701357193fa0e99d"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 5,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2134,
+    "max": 2126,
+    "bits": 13,
+    "sha256": "4da1f4c450a5f7a0397a30ad96478b57076ca5d621ede223827cdae4fddef7a7"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 5,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -720823656850993,
+    "max": 886743665045813,
+    "bits": 51,
+    "sha256": "0edae29602b1127f6cb16d7af34f238b2157254383b9e18b2a72b4a48411ce90"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 5,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -2939,
+    "max": 3162,
+    "bits": 13,
+    "sha256": "fa392c496700096c10e9758c6b97e5b312be9f917435b2ec31057b8645a21fcd"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 5,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1332,
+    "max": 1338,
+    "bits": 12,
+    "sha256": "6784a4232adbf9d692533d00c81e177a521f18dfd49cfd2a6069305224e8a36f"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 6,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1718,
+    "max": 1714,
+    "bits": 12,
+    "sha256": "37a54ce501331ef08b757a0c226df179686b63fe65f2a0e7417f36d08ce1b7fd"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 6,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -4604,
+    "max": 5360,
+    "bits": 14,
+    "sha256": "b599d428b8eb90592922a045057671ef673eac4fb119eb537b2e2df1beb9f80a"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 6,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -1238,
+    "max": 1193,
+    "bits": 12,
+    "sha256": "61c6d241384f0014160a464f2ac09b5f27763e2f91a53c1f7f58d005c0ef6538"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 6,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -4900,
+    "max": 1450,
+    "bits": 14,
+    "sha256": "17c93100961c0733c608ffafb7896955d98ed1a786d0848bf5b63128089e8317"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 6,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2821,
+    "max": 2607,
+    "bits": 13,
+    "sha256": "83dd0dbeb0c774f7b01812862dbb8169d7ab491d15acc1d5e65da5a6e4a0b5f8"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 6,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -816477712952890,
+    "max": 908711911330175,
+    "bits": 51,
+    "sha256": "a60f7e78a967131fc2ec46da97f4c324a1bc1d4806f45f9972792445671e2002"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 6,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -3742,
+    "max": 3273,
+    "bits": 13,
+    "sha256": "292b4595aeb181b519f1d45c8acddb85f9e9dbcff4290002688a22a6adc1ae4e"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 6,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1416,
+    "max": 1519,
+    "bits": 12,
+    "sha256": "cc3271d990d1bb9a3edecdeb42523ae71cd8a3c99508eb2413bf239d08840896"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 7,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1845,
+    "max": 2695,
+    "bits": 13,
+    "sha256": "b01e7347f0af0a04514ab12396d02133943e4d8f8fd612d77853ff5123e13d2e"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 7,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -6949,
+    "max": 9632,
+    "bits": 15,
+    "sha256": "bc3e3f81084eb5b5255dc36ae9b8dd38d2ca25825a1750408bbe669cfb78b1b0"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 7,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -822,
+    "max": 948,
+    "bits": 11,
+    "sha256": "b231bf98c7ffe5f5c0dc1a63dd6cfc3cc9d9baa8511b4c149fa302e156b0259a"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 7,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -6569,
+    "max": 2912,
+    "bits": 14,
+    "sha256": "7ca8bbd8f4c168a63a0702f5adfafd31490aa99154da03a48894a5addba51755"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 7,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2586,
+    "max": 2961,
+    "bits": 13,
+    "sha256": "86202013b53cb3739c8941b2c8419b8eb4fef4e1335f0570b5c0b722f627d1c7"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 7,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1094856549784086,
+    "max": 1044806712782892,
+    "bits": 51,
+    "sha256": "3384a61294213ca1f88ddd1af4d8f70285877f10bf1b35f87e639f36f0c41ee9"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 7,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -3822,
+    "max": 4702,
+    "bits": 14,
+    "sha256": "d1be7002d7a1773a9684a3ae55ec21f196e0acbded967174410d3febaac629da"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 7,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1780,
+    "max": 1755,
+    "bits": 12,
+    "sha256": "5fbac71c28f013c6eec7303c0362ac49143b396681108c08a95291f296b6e637"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 8,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1213,
+    "max": 1103,
+    "bits": 12,
+    "sha256": "3bc8f32a677ba9aa2d5df63c94c49ae6ec5dd0bb97d9bf061b88829fbb0c3ebd"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 8,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -6639,
+    "max": 6283,
+    "bits": 14,
+    "sha256": "6f5865a519f69dae6704faac651290fccb0d1770ff59901522c5fdb9dd8b7340"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 8,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -881,
+    "max": 715,
+    "bits": 11,
+    "sha256": "e28c4dcf37d6bd78e1ccfbc9e13889b368ff4737e58c0612a83eeb424b52f2ab"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 8,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -6825,
+    "max": 6409,
+    "bits": 14,
+    "sha256": "8453c20718079a39adc0d5d670881203e805406ebeac5fe1ac3b30e63d73a17a"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 8,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -3082,
+    "max": 2518,
+    "bits": 13,
+    "sha256": "04bdb5de6cddcb3b56fca795550eea3fa9959b44a65da79206de5e6bc42f5791"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 8,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1039183002756760,
+    "max": 840646728440980,
+    "bits": 51,
+    "sha256": "75230b9a43d50ad1f3a585c8233b136aab1541e817fbd25ed7adf7e246138671"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 8,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -4684,
+    "max": 4561,
+    "bits": 14,
+    "sha256": "cc21787631ee16d2d20b7e23d48545946de4f16a6c85052cb19b77d099227d03"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 8,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1846,
+    "max": 1764,
+    "bits": 12,
+    "sha256": "aaac002806691c089176c4af01971d343335d595eeb926a43a7df2db2e51d266"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 9,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1409,
+    "max": 1246,
+    "bits": 12,
+    "sha256": "41fdcd0395da82601c27f3a9f85bd05122cfe0e1189ffc93c2a728f3da418f3e"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 9,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -7512,
+    "max": 6501,
+    "bits": 14,
+    "sha256": "52ae4818397e68facafe17ddbf4632fb6198400900795ce26fb32b902ebebf0f"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 9,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -955,
+    "max": 917,
+    "bits": 11,
+    "sha256": "7f187bb7202d5df4d345037a61994de9c31471f32c0d294c3082719edb0de5e0"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 9,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -7213,
+    "max": 5053,
+    "bits": 14,
+    "sha256": "75085c170167137717c2cab566e177d405ee7dde1d1c82f7fe45153013f5a4a5"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 9,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2967,
+    "max": 2967,
+    "bits": 13,
+    "sha256": "26b09efaa042ecf2d7338247912be7b5645379dc6146dfb148ae44f3a74baadd"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 9,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1351017421952250,
+    "max": 1345637725221778,
+    "bits": 52,
+    "sha256": "8f085fb892725dcfc159fd8cdf93cdbbd68bdf639d45b7701a25506cb7a66cd9"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 9,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -5479,
+    "max": 5097,
+    "bits": 14,
+    "sha256": "2604e58791266c3f7d1019ad6c04d2c569661b9a7d4f2af3679b0c5e500ff7d3"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 9,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -2036,
+    "max": 2223,
+    "bits": 13,
+    "sha256": "1106e134b5e47bd3288a93ea01cad56fef3d5b49ede549e74befa99c3cc65fff"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 10,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1514,
+    "max": 1671,
+    "bits": 12,
+    "sha256": "cc7139ce417ebc16a9cb2a5d682bd7ab6e1392db744161cde739be1f809a6721"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 10,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -6742,
+    "max": 7385,
+    "bits": 14,
+    "sha256": "74a32566b37860289b191d4262b1bd818267111cab73dd14c2570d80c70fd638"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 10,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -1558,
+    "max": 1746,
+    "bits": 12,
+    "sha256": "178dd656ab253e7884702da93bf59c7ac6ecaea071801541312febafe58f89db"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 10,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -9211,
+    "max": 13610,
+    "bits": 15,
+    "sha256": "50f7b3f37156c4dbdc8f4a21cde6f624286b69edb7d7aedd5aeb863cd96310ff"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 10,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -3235,
+    "max": 3872,
+    "bits": 13,
+    "sha256": "71b99f31140c2d7f630ad8ef1c3996259010e996a94e6c55506b1de020803056"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 10,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1603416926589675,
+    "max": 1806320669245101,
+    "bits": 52,
+    "sha256": "5ae54953f2d5fcab4a8ed2c482c504d6495fc603a1411b4936babd96e2b78df7"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 10,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -6930,
+    "max": 6714,
+    "bits": 14,
+    "sha256": "9522cdd1f355eedce153b83d340b77dfbc0c40d90e2a28ad4f52eb837a31880a"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 10,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -2338,
+    "max": 2638,
+    "bits": 13,
+    "sha256": "2766aeffa0afb4b0259315605ce75855ba409b899ea25acb52fe7938b33c25b8"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 11,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -2197,
+    "max": 1979,
+    "bits": 13,
+    "sha256": "fcd8d5d024cf2d2664e4fa23d55e1709e4e808eeca5da3f0f25dd24893810e44"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 11,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -6383,
+    "max": 6274,
+    "bits": 14,
+    "sha256": "de8deb111bfe1b203b59b02f3628b57159792d723b87e42d2f8d726e91401b30"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 11,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -4948,
+    "max": 3982,
+    "bits": 14,
+    "sha256": "e7ecf5b4f5c90aa70deb8f4781159e3be0a891262048f7c7cad539d5a619afa3"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 11,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -28127,
+    "max": 8724,
+    "bits": 16,
+    "sha256": "35a801adb5d586e42877c521f99df3adfaf46cf937c0aefd0da61b205953e5fc"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 11,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -3733,
+    "max": 3626,
+    "bits": 13,
+    "sha256": "9c4bff52d9f3fb40e1ef2394ec15b83e240fad263be0d7470a4430e1fe2bcd72"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 11,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -446388832208173,
+    "max": 387143011732571,
+    "bits": 50,
+    "sha256": "3d90badd0eda3ea38fc01928aee6c228deed4f5e6165873cc958b92ed8591312"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 11,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -7581,
+    "max": 6880,
+    "bits": 14,
+    "sha256": "7a536d320de3e0e58e7ab035ac0169123cad23c7b70426ff0a8d9571714db13f"
+  },
+  {
+    "mode": "r1r2",
+    "layer": 11,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1523,
+    "max": 1393,
+    "bits": 12,
+    "sha256": "b68b66bb7af654fa3c2a46b985bc5ed0ef1a1521bec77a14941e481eb91a3e6a"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 0,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1002,
+    "max": 1143,
+    "bits": 12,
+    "sha256": "35174104045135dd6e737d67eff77fac19cfee1c267e892e5f41da46f64fb1e9"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 0,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -15872,
+    "max": 10321,
+    "bits": 15,
+    "sha256": "839756ff43d3226962c21161d298a1b738643432bcebaed970444f7dc297a9fb"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 0,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -4564,
+    "max": 4167,
+    "bits": 14,
+    "sha256": "acc44f03985e6723e63aebf4d0f03fda0809e4e066999f82b18c00f415a9fb9a"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 0,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -22135,
+    "max": 4776,
+    "bits": 16,
+    "sha256": "e6b0f04dca7828c90eda5f66726f2822d6fbe8609125cf67acd108899bca3294"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 0,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -3409,
+    "max": 3089,
+    "bits": 13,
+    "sha256": "3284cc0256d89e3977cc7b74f62372f88bd973841b22793e581d64f46b261ea1"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 0,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1875448026398460,
+    "max": 1621544188190552,
+    "bits": 52,
+    "sha256": "bd4115fc83421ccd11319e10ce70e435fc41f381bd8f4996b042bff3ea893b30"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 0,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -3168,
+    "max": 2750,
+    "bits": 13,
+    "sha256": "d18be4098e93ec719abde2d1fba126aab0955e6db336a10065f2fd7458bd238f"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 0,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1313,
+    "max": 1115,
+    "bits": 12,
+    "sha256": "7f04f2bf022d04e6bf5984b2d35056432a057c5afe5710b58b0b68780653d94d"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 1,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1102,
+    "max": 1141,
+    "bits": 12,
+    "sha256": "64a16018b3344dd43aa538ea58c253a624253bae908e7ce3f5f1d3533f1bce7b"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 1,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -10442,
+    "max": 9822,
+    "bits": 15,
+    "sha256": "65ebddbd172740d32a594f289ec386709b6d7052f0ef15d3454001780b2ab4f7"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 1,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -3194,
+    "max": 2006,
+    "bits": 13,
+    "sha256": "85c8854bccf140e20cfd29b93d3e11f91f47e4b71c214e6fbbb6cc1017efc622"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 1,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -6720,
+    "max": 4425,
+    "bits": 14,
+    "sha256": "8659f0f255ee7d783d32a5bd4621a255ed211d8f3c0498c5c7ae364d40a612d8"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 1,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -3160,
+    "max": 3723,
+    "bits": 13,
+    "sha256": "cf798c70c7c1edf8a176733e14d11266a631d719dd9d7f1ef4f532471015f865"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 1,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -652865987460764,
+    "max": 697186769662141,
+    "bits": 51,
+    "sha256": "fa8e384153efcf8b9820aa3dcac7d77be14941cd6e2f3dcfb8f306f08f2f61cc"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 1,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -3171,
+    "max": 4793,
+    "bits": 14,
+    "sha256": "827da95e336b4cd3b9830e7c7da9823fc96fcf4922fdbafe507040c0e4dab101"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 1,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1442,
+    "max": 1158,
+    "bits": 12,
+    "sha256": "8edcf18a87f0eeaf2668913ccc885a89046c2a5587e22eabb2ade7140052428a"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 2,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1540,
+    "max": 1556,
+    "bits": 12,
+    "sha256": "be411c9532da40e270d4de669d16cecfc978ec543d70403338c6d0d379941e3b"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 2,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -18003,
+    "max": 18833,
+    "bits": 16,
+    "sha256": "8267e425edc27be2301386bec8464321f58390081b869b43b554ac67acbe7da0"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 2,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -6636,
+    "max": 4524,
+    "bits": 14,
+    "sha256": "a46e66a7fa7eb0eaf5df55a748e3409256646cb5e79eecb3327a545bba44bd4b"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 2,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -16847,
+    "max": 19455,
+    "bits": 16,
+    "sha256": "fab86f371effefa45709b5bb2c8efdaa43a473355f8d114feac6a5182424e86e"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 2,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -5331,
+    "max": 1965,
+    "bits": 14,
+    "sha256": "2db930c2d9e64c1e6afadd9ebbd3ac4b54befcbd22f4487719831160155a5795"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 2,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1007424685185571,
+    "max": 1007023887897930,
+    "bits": 51,
+    "sha256": "8aad73af476d66e09b1b53241f1a1ed4fb21163a6192e26a92b8f3e2be1a3336"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 2,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -4062,
+    "max": 9549,
+    "bits": 15,
+    "sha256": "f1d7f01cf387373006ca1af9992436a9b99dde4e79987930d82a82102658f1c5"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 2,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1581,
+    "max": 1161,
+    "bits": 12,
+    "sha256": "760ec03934b7dc0ee64b577b9c7b80e8ee62054ad3cab8a91f832ae1d23f3ce3"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 3,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1075,
+    "max": 1052,
+    "bits": 12,
+    "sha256": "02a0b5cf7b7a449b24ee0bdd8e604529a1e2b4a38f420aed34364f870689b4e1"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 3,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -13116,
+    "max": 13513,
+    "bits": 15,
+    "sha256": "7edbf8c4ee0098de47b850079ce2d0307c110b95672a028e7509d3e91acf7839"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 3,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -2315,
+    "max": 3219,
+    "bits": 13,
+    "sha256": "42d240d10e30b0114dc8ac852febe739f672a43fb291f3570a217618a75e0acf"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 3,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -20090,
+    "max": 2337,
+    "bits": 16,
+    "sha256": "8359a92b126c5fd3a775a871cdcc312cb4991fe910b3abd67534dd761f9dd5d7"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 3,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -1876,
+    "max": 2055,
+    "bits": 13,
+    "sha256": "75d7a55227354074e983f23235339d8e55efa3f44a040c62fdf36c8600c427d6"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 3,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -767507090395519,
+    "max": 746308609997140,
+    "bits": 51,
+    "sha256": "c35670d50afbff1366882dc393e2b943cb1ae8461c238687c8a517fa78dfa025"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 3,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -4384,
+    "max": 4185,
+    "bits": 14,
+    "sha256": "ad78bbd3d1725dbf394c491f21e72a3e5ce04a915abb9ca5a6cd2f6263dab5ea"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 3,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1553,
+    "max": 1441,
+    "bits": 12,
+    "sha256": "fcc94baf21a901b584cf302ac0854db8269b6277a4ad1cca513fa5a37dc710bb"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 4,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1865,
+    "max": 1648,
+    "bits": 12,
+    "sha256": "d27be5dea0e8b08164c8e7bd0d853f4912fa74cab2563e82a1668bcda137e77e"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 4,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -24424,
+    "max": 26923,
+    "bits": 16,
+    "sha256": "224dbc3352bf0873f40e4a1af64ef25db304d8e6b1f8d9f19f7d9035c9910d36"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 4,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -2262,
+    "max": 1009,
+    "bits": 13,
+    "sha256": "68f4fc73ac113139d3d39c6325cd9b846a33ad7d06f7226b07263634f2bd05db"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 4,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -4681,
+    "max": 3166,
+    "bits": 14,
+    "sha256": "f69c07a212bc1b1536e938e7e63bbce6486d11ce2da3835a2f039cff635bef38"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 4,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2444,
+    "max": 2254,
+    "bits": 13,
+    "sha256": "35c2716dec61116f6bc0b6c98f0027696fa09c418e2f023460bf690d3f90557f"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 4,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -632570385870673,
+    "max": 789148327915718,
+    "bits": 51,
+    "sha256": "ee3a80faf5d5ad11358056093401ad4fdb43b0982df8cc4bca3eeacbf64f56f8"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 4,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -3141,
+    "max": 2590,
+    "bits": 13,
+    "sha256": "a21b11217da92054ab114e9c23881dbaaa1ed36bac20613f4d29edc7c50b066b"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 4,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1598,
+    "max": 1990,
+    "bits": 12,
+    "sha256": "1d469b5dcf64d05741f55dbea58e6932494195ecc4d8f9d1afaf282c4ae9365b"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 5,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1490,
+    "max": 1627,
+    "bits": 12,
+    "sha256": "eef3d442109e2c4051fd00e3953c35425d2d426624a5f188350e54e0e9b8ea02"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 5,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -3656,
+    "max": 3470,
+    "bits": 13,
+    "sha256": "c1f1e1f6f1e36a4663e23ee357fdb780d0f3b254dc88bd74d1a1553088d1e59f"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 5,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -1306,
+    "max": 1311,
+    "bits": 12,
+    "sha256": "2abf779d765de681b6c86989035c92deb4fb187d190fe3aeb7bb04003e039e64"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 5,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -5042,
+    "max": 1969,
+    "bits": 14,
+    "sha256": "b1c5c9eb6a0a074145ce683f7f84e9f2d87adf060fa9492b701357193fa0e99d"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 5,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2134,
+    "max": 1971,
+    "bits": 13,
+    "sha256": "ddbe057aa17dcb6a0f3d8559a496f1474d4bc6d9f69ffe4ef2f166ba868caa57"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 5,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -720823656850993,
+    "max": 886743665045813,
+    "bits": 51,
+    "sha256": "0edae29602b1127f6cb16d7af34f238b2157254383b9e18b2a72b4a48411ce90"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 5,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -2939,
+    "max": 3162,
+    "bits": 13,
+    "sha256": "fa392c496700096c10e9758c6b97e5b312be9f917435b2ec31057b8645a21fcd"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 5,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1332,
+    "max": 1338,
+    "bits": 12,
+    "sha256": "6784a4232adbf9d692533d00c81e177a521f18dfd49cfd2a6069305224e8a36f"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 6,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1718,
+    "max": 1714,
+    "bits": 12,
+    "sha256": "b340ac55651e140d29edaff108ce511b78e14c3b3f495599771707d291e9140b"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 6,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -4604,
+    "max": 5360,
+    "bits": 14,
+    "sha256": "9b99779784ba40fd2c4d7528e629dab58921653e529dacc3f78c24bd57116593"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 6,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -1238,
+    "max": 1193,
+    "bits": 12,
+    "sha256": "61c6d241384f0014160a464f2ac09b5f27763e2f91a53c1f7f58d005c0ef6538"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 6,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -4900,
+    "max": 1450,
+    "bits": 14,
+    "sha256": "17c93100961c0733c608ffafb7896955d98ed1a786d0848bf5b63128089e8317"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 6,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2843,
+    "max": 2375,
+    "bits": 13,
+    "sha256": "804c8bcaa15bce51eb9fd356075d797211346a295bae0c317a06c79a50f3ba41"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 6,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -816477712952890,
+    "max": 908711911330175,
+    "bits": 51,
+    "sha256": "a60f7e78a967131fc2ec46da97f4c324a1bc1d4806f45f9972792445671e2002"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 6,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -3742,
+    "max": 3273,
+    "bits": 13,
+    "sha256": "292b4595aeb181b519f1d45c8acddb85f9e9dbcff4290002688a22a6adc1ae4e"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 6,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1416,
+    "max": 1519,
+    "bits": 12,
+    "sha256": "cc3271d990d1bb9a3edecdeb42523ae71cd8a3c99508eb2413bf239d08840896"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 7,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1845,
+    "max": 2695,
+    "bits": 13,
+    "sha256": "13e91d2ba67794de2ce95fc8bcbf08b7d860caeae766800659ddb3a147bdd08d"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 7,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -6949,
+    "max": 9632,
+    "bits": 15,
+    "sha256": "ad89f16f9e72aa4d8f7f61046b075e612c1017e698fc988bcd89ae78e593dcbe"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 7,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -822,
+    "max": 948,
+    "bits": 11,
+    "sha256": "b231bf98c7ffe5f5c0dc1a63dd6cfc3cc9d9baa8511b4c149fa302e156b0259a"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 7,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -6569,
+    "max": 2912,
+    "bits": 14,
+    "sha256": "7ca8bbd8f4c168a63a0702f5adfafd31490aa99154da03a48894a5addba51755"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 7,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2861,
+    "max": 3245,
+    "bits": 13,
+    "sha256": "cb067c35d1365d8a2c3344dfbf97f35e92e4ef90ea262f61a77efa675f85b3fa"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 7,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1094856549784086,
+    "max": 1044806712782892,
+    "bits": 51,
+    "sha256": "3384a61294213ca1f88ddd1af4d8f70285877f10bf1b35f87e639f36f0c41ee9"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 7,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -3822,
+    "max": 4702,
+    "bits": 14,
+    "sha256": "d1be7002d7a1773a9684a3ae55ec21f196e0acbded967174410d3febaac629da"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 7,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1780,
+    "max": 1755,
+    "bits": 12,
+    "sha256": "5fbac71c28f013c6eec7303c0362ac49143b396681108c08a95291f296b6e637"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 8,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1213,
+    "max": 1103,
+    "bits": 12,
+    "sha256": "f446ce7ab895124e67f82f0bd5910878d4bd7275287dd3c9f1dc10b43d7efd22"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 8,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -6639,
+    "max": 6283,
+    "bits": 14,
+    "sha256": "5b3e7de2c1e063f3a538f0c680e4b8c18ee85d1cd556d87bcc0314ad0e4b4fd2"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 8,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -881,
+    "max": 715,
+    "bits": 11,
+    "sha256": "e28c4dcf37d6bd78e1ccfbc9e13889b368ff4737e58c0612a83eeb424b52f2ab"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 8,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -6825,
+    "max": 6409,
+    "bits": 14,
+    "sha256": "8453c20718079a39adc0d5d670881203e805406ebeac5fe1ac3b30e63d73a17a"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 8,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2679,
+    "max": 2610,
+    "bits": 13,
+    "sha256": "06b4f442e8ef360824ebdb034e105260e28839b8309924d02510d442be75f48a"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 8,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1039183002756760,
+    "max": 840646728440980,
+    "bits": 51,
+    "sha256": "75230b9a43d50ad1f3a585c8233b136aab1541e817fbd25ed7adf7e246138671"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 8,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -4684,
+    "max": 4561,
+    "bits": 14,
+    "sha256": "cc21787631ee16d2d20b7e23d48545946de4f16a6c85052cb19b77d099227d03"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 8,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1846,
+    "max": 1764,
+    "bits": 12,
+    "sha256": "aaac002806691c089176c4af01971d343335d595eeb926a43a7df2db2e51d266"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 9,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1409,
+    "max": 1246,
+    "bits": 12,
+    "sha256": "28a2602853bef7c76fc9a1ebc5a98d44c5fd93fe8a50b6385541b7d2923786eb"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 9,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -7512,
+    "max": 6501,
+    "bits": 14,
+    "sha256": "1b9aa3454d8625c343e9ad046c7babce0bbd6821d12f88121ede3104460e82ee"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 9,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -955,
+    "max": 917,
+    "bits": 11,
+    "sha256": "7f187bb7202d5df4d345037a61994de9c31471f32c0d294c3082719edb0de5e0"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 9,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -7213,
+    "max": 5053,
+    "bits": 14,
+    "sha256": "75085c170167137717c2cab566e177d405ee7dde1d1c82f7fe45153013f5a4a5"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 9,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -2956,
+    "max": 2786,
+    "bits": 13,
+    "sha256": "b5042cd5fe01c5050344d4d47921c8b243808d344eba6e05dc095c43c0e14b86"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 9,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1351017421952250,
+    "max": 1345637725221778,
+    "bits": 52,
+    "sha256": "8f085fb892725dcfc159fd8cdf93cdbbd68bdf639d45b7701a25506cb7a66cd9"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 9,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -5479,
+    "max": 5097,
+    "bits": 14,
+    "sha256": "2604e58791266c3f7d1019ad6c04d2c569661b9a7d4f2af3679b0c5e500ff7d3"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 9,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -2036,
+    "max": 2223,
+    "bits": 13,
+    "sha256": "1106e134b5e47bd3288a93ea01cad56fef3d5b49ede549e74befa99c3cc65fff"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 10,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -1514,
+    "max": 1671,
+    "bits": 12,
+    "sha256": "25f51a0d90b7047b5e60a33904e8604f9161539f2d2d7bbc75b7872585623685"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 10,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -6742,
+    "max": 7385,
+    "bits": 14,
+    "sha256": "fe712959d3ae0cebaaa09861ea9aa291a523a447c9bcd440bc87074c271133f8"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 10,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -1558,
+    "max": 1746,
+    "bits": 12,
+    "sha256": "178dd656ab253e7884702da93bf59c7ac6ecaea071801541312febafe58f89db"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 10,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -9211,
+    "max": 13610,
+    "bits": 15,
+    "sha256": "50f7b3f37156c4dbdc8f4a21cde6f624286b69edb7d7aedd5aeb863cd96310ff"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 10,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -3559,
+    "max": 3491,
+    "bits": 13,
+    "sha256": "ef90f95549dbcb5e414ebda17908e0693af96e30e793f6026c29cbe81717a417"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 10,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -1603416926589675,
+    "max": 1806320669245101,
+    "bits": 52,
+    "sha256": "5ae54953f2d5fcab4a8ed2c482c504d6495fc603a1411b4936babd96e2b78df7"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 10,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -6930,
+    "max": 6714,
+    "bits": 14,
+    "sha256": "9522cdd1f355eedce153b83d340b77dfbc0c40d90e2a28ad4f52eb837a31880a"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 10,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -2338,
+    "max": 2638,
+    "bits": 13,
+    "sha256": "2766aeffa0afb4b0259315605ce75855ba409b899ea25acb52fe7938b33c25b8"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 11,
+    "parameter": "wq",
+    "shape": [
+      768,
+      2304
+    ],
+    "min": -2197,
+    "max": 1979,
+    "bits": 13,
+    "sha256": "cf037a4ce7e1a40e01cd83e595e710efcd90d12c266f6a849918f0c36469307b"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 11,
+    "parameter": "bq",
+    "shape": [
+      2304
+    ],
+    "min": -7014,
+    "max": 6706,
+    "bits": 14,
+    "sha256": "54a1f15f0287553d394ba9c3724c932b14c5385152cc0758d8d28073b807c1f1"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 11,
+    "parameter": "wf",
+    "shape": [
+      768,
+      3072
+    ],
+    "min": -4948,
+    "max": 3982,
+    "bits": 14,
+    "sha256": "e7ecf5b4f5c90aa70deb8f4781159e3be0a891262048f7c7cad539d5a619afa3"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 11,
+    "parameter": "bf",
+    "shape": [
+      3072
+    ],
+    "min": -28127,
+    "max": 8724,
+    "bits": 16,
+    "sha256": "35a801adb5d586e42877c521f99df3adfaf46cf937c0aefd0da61b205953e5fc"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 11,
+    "parameter": "wo",
+    "shape": [
+      768,
+      768
+    ],
+    "min": -5342,
+    "max": 5115,
+    "bits": 14,
+    "sha256": "5d0b9c9083205fba3cf2a7cd7e841591d024a06b8a2acaed2fe5ebe9013bfef2"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 11,
+    "parameter": "bo",
+    "shape": [
+      768
+    ],
+    "min": -446388832208173,
+    "max": 387143011732571,
+    "bits": 50,
+    "sha256": "3d90badd0eda3ea38fc01928aee6c228deed4f5e6165873cc958b92ed8591312"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 11,
+    "parameter": "wp",
+    "shape": [
+      3072,
+      768
+    ],
+    "min": -7581,
+    "max": 6880,
+    "bits": 14,
+    "sha256": "7a536d320de3e0e58e7ab035ac0169123cad23c7b70426ff0a8d9571714db13f"
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 11,
+    "parameter": "bp",
+    "shape": [
+      768
+    ],
+    "min": -1523,
+    "max": 1393,
+    "bits": 12,
+    "sha256": "b68b66bb7af654fa3c2a46b985bc5ed0ef1a1521bec77a14941e481eb91a3e6a"
+  }
+]

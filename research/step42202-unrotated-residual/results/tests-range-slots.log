@@ -1,0 +1,8 @@
+test_bucket_and_width_cross_product (__main__.RangeSlotTests.test_bucket_and_width_cross_product) ... ok
+test_domains_and_key_counts (__main__.RangeSlotTests.test_domains_and_key_counts) ... ok
+test_published_csv_matches_generator (__main__.RangeSlotTests.test_published_csv_matches_generator) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.008s
+
+OK

@@ -1,0 +1,16 @@
+test_bias_rne_ties_are_not_arbitrary_integer_translation (test_research.Tests.test_bias_rne_ties_are_not_arbitrary_integer_translation) ... ok
+test_center_lattice (test_research.Tests.test_center_lattice) ... ok
+test_half_ties_translation (test_research.Tests.test_half_ties_translation) ... ok
+test_power_scaling_is_not_integer_identity (test_research.Tests.test_power_scaling_is_not_integer_identity) ... ok
+test_real_inverse_algebra (test_research.Tests.test_real_inverse_algebra) ... ok
+test_shared_metric_schema_adapter (test_research.Tests.test_shared_metric_schema_adapter) ... ok
+test_signed_boundary (test_research.Tests.test_signed_boundary) ... ok
+test_softmax_integer_translation_and_mask (test_research.Tests.test_softmax_integer_translation_and_mask) ... ok
+test_vo_only_necessary_channels (test_research.Tests.test_vo_only_necessary_channels) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.040s
+
+OK
+
+EXIT 0 WALL 0.1298215752467513

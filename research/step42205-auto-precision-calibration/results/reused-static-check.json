@@ -1,0 +1,12 @@
+{
+  "unchanged_function_AST": {
+    "zero_rms": true,
+    "integer_heads": true,
+    "head_parameters": true
+  },
+  "reused_static_files": {
+    "research/step42204-unified-rotation/results/shared-head-static.json": "4874e74c6a7cca9889a6cf09fe6b433cf07939b1d188f109311380259f518132",
+    "research/step42204-unified-rotation/results/normalization-static.csv.gz": "a9d605289e084b5ee329f71834a5bc747bd4163ec2ee20d32d823e512ecf9052"
+  },
+  "condition": "Head NPZ hash equals previous archive; normalization energy argument unchanged. Input contract must still follow from upstream producer; sample bounds do not establish it."
+}

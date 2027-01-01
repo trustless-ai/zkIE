@@ -1,0 +1,1242 @@
+[
+  {
+    "variant": 12,
+    "layer": 11,
+    "stage": "input",
+    "checked_signed_bits": 25,
+    "min": -706917,
+    "max": 12582557,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 12,
+    "layer": 11,
+    "stage": "k",
+    "checked_signed_bits": 29,
+    "min": -149114404,
+    "max": 160058511,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 12,
+    "layer": 11,
+    "stage": "ln1.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 281199571179,
+    "max": 169154309846363,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 12,
+    "layer": 11,
+    "stage": "ln2.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 483019523269,
+    "max": 14373181388490,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 12,
+    "layer": 11,
+    "stage": "output",
+    "checked_signed_bits": 25,
+    "min": -1350181,
+    "max": 3425276,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 12,
+    "layer": 11,
+    "stage": "q",
+    "checked_signed_bits": 29,
+    "min": -163026193,
+    "max": 200315371,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 12,
+    "layer": 11,
+    "stage": "shared",
+    "checked_signed_bits": 25,
+    "min": -980334,
+    "max": 3731696,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 12,
+    "layer": 11,
+    "stage": "v",
+    "checked_signed_bits": 28,
+    "min": -228948684,
+    "max": 229427606,
+    "sample_fits": false,
+    "scope": "sample only"
+  },
+  {
+    "variant": 12,
+    "layer": 12,
+    "stage": "final_ln.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 828800019114,
+    "max": 11255147483231,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 13,
+    "layer": 11,
+    "stage": "input",
+    "checked_signed_bits": 25,
+    "min": -706917,
+    "max": 12582557,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 13,
+    "layer": 11,
+    "stage": "k",
+    "checked_signed_bits": 29,
+    "min": -149114404,
+    "max": 160058511,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 13,
+    "layer": 11,
+    "stage": "ln1.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 281199571179,
+    "max": 169154309846363,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 13,
+    "layer": 11,
+    "stage": "ln2.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 482848372624,
+    "max": 14386299794547,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 13,
+    "layer": 11,
+    "stage": "output",
+    "checked_signed_bits": 25,
+    "min": -1349899,
+    "max": 3426878,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 13,
+    "layer": 11,
+    "stage": "q",
+    "checked_signed_bits": 29,
+    "min": -163026193,
+    "max": 200315371,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 13,
+    "layer": 11,
+    "stage": "shared",
+    "checked_signed_bits": 25,
+    "min": -980403,
+    "max": 3733457,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 13,
+    "layer": 11,
+    "stage": "v",
+    "checked_signed_bits": 28,
+    "min": -228948684,
+    "max": 229427606,
+    "sample_fits": false,
+    "scope": "sample only"
+  },
+  {
+    "variant": 13,
+    "layer": 12,
+    "stage": "final_ln.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 828184473000,
+    "max": 11253554293209,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 14,
+    "layer": 11,
+    "stage": "input",
+    "checked_signed_bits": 25,
+    "min": -706917,
+    "max": 12582557,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 14,
+    "layer": 11,
+    "stage": "k",
+    "checked_signed_bits": 29,
+    "min": -149114404,
+    "max": 160058511,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 14,
+    "layer": 11,
+    "stage": "ln1.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 281199571179,
+    "max": 169154309846363,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 14,
+    "layer": 11,
+    "stage": "ln2.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 481623628078,
+    "max": 14381212026217,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 14,
+    "layer": 11,
+    "stage": "output",
+    "checked_signed_bits": 25,
+    "min": -1349921,
+    "max": 3426256,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 14,
+    "layer": 11,
+    "stage": "q",
+    "checked_signed_bits": 29,
+    "min": -163026193,
+    "max": 200315371,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 14,
+    "layer": 11,
+    "stage": "shared",
+    "checked_signed_bits": 25,
+    "min": -980407,
+    "max": 3732768,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 14,
+    "layer": 11,
+    "stage": "v",
+    "checked_signed_bits": 28,
+    "min": -228948684,
+    "max": 229427606,
+    "sample_fits": false,
+    "scope": "sample only"
+  },
+  {
+    "variant": 14,
+    "layer": 12,
+    "stage": "final_ln.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 828185885952,
+    "max": 11254831977730,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 0,
+    "stage": "input",
+    "checked_signed_bits": 25,
+    "min": -19307,
+    "max": 16539,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 0,
+    "stage": "k",
+    "checked_signed_bits": 29,
+    "min": -188271437,
+    "max": 214844645,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 0,
+    "stage": "ln1.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 121315061,
+    "max": 2071027823,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 0,
+    "stage": "ln2.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 12081604415,
+    "max": 42353212333,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 0,
+    "stage": "output",
+    "checked_signed_bits": 25,
+    "min": -325840,
+    "max": 482335,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 0,
+    "stage": "q",
+    "checked_signed_bits": 29,
+    "min": -156835330,
+    "max": 167361511,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 0,
+    "stage": "shared",
+    "checked_signed_bits": 25,
+    "min": -94265,
+    "max": 96144,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 0,
+    "stage": "v",
+    "checked_signed_bits": 28,
+    "min": -43710420,
+    "max": 60314982,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 1,
+    "stage": "input",
+    "checked_signed_bits": 25,
+    "min": -325840,
+    "max": 482335,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 1,
+    "stage": "k",
+    "checked_signed_bits": 29,
+    "min": -182926000,
+    "max": 174728026,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 1,
+    "stage": "ln1.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 33926851813,
+    "max": 431622970854,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 1,
+    "stage": "ln2.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 33891777536,
+    "max": 593299278821,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 1,
+    "stage": "output",
+    "checked_signed_bits": 25,
+    "min": -328573,
+    "max": 2606055,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 1,
+    "stage": "q",
+    "checked_signed_bits": 29,
+    "min": -168920941,
+    "max": 150954418,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 1,
+    "stage": "shared",
+    "checked_signed_bits": 25,
+    "min": -326135,
+    "max": 605944,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 1,
+    "stage": "v",
+    "checked_signed_bits": 28,
+    "min": -89057196,
+    "max": 87913696,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 2,
+    "stage": "input",
+    "checked_signed_bits": 25,
+    "min": -328573,
+    "max": 2606055,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 2,
+    "stage": "k",
+    "checked_signed_bits": 29,
+    "min": -246000988,
+    "max": 260764215,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 2,
+    "stage": "ln1.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 39825983642,
+    "max": 7295690342849,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 2,
+    "stage": "ln2.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 41137112192,
+    "max": 7315435280247,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 2,
+    "stage": "output",
+    "checked_signed_bits": 25,
+    "min": -328919,
+    "max": 10242562,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 2,
+    "stage": "q",
+    "checked_signed_bits": 29,
+    "min": -241763467,
+    "max": 248894133,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 2,
+    "stage": "shared",
+    "checked_signed_bits": 25,
+    "min": -328726,
+    "max": 2605982,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 2,
+    "stage": "v",
+    "checked_signed_bits": 28,
+    "min": -94593041,
+    "max": 80581657,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 3,
+    "stage": "input",
+    "checked_signed_bits": 25,
+    "min": -328919,
+    "max": 10242562,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 3,
+    "stage": "k",
+    "checked_signed_bits": 29,
+    "min": -418633227,
+    "max": 483775436,
+    "sample_fits": false,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 3,
+    "stage": "ln1.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 43711541247,
+    "max": 113661828466634,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 3,
+    "stage": "ln2.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 42995332301,
+    "max": 113433290858930,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 3,
+    "stage": "output",
+    "checked_signed_bits": 25,
+    "min": -326239,
+    "max": 10993473,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 3,
+    "stage": "q",
+    "checked_signed_bits": 29,
+    "min": -197136916,
+    "max": 209834044,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 3,
+    "stage": "shared",
+    "checked_signed_bits": 25,
+    "min": -329450,
+    "max": 10231287,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 3,
+    "stage": "v",
+    "checked_signed_bits": 28,
+    "min": -75180497,
+    "max": 71890702,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 4,
+    "stage": "input",
+    "checked_signed_bits": 25,
+    "min": -326239,
+    "max": 10993473,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 4,
+    "stage": "k",
+    "checked_signed_bits": 29,
+    "min": -577873011,
+    "max": 656529147,
+    "sample_fits": false,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 4,
+    "stage": "ln1.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 47674729893,
+    "max": 131276476916231,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 4,
+    "stage": "ln2.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 47680126535,
+    "max": 131187294916823,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 4,
+    "stage": "output",
+    "checked_signed_bits": 25,
+    "min": -318395,
+    "max": 11604736,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 4,
+    "stage": "q",
+    "checked_signed_bits": 29,
+    "min": -285663931,
+    "max": 263548701,
+    "sample_fits": false,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 4,
+    "stage": "shared",
+    "checked_signed_bits": 25,
+    "min": -326774,
+    "max": 10989316,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 4,
+    "stage": "v",
+    "checked_signed_bits": 28,
+    "min": -69130566,
+    "max": 69436828,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 5,
+    "stage": "input",
+    "checked_signed_bits": 25,
+    "min": -318395,
+    "max": 11604736,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 5,
+    "stage": "k",
+    "checked_signed_bits": 29,
+    "min": -356086082,
+    "max": 311359630,
+    "sample_fits": false,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 5,
+    "stage": "ln1.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 51816422106,
+    "max": 145883892737121,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 5,
+    "stage": "ln2.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 58527893895,
+    "max": 145768597722435,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 5,
+    "stage": "output",
+    "checked_signed_bits": 25,
+    "min": -297274,
+    "max": 12016000,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 5,
+    "stage": "q",
+    "checked_signed_bits": 29,
+    "min": -264093769,
+    "max": 223214616,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 5,
+    "stage": "shared",
+    "checked_signed_bits": 25,
+    "min": -319007,
+    "max": 11599349,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 5,
+    "stage": "v",
+    "checked_signed_bits": 28,
+    "min": -101225424,
+    "max": 126413996,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 6,
+    "stage": "input",
+    "checked_signed_bits": 25,
+    "min": -297274,
+    "max": 12016000,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 6,
+    "stage": "k",
+    "checked_signed_bits": 29,
+    "min": -320227600,
+    "max": 327887522,
+    "sample_fits": false,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 6,
+    "stage": "ln1.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 62551358974,
+    "max": 155690175686194,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 6,
+    "stage": "ln2.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 73734186348,
+    "max": 155784891005006,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 6,
+    "stage": "output",
+    "checked_signed_bits": 25,
+    "min": -273414,
+    "max": 12271859,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 6,
+    "stage": "q",
+    "checked_signed_bits": 29,
+    "min": -250836264,
+    "max": 229661220,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 6,
+    "stage": "shared",
+    "checked_signed_bits": 25,
+    "min": -298231,
+    "max": 12019918,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 6,
+    "stage": "v",
+    "checked_signed_bits": 28,
+    "min": -103948349,
+    "max": 111068025,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 7,
+    "stage": "input",
+    "checked_signed_bits": 25,
+    "min": -273414,
+    "max": 12271859,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 7,
+    "stage": "k",
+    "checked_signed_bits": 29,
+    "min": -297895619,
+    "max": 290344759,
+    "sample_fits": false,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 7,
+    "stage": "ln1.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 71848439720,
+    "max": 161822549906459,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 7,
+    "stage": "ln2.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 92021164163,
+    "max": 161902229056280,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 7,
+    "stage": "output",
+    "checked_signed_bits": 25,
+    "min": -252131,
+    "max": 12423233,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 7,
+    "stage": "q",
+    "checked_signed_bits": 29,
+    "min": -265352519,
+    "max": 236088721,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 7,
+    "stage": "shared",
+    "checked_signed_bits": 25,
+    "min": -274870,
+    "max": 12275050,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 7,
+    "stage": "v",
+    "checked_signed_bits": 28,
+    "min": -125120139,
+    "max": 98807931,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 8,
+    "stage": "input",
+    "checked_signed_bits": 25,
+    "min": -252131,
+    "max": 12423233,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 8,
+    "stage": "k",
+    "checked_signed_bits": 29,
+    "min": -318567105,
+    "max": 269138129,
+    "sample_fits": false,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 8,
+    "stage": "ln1.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 98273721938,
+    "max": 165478721411835,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 8,
+    "stage": "ln2.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 122324484586,
+    "max": 165680416452999,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 8,
+    "stage": "output",
+    "checked_signed_bits": 25,
+    "min": -260634,
+    "max": 12522505,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 8,
+    "stage": "q",
+    "checked_signed_bits": 29,
+    "min": -219668112,
+    "max": 245771194,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 8,
+    "stage": "shared",
+    "checked_signed_bits": 25,
+    "min": -252855,
+    "max": 12431265,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 8,
+    "stage": "v",
+    "checked_signed_bits": 28,
+    "min": -104038993,
+    "max": 111615141,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 9,
+    "stage": "input",
+    "checked_signed_bits": 25,
+    "min": -260634,
+    "max": 12522505,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 9,
+    "stage": "k",
+    "checked_signed_bits": 29,
+    "min": -264562820,
+    "max": 235611371,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 9,
+    "stage": "ln1.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 122038662932,
+    "max": 167878411762367,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 9,
+    "stage": "ln2.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 147246817226,
+    "max": 168040813661577,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 9,
+    "stage": "output",
+    "checked_signed_bits": 25,
+    "min": -336952,
+    "max": 12570660,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 9,
+    "stage": "q",
+    "checked_signed_bits": 29,
+    "min": -246165812,
+    "max": 261028482,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 9,
+    "stage": "shared",
+    "checked_signed_bits": 25,
+    "min": -324861,
+    "max": 12529029,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 9,
+    "stage": "v",
+    "checked_signed_bits": 28,
+    "min": -158013965,
+    "max": 154275627,
+    "sample_fits": false,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 10,
+    "stage": "input",
+    "checked_signed_bits": 25,
+    "min": -336952,
+    "max": 12570660,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 10,
+    "stage": "k",
+    "checked_signed_bits": 29,
+    "min": -293920906,
+    "max": 237233539,
+    "sample_fits": false,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 10,
+    "stage": "ln1.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 148006481154,
+    "max": 168994111957901,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 10,
+    "stage": "ln2.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 194356796049,
+    "max": 169100673117480,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 10,
+    "stage": "output",
+    "checked_signed_bits": 25,
+    "min": -706917,
+    "max": 12582557,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 10,
+    "stage": "q",
+    "checked_signed_bits": 29,
+    "min": -201330103,
+    "max": 246261192,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 10,
+    "stage": "shared",
+    "checked_signed_bits": 25,
+    "min": -518901,
+    "max": 12575018,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 10,
+    "stage": "v",
+    "checked_signed_bits": 28,
+    "min": -150478338,
+    "max": 177443091,
+    "sample_fits": false,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 11,
+    "stage": "input",
+    "checked_signed_bits": 25,
+    "min": -706917,
+    "max": 12582557,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 11,
+    "stage": "k",
+    "checked_signed_bits": 29,
+    "min": -149114404,
+    "max": 160058511,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 11,
+    "stage": "ln1.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 281199571179,
+    "max": 169154309846363,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 11,
+    "stage": "ln2.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 481616759339,
+    "max": 14382408161534,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 11,
+    "stage": "output",
+    "checked_signed_bits": 25,
+    "min": -1349993,
+    "max": 3426428,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 11,
+    "stage": "q",
+    "checked_signed_bits": 29,
+    "min": -163026193,
+    "max": 200315371,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 11,
+    "stage": "shared",
+    "checked_signed_bits": 25,
+    "min": -980442,
+    "max": 3732934,
+    "sample_fits": true,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 11,
+    "stage": "v",
+    "checked_signed_bits": 28,
+    "min": -228948684,
+    "max": 229427606,
+    "sample_fits": false,
+    "scope": "sample only"
+  },
+  {
+    "variant": 15,
+    "layer": 12,
+    "stage": "final_ln.radicand",
+    "checked_unsigned_bits": 58,
+    "min": 828258121647,
+    "max": 11253678898031,
+    "sample_fits": true,
+    "scope": "sample only"
+  }
+]

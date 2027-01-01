@@ -1,0 +1,13 @@
+bucket,input_bits,sqrt_bits,input_and_mean_bits,sqrt_five_column_range_bits,mean_quotient_remainder_slack_bits,scale_division_six_column_range_bits,normalization_and_affine_quotient_remainder_bits,tight_normalize_quotient_remainder_bits,conditional_common_floor_quotient_remainder_bits,label
+16,16,40,196864,581632,147456,704512,1081344,368640,835584,theoretical logical bit slots; not actual range/PCS memory or timings
+16,19,48,233776,696320,159744,753664,1155072,368640,835584,theoretical logical bit slots; not actual range/PCS memory or timings
+16,25,58,307600,839680,184320,815104,1302528,368640,835584,theoretical logical bit slots; not actual range/PCS memory or timings
+64,16,40,787456,9088,2304,11008,4325376,1474560,3342336,theoretical logical bit slots; not actual range/PCS memory or timings
+64,19,48,935104,10880,2496,11776,4620288,1474560,3342336,theoretical logical bit slots; not actual range/PCS memory or timings
+64,25,58,1230400,13120,2880,12736,5210112,1474560,3342336,theoretical logical bit slots; not actual range/PCS memory or timings
+512,16,40,6299648,72704,18432,88064,34603008,11796480,26738688,theoretical logical bit slots; not actual range/PCS memory or timings
+512,19,48,7480832,87040,19968,94208,36962304,11796480,26738688,theoretical logical bit slots; not actual range/PCS memory or timings
+512,25,58,9843200,104960,23040,101888,41680896,11796480,26738688,theoretical logical bit slots; not actual range/PCS memory or timings
+1024,16,40,12599296,145408,36864,176128,69206016,23592960,53477376,theoretical logical bit slots; not actual range/PCS memory or timings
+1024,19,48,14961664,174080,39936,188416,73924608,23592960,53477376,theoretical logical bit slots; not actual range/PCS memory or timings
+1024,25,58,19686400,209920,46080,203776,83361792,23592960,53477376,theoretical logical bit slots; not actual range/PCS memory or timings

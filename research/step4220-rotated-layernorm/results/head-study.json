@@ -1,0 +1,895 @@
+{
+  "normalized_abs_bound": 113512,
+  "shared_embedding_head_same_storage": true,
+  "fused_weight_equals_tied_transpose": false,
+  "differing_encoded_entries": 38586226,
+  "total_entries": 38597376,
+  "embedding_bytes": 308779008,
+  "fused_extra_bytes": 309181064,
+  "tied_extra_bytes": 4724736,
+  "last_token_fused_multiply_adds": 38597376,
+  "last_token_tied_multiply_adds": 39187200,
+  "tied_additional_rescale_elements": 768,
+  "tied_transform_dimension": [
+    768,
+    768
+  ],
+  "fused_head_static_q24_abs_bound": 146106657754,
+  "tied_affine_static_q12_abs_bound": 4178748,
+  "tied_head_static_q24_abs_bound": 2423226713964,
+  "goldilocks_center": 9223372034707292160,
+  "fused_weight_quantization_max": 0.00012207030972088972,
+  "rotated_wte_quantization_max": 0.00012207031224389236,
+  "tied_transform_quantization_max": 0.0001220378611228104,
+  "scope": "static encoded arrays and conditional arithmetic bounds; no proof or PCS counts measured",
+  "fused_head_l2_q24_abs_bound": 6751817269,
+  "normalized_l2_bound": 113540,
+  "layers": [
+    {
+      "layer": 0,
+      "normalized_coordinate_bound": 113512,
+      "normalized_l2_bound": 113540,
+      "q_bound": 991478544,
+      "k_bound": 1024147180,
+      "v_bound": 273642156,
+      "qkv_box_bound": 22360185792,
+      "qkv_tightened_bound": 1024147180,
+      "score_by_head": [
+        22763494215792619520,
+        29966005173236986992,
+        19767765144945541824,
+        33788513755961244992,
+        27096516236612432896,
+        36137644741362932384,
+        13029099501111354352,
+        26949690474263642176,
+        16629325107018730288,
+        7281074190786357104,
+        5912171652572462928,
+        7492791634905533792
+      ],
+      "score_bound": 36137644741362932384,
+      "score_fits_center": false,
+      "attention_projection_bound": 2092286257991195077,
+      "projection_fits_center": true,
+      "fc_bound": 3516023720,
+      "mlp_projection_bound": 1689173047180,
+      "mlp_fits_center": true,
+      "residual_by_input_width": {
+        "21": {
+          "aligned_skip": 576460752303423488,
+          "sum_plus_offset": 2668747285172525509,
+          "fits_center": true
+        },
+        "22": {
+          "aligned_skip": 1152921504606846976,
+          "sum_plus_offset": 3245208037475948997,
+          "fits_center": true
+        },
+        "23": {
+          "aligned_skip": 2305843009213693952,
+          "sum_plus_offset": 4398129542082795973,
+          "fits_center": true
+        },
+        "24": {
+          "aligned_skip": 4611686018427387904,
+          "sum_plus_offset": 6703972551296489925,
+          "fits_center": true
+        },
+        "25": {
+          "aligned_skip": 9223372036854775808,
+          "sum_plus_offset": 11315658569723877829,
+          "fits_center": false
+        }
+      },
+      "premise": "exact defined zero-RMS; actual encoded weights; P>=0 and each Q15 row sum<=32768",
+      "interpretation": "sufficient bound only; failed test is not an impossibility result"
+    },
+    {
+      "layer": 1,
+      "normalized_coordinate_bound": 113512,
+      "normalized_l2_bound": 113540,
+      "q_bound": 754750864,
+      "k_bound": 926785960,
+      "v_bound": 437582904,
+      "qkv_box_bound": 20346646000,
+      "qkv_tightened_bound": 926785960,
+      "score_by_head": [
+        27518199960885370032,
+        15108366135542213520,
+        3205007865489216496,
+        3038308455917119808,
+        4569379153530905328,
+        20716175458002600048,
+        28894937295017984496,
+        14978950665208799872,
+        8878674049129255184,
+        10681316646836773184,
+        2845513078699024112,
+        16632683044011181808
+      ],
+      "score_bound": 28894937295017984496,
+      "score_fits_center": false,
+      "attention_projection_bound": 3058454074932995291,
+      "projection_fits_center": true,
+      "fc_bound": 2188794028,
+      "mlp_projection_bound": 395982385824,
+      "mlp_fits_center": true,
+      "residual_by_input_width": {
+        "21": {
+          "aligned_skip": 576460752303423488,
+          "sum_plus_offset": 3634915102114325723,
+          "fits_center": true
+        },
+        "22": {
+          "aligned_skip": 1152921504606846976,
+          "sum_plus_offset": 4211375854417749211,
+          "fits_center": true
+        },
+        "23": {
+          "aligned_skip": 2305843009213693952,
+          "sum_plus_offset": 5364297359024596187,
+          "fits_center": true
+        },
+        "24": {
+          "aligned_skip": 4611686018427387904,
+          "sum_plus_offset": 7670140368238290139,
+          "fits_center": true
+        },
+        "25": {
+          "aligned_skip": 9223372036854775808,
+          "sum_plus_offset": 12281826386665678043,
+          "fits_center": false
+        }
+      },
+      "premise": "exact defined zero-RMS; actual encoded weights; P>=0 and each Q15 row sum<=32768",
+      "interpretation": "sufficient bound only; failed test is not an impossibility result"
+    },
+    {
+      "layer": 2,
+      "normalized_coordinate_bound": 113512,
+      "normalized_l2_bound": 113540,
+      "q_bound": 1130362528,
+      "k_bound": 1075193476,
+      "v_bound": 461053668,
+      "qkv_box_bound": 24631496408,
+      "qkv_tightened_bound": 1130362528,
+      "score_by_head": [
+        17872804331810185696,
+        28758949893819526368,
+        48845356910752576768,
+        27348719431692104720,
+        41579434855566069664,
+        27291226173964977248,
+        13195065534027869648,
+        4545832107981921936,
+        32253804340238407984,
+        27784410223923351328,
+        6829725153807719840,
+        5964834291537419280
+      ],
+      "score_bound": 48845356910752576768,
+      "score_fits_center": false,
+      "attention_projection_bound": 2413369677969207068,
+      "projection_fits_center": true,
+      "fc_bound": 4693943672,
+      "mlp_projection_bound": 524068970372,
+      "mlp_fits_center": true,
+      "residual_by_input_width": {
+        "21": {
+          "aligned_skip": 576460752303423488,
+          "sum_plus_offset": 2989830705150537500,
+          "fits_center": true
+        },
+        "22": {
+          "aligned_skip": 1152921504606846976,
+          "sum_plus_offset": 3566291457453960988,
+          "fits_center": true
+        },
+        "23": {
+          "aligned_skip": 2305843009213693952,
+          "sum_plus_offset": 4719212962060807964,
+          "fits_center": true
+        },
+        "24": {
+          "aligned_skip": 4611686018427387904,
+          "sum_plus_offset": 7025055971274501916,
+          "fits_center": true
+        },
+        "25": {
+          "aligned_skip": 9223372036854775808,
+          "sum_plus_offset": 11636741989701889820,
+          "fits_center": false
+        }
+      },
+      "premise": "exact defined zero-RMS; actual encoded weights; P>=0 and each Q15 row sum<=32768",
+      "interpretation": "sufficient bound only; failed test is not an impossibility result"
+    },
+    {
+      "layer": 3,
+      "normalized_coordinate_bound": 113512,
+      "normalized_l2_bound": 113540,
+      "q_bound": 822051568,
+      "k_bound": 816376448,
+      "v_bound": 583194376,
+      "qkv_box_bound": 18936247480,
+      "qkv_tightened_bound": 822051568,
+      "score_by_head": [
+        28270470740110376480,
+        24755626421841510592,
+        30482211209345567088,
+        34911315011932576384,
+        24326855952303197264,
+        23580899520589418656,
+        25676013217380472208,
+        28856926939940165168,
+        26800181662779535408,
+        33333454568599523232,
+        16350682273668849424,
+        27690335585238574000
+      ],
+      "score_bound": 34911315011932576384,
+      "score_fits_center": false,
+      "attention_projection_bound": 3035553419123400202,
+      "projection_fits_center": true,
+      "fc_bound": 1525722660,
+      "mlp_projection_bound": 539557923268,
+      "mlp_fits_center": true,
+      "residual_by_input_width": {
+        "21": {
+          "aligned_skip": 576460752303423488,
+          "sum_plus_offset": 3612014446304730634,
+          "fits_center": true
+        },
+        "22": {
+          "aligned_skip": 1152921504606846976,
+          "sum_plus_offset": 4188475198608154122,
+          "fits_center": true
+        },
+        "23": {
+          "aligned_skip": 2305843009213693952,
+          "sum_plus_offset": 5341396703215001098,
+          "fits_center": true
+        },
+        "24": {
+          "aligned_skip": 4611686018427387904,
+          "sum_plus_offset": 7647239712428695050,
+          "fits_center": true
+        },
+        "25": {
+          "aligned_skip": 9223372036854775808,
+          "sum_plus_offset": 12258925730856082954,
+          "fits_center": false
+        }
+      },
+      "premise": "exact defined zero-RMS; actual encoded weights; P>=0 and each Q15 row sum<=32768",
+      "interpretation": "sufficient bound only; failed test is not an impossibility result"
+    },
+    {
+      "layer": 4,
+      "normalized_coordinate_bound": 113512,
+      "normalized_l2_bound": 113540,
+      "q_bound": 1459949504,
+      "k_bound": 1339575796,
+      "v_bound": 582701056,
+      "qkv_box_bound": 31654691648,
+      "qkv_tightened_bound": 1459949504,
+      "score_by_head": [
+        31518084918972745136,
+        29510057905756992208,
+        25746153765722528192,
+        29090175851095928208,
+        21533658351288281280,
+        28074123854346747040,
+        15421121416931914256,
+        22396176865101613776,
+        26496642816313246656,
+        25817834927602575568,
+        25525800973758172720,
+        99476819711745704624
+      ],
+      "score_bound": 99476819711745704624,
+      "score_fits_center": false,
+      "attention_projection_bound": 3782129612810954171,
+      "projection_fits_center": true,
+      "fc_bound": 869713280,
+      "mlp_projection_bound": 468683393500,
+      "mlp_fits_center": true,
+      "residual_by_input_width": {
+        "21": {
+          "aligned_skip": 576460752303423488,
+          "sum_plus_offset": 4358590639992284603,
+          "fits_center": true
+        },
+        "22": {
+          "aligned_skip": 1152921504606846976,
+          "sum_plus_offset": 4935051392295708091,
+          "fits_center": true
+        },
+        "23": {
+          "aligned_skip": 2305843009213693952,
+          "sum_plus_offset": 6087972896902555067,
+          "fits_center": true
+        },
+        "24": {
+          "aligned_skip": 4611686018427387904,
+          "sum_plus_offset": 8393815906116249019,
+          "fits_center": true
+        },
+        "25": {
+          "aligned_skip": 9223372036854775808,
+          "sum_plus_offset": 13005501924543636923,
+          "fits_center": false
+        }
+      },
+      "premise": "exact defined zero-RMS; actual encoded weights; P>=0 and each Q15 row sum<=32768",
+      "interpretation": "sufficient bound only; failed test is not an impossibility result"
+    },
+    {
+      "layer": 5,
+      "normalized_coordinate_bound": 113512,
+      "normalized_l2_bound": 113540,
+      "q_bound": 969057224,
+      "k_bound": 914860944,
+      "v_bound": 742045340,
+      "qkv_box_bound": 21458910632,
+      "qkv_tightened_bound": 969057224,
+      "score_by_head": [
+        40825322526759798544,
+        50227844730807222944,
+        25160157202581920576,
+        21464569815228306816,
+        23061215363492745216,
+        36563937702510282176,
+        30045044467713704784,
+        29234179085958565536,
+        25382333125659149920,
+        19682173582820779920,
+        28428624401929460320,
+        22026875465178183376
+      ],
+      "score_bound": 50227844730807222944,
+      "score_fits_center": false,
+      "attention_projection_bound": 4344034831633014113,
+      "projection_fits_center": true,
+      "fc_bound": 987206020,
+      "mlp_projection_bound": 506082071348,
+      "mlp_fits_center": true,
+      "residual_by_input_width": {
+        "21": {
+          "aligned_skip": 576460752303423488,
+          "sum_plus_offset": 4920495858814344545,
+          "fits_center": true
+        },
+        "22": {
+          "aligned_skip": 1152921504606846976,
+          "sum_plus_offset": 5496956611117768033,
+          "fits_center": true
+        },
+        "23": {
+          "aligned_skip": 2305843009213693952,
+          "sum_plus_offset": 6649878115724615009,
+          "fits_center": true
+        },
+        "24": {
+          "aligned_skip": 4611686018427387904,
+          "sum_plus_offset": 8955721124938308961,
+          "fits_center": true
+        },
+        "25": {
+          "aligned_skip": 9223372036854775808,
+          "sum_plus_offset": 13567407143365696865,
+          "fits_center": false
+        }
+      },
+      "premise": "exact defined zero-RMS; actual encoded weights; P>=0 and each Q15 row sum<=32768",
+      "interpretation": "sufficient bound only; failed test is not an impossibility result"
+    },
+    {
+      "layer": 6,
+      "normalized_coordinate_bound": 113512,
+      "normalized_l2_bound": 113540,
+      "q_bound": 872046768,
+      "k_bound": 801800020,
+      "v_bound": 737588608,
+      "qkv_box_bound": 19330814984,
+      "qkv_tightened_bound": 872046768,
+      "score_by_head": [
+        22870561313411146608,
+        26466836558138884160,
+        17078495607798288864,
+        20023890585813520528,
+        24270397729018147904,
+        15368664447917208192,
+        17531597675873629840,
+        18139891877497291664,
+        20095515561842985184,
+        39583511595291906240,
+        28172056694160610528,
+        22063333776877497728
+      ],
+      "score_bound": 39583511595291906240,
+      "score_fits_center": false,
+      "attention_projection_bound": 5676411025390837099,
+      "projection_fits_center": true,
+      "fc_bound": 853978884,
+      "mlp_projection_bound": 519389702860,
+      "mlp_fits_center": true,
+      "residual_by_input_width": {
+        "21": {
+          "aligned_skip": 576460752303423488,
+          "sum_plus_offset": 6252872052572167531,
+          "fits_center": true
+        },
+        "22": {
+          "aligned_skip": 1152921504606846976,
+          "sum_plus_offset": 6829332804875591019,
+          "fits_center": true
+        },
+        "23": {
+          "aligned_skip": 2305843009213693952,
+          "sum_plus_offset": 7982254309482437995,
+          "fits_center": true
+        },
+        "24": {
+          "aligned_skip": 4611686018427387904,
+          "sum_plus_offset": 10288097318696131947,
+          "fits_center": false
+        },
+        "25": {
+          "aligned_skip": 9223372036854775808,
+          "sum_plus_offset": 14899783337123519851,
+          "fits_center": false
+        }
+      },
+      "premise": "exact defined zero-RMS; actual encoded weights; P>=0 and each Q15 row sum<=32768",
+      "interpretation": "sufficient bound only; failed test is not an impossibility result"
+    },
+    {
+      "layer": 7,
+      "normalized_coordinate_bound": 113512,
+      "normalized_l2_bound": 113540,
+      "q_bound": 802709500,
+      "k_bound": 773677476,
+      "v_bound": 819129688,
+      "qkv_box_bound": 18175253704,
+      "qkv_tightened_bound": 819129688,
+      "score_by_head": [
+        22415104136791882928,
+        29943959355167109488,
+        35233971552661208096,
+        16600885115631869984,
+        20229534597407767728,
+        22358941378984467840,
+        16955686418471146208,
+        30622216195136805040,
+        23940807555313383088,
+        20466039838761910624,
+        34092294272779266272,
+        27425465705318821520
+      ],
+      "score_bound": 35233971552661208096,
+      "score_fits_center": false,
+      "attention_projection_bound": 5904843593058201620,
+      "projection_fits_center": true,
+      "fc_bound": 738627416,
+      "mlp_projection_bound": 557932516784,
+      "mlp_fits_center": true,
+      "residual_by_input_width": {
+        "21": {
+          "aligned_skip": 576460752303423488,
+          "sum_plus_offset": 6481304620239532052,
+          "fits_center": true
+        },
+        "22": {
+          "aligned_skip": 1152921504606846976,
+          "sum_plus_offset": 7057765372542955540,
+          "fits_center": true
+        },
+        "23": {
+          "aligned_skip": 2305843009213693952,
+          "sum_plus_offset": 8210686877149802516,
+          "fits_center": true
+        },
+        "24": {
+          "aligned_skip": 4611686018427387904,
+          "sum_plus_offset": 10516529886363496468,
+          "fits_center": false
+        },
+        "25": {
+          "aligned_skip": 9223372036854775808,
+          "sum_plus_offset": 15128215904790884372,
+          "fits_center": false
+        }
+      },
+      "premise": "exact defined zero-RMS; actual encoded weights; P>=0 and each Q15 row sum<=32768",
+      "interpretation": "sufficient bound only; failed test is not an impossibility result"
+    },
+    {
+      "layer": 8,
+      "normalized_coordinate_bound": 113512,
+      "normalized_l2_bound": 113540,
+      "q_bound": 718451836,
+      "k_bound": 786944620,
+      "v_bound": 754637976,
+      "qkv_box_bound": 18873245440,
+      "qkv_tightened_bound": 786944620,
+      "score_by_head": [
+        19246848817310148752,
+        27680573613159359536,
+        18589164373358970224,
+        22928989873713831744,
+        22155249954390133536,
+        17382016443625899760,
+        24168857451406388112,
+        21231494488151802656,
+        19658179406334643184,
+        17322040832194746448,
+        13619014240450891856,
+        20706178516395664208
+      ],
+      "score_bound": 27680573613159359536,
+      "score_fits_center": false,
+      "attention_projection_bound": 6525464323351787004,
+      "projection_fits_center": true,
+      "fc_bound": 690138836,
+      "mlp_projection_bound": 649289824108,
+      "mlp_fits_center": true,
+      "residual_by_input_width": {
+        "21": {
+          "aligned_skip": 576460752303423488,
+          "sum_plus_offset": 7101925350533117436,
+          "fits_center": true
+        },
+        "22": {
+          "aligned_skip": 1152921504606846976,
+          "sum_plus_offset": 7678386102836540924,
+          "fits_center": true
+        },
+        "23": {
+          "aligned_skip": 2305843009213693952,
+          "sum_plus_offset": 8831307607443387900,
+          "fits_center": true
+        },
+        "24": {
+          "aligned_skip": 4611686018427387904,
+          "sum_plus_offset": 11137150616657081852,
+          "fits_center": false
+        },
+        "25": {
+          "aligned_skip": 9223372036854775808,
+          "sum_plus_offset": 15748836635084469756,
+          "fits_center": false
+        }
+      },
+      "premise": "exact defined zero-RMS; actual encoded weights; P>=0 and each Q15 row sum<=32768",
+      "interpretation": "sufficient bound only; failed test is not an impossibility result"
+    },
+    {
+      "layer": 9,
+      "normalized_coordinate_bound": 113512,
+      "normalized_l2_bound": 113540,
+      "q_bound": 709851808,
+      "k_bound": 916193104,
+      "v_bound": 855597968,
+      "qkv_box_bound": 21954062768,
+      "qkv_tightened_bound": 916193104,
+      "score_by_head": [
+        22050753606616015136,
+        20321292265151158848,
+        21841256027411411360,
+        19867104302099751008,
+        23487956013656211008,
+        16528331000944342896,
+        20012237802664187808,
+        18621750618051444592,
+        20362980973955616416,
+        22629563810423430256,
+        20538085071052585872,
+        23398044583254723184
+      ],
+      "score_bound": 23487956013656211008,
+      "score_fits_center": false,
+      "attention_projection_bound": 8253181629345641276,
+      "projection_fits_center": true,
+      "fc_bound": 829953660,
+      "mlp_projection_bound": 758210123476,
+      "mlp_fits_center": true,
+      "residual_by_input_width": {
+        "21": {
+          "aligned_skip": 576460752303423488,
+          "sum_plus_offset": 8829642656526971708,
+          "fits_center": true
+        },
+        "22": {
+          "aligned_skip": 1152921504606846976,
+          "sum_plus_offset": 9406103408830395196,
+          "fits_center": false
+        },
+        "23": {
+          "aligned_skip": 2305843009213693952,
+          "sum_plus_offset": 10559024913437242172,
+          "fits_center": false
+        },
+        "24": {
+          "aligned_skip": 4611686018427387904,
+          "sum_plus_offset": 12864867922650936124,
+          "fits_center": false
+        },
+        "25": {
+          "aligned_skip": 9223372036854775808,
+          "sum_plus_offset": 17476553941078324028,
+          "fits_center": false
+        }
+      },
+      "premise": "exact defined zero-RMS; actual encoded weights; P>=0 and each Q15 row sum<=32768",
+      "interpretation": "sufficient bound only; failed test is not an impossibility result"
+    },
+    {
+      "layer": 10,
+      "normalized_coordinate_bound": 113512,
+      "normalized_l2_bound": 113540,
+      "q_bound": 734437732,
+      "k_bound": 873783232,
+      "v_bound": 938126340,
+      "qkv_box_bound": 20926911520,
+      "qkv_tightened_bound": 938126340,
+      "score_by_head": [
+        21486120010774141440,
+        22282703887422335488,
+        21087191795940000256,
+        21538204358526631536,
+        22217456139186024592,
+        20535693852119288144,
+        20977395183117288448,
+        20014837327888222496,
+        20670896135939264160,
+        24347484739028554160,
+        19788194250345250352,
+        26868257928682091584
+      ],
+      "score_bound": 26868257928682091584,
+      "score_fits_center": false,
+      "attention_projection_bound": 10701331437662964248,
+      "projection_fits_center": false,
+      "fc_bound": 1088358764,
+      "mlp_projection_bound": 960652145800,
+      "mlp_fits_center": true,
+      "residual_by_input_width": {
+        "21": {
+          "aligned_skip": 576460752303423488,
+          "sum_plus_offset": 11277792464844294680,
+          "fits_center": false
+        },
+        "22": {
+          "aligned_skip": 1152921504606846976,
+          "sum_plus_offset": 11854253217147718168,
+          "fits_center": false
+        },
+        "23": {
+          "aligned_skip": 2305843009213693952,
+          "sum_plus_offset": 13007174721754565144,
+          "fits_center": false
+        },
+        "24": {
+          "aligned_skip": 4611686018427387904,
+          "sum_plus_offset": 15313017730968259096,
+          "fits_center": false
+        },
+        "25": {
+          "aligned_skip": 9223372036854775808,
+          "sum_plus_offset": 19924703749395647000,
+          "fits_center": false
+        }
+      },
+      "premise": "exact defined zero-RMS; actual encoded weights; P>=0 and each Q15 row sum<=32768",
+      "interpretation": "sufficient bound only; failed test is not an impossibility result"
+    },
+    {
+      "layer": 11,
+      "normalized_coordinate_bound": 113512,
+      "normalized_l2_bound": 113540,
+      "q_bound": 864609636,
+      "k_bound": 851417408,
+      "v_bound": 1514157576,
+      "qkv_box_bound": 33670601056,
+      "qkv_tightened_bound": 1514157576,
+      "score_by_head": [
+        25959527703325476848,
+        28363106739028770000,
+        30179938621561136976,
+        32204893600561462048,
+        25119241606544504208,
+        28535924487450627552,
+        27877178556421599120,
+        29015251513658494336,
+        31701153033031157904,
+        32519883950609212144,
+        32361635347283521728,
+        32574325000605441248
+      ],
+      "score_bound": 32574325000605441248,
+      "score_fits_center": false,
+      "attention_projection_bound": 22650223692912390548,
+      "projection_fits_center": false,
+      "fc_bound": 3800262432,
+      "mlp_projection_bound": 2007379397172,
+      "mlp_fits_center": true,
+      "residual_by_input_width": {
+        "21": {
+          "aligned_skip": 576460752303423488,
+          "sum_plus_offset": 23226684720093720980,
+          "fits_center": false
+        },
+        "22": {
+          "aligned_skip": 1152921504606846976,
+          "sum_plus_offset": 23803145472397144468,
+          "fits_center": false
+        },
+        "23": {
+          "aligned_skip": 2305843009213693952,
+          "sum_plus_offset": 24956066977003991444,
+          "fits_center": false
+        },
+        "24": {
+          "aligned_skip": 4611686018427387904,
+          "sum_plus_offset": 27261909986217685396,
+          "fits_center": false
+        },
+        "25": {
+          "aligned_skip": 9223372036854775808,
+          "sum_plus_offset": 31873596004645073300,
+          "fits_center": false
+        }
+      },
+      "premise": "exact defined zero-RMS; actual encoded weights; P>=0 and each Q15 row sum<=32768",
+      "interpretation": "sufficient bound only; failed test is not an impossibility result"
+    }
+  ],
+  "head_timings": [
+    {
+      "case": "code-16",
+      "seconds": {
+        "fused": [
+          0.10160019807517529,
+          0.10144652472808957,
+          0.10153449885547161
+        ],
+        "tied": [
+          0.10247675934806466,
+          0.10216354299336672,
+          0.10227783815935254
+        ]
+      },
+      "scope": "last-token integer head only; excludes common final normalization/static setup; warmed three samples"
+    },
+    {
+      "case": "code-512",
+      "seconds": {
+        "fused": [
+          0.10138287721201777,
+          0.10140249878168106,
+          0.10116900596767664
+        ],
+        "tied": [
+          0.10230098618194461,
+          0.10175135871395469,
+          0.10220874100923538
+        ]
+      },
+      "scope": "last-token integer head only; excludes common final normalization/static setup; warmed three samples"
+    },
+    {
+      "case": "multilingual-60",
+      "seconds": {
+        "fused": [
+          0.10118591226637363,
+          0.10107318498194218,
+          0.10090159811079502
+        ],
+        "tied": [
+          0.1022466472350061,
+          0.10169721394777298,
+          0.10227109398692846
+        ]
+      },
+      "scope": "last-token integer head only; excludes common final normalization/static setup; warmed three samples"
+    },
+    {
+      "case": "multilingual-997",
+      "seconds": {
+        "fused": [
+          0.10145314317196608,
+          0.10135436011478305,
+          0.10081592574715614
+        ],
+        "tied": [
+          0.10201702872291207,
+          0.1019293088465929,
+          0.1020485870540142
+        ]
+      },
+      "scope": "last-token integer head only; excludes common final normalization/static setup; warmed three samples"
+    },
+    {
+      "case": "numbers-1024",
+      "seconds": {
+        "fused": [
+          0.10120224999263883,
+          0.10135829215869308,
+          0.1010447652079165
+        ],
+        "tied": [
+          0.10219744220376015,
+          0.10209584794938564,
+          0.10227654594928026
+        ]
+      },
+      "scope": "last-token integer head only; excludes common final normalization/static setup; warmed three samples"
+    },
+    {
+      "case": "numbers-64",
+      "seconds": {
+        "fused": [
+          0.10149810928851366,
+          0.10133279114961624,
+          0.10100617492571473
+        ],
+        "tied": [
+          0.10224802978336811,
+          0.1020300411619246,
+          0.10272185783833265
+        ]
+      },
+      "scope": "last-token integer head only; excludes common final normalization/static setup; warmed three samples"
+    },
+    {
+      "case": "prior-random-500",
+      "seconds": {
+        "fused": [
+          0.10141375986859202,
+          0.10140620777383447,
+          0.10121547570452094
+        ],
+        "tied": [
+          0.10224777506664395,
+          0.10214762296527624,
+          0.10282926307991147
+        ]
+      },
+      "scope": "last-token integer head only; excludes common final normalization/static setup; warmed three samples"
+    },
+    {
+      "case": "prose-13",
+      "seconds": {
+        "fused": [
+          0.10138108069077134,
+          0.10149607621133327,
+          0.10089534288272262
+        ],
+        "tied": [
+          0.10247315187007189,
+          0.10221852082759142,
+          0.1026513003744185
+        ]
+      },
+      "scope": "last-token integer head only; excludes common final normalization/static setup; warmed three samples"
+    },
+    {
+      "case": "prose-500",
+      "seconds": {
+        "fused": [
+          0.10152357397601008,
+          0.10147739201784134,
+          0.10122366901487112
+        ],
+        "tied": [
+          0.10274902312085032,
+          0.10231872694566846,
+          0.10252233315259218
+        ]
+      },
+      "scope": "last-token integer head only; excludes common final normalization/static setup; warmed three samples"
+    }
+  ]
+}

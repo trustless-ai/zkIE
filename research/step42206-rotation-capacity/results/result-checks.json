@@ -1,0 +1,7 @@
+{
+  "channel_interval_checks": 248832,
+  "aggregate_interval_checks": 540,
+  "original429_records_exact": true,
+  "frozen_source_all_workers": true,
+  "note": "numeric functional checks, not authentication or proof-system validation"
+}

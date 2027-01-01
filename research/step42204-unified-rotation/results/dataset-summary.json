@@ -1,0 +1,75 @@
+{
+  "calibration": {
+    "cases": 24,
+    "tokens": 3666,
+    "first_token_ids": 24,
+    "lengths": {
+      "16": 6,
+      "31": 6,
+      "64": 6,
+      "500": 6
+    },
+    "groups": {
+      "prose": 4,
+      "code": 4,
+      "numbers": 4,
+      "multilingual": 4,
+      "random": 4,
+      "repeated": 4
+    }
+  },
+  "old_holdout": {
+    "cases": 357,
+    "tokens": 38786,
+    "first_token_ids": 258,
+    "lengths": {
+      "8": 36,
+      "13": 37,
+      "16": 31,
+      "31": 30,
+      "60": 31,
+      "64": 85,
+      "96": 30,
+      "128": 48,
+      "256": 6,
+      "500": 2,
+      "512": 7,
+      "997": 7,
+      "1024": 7
+    },
+    "groups": {
+      "historical9": 9,
+      "prose": 46,
+      "code": 46,
+      "numbers": 46,
+      "multilingual": 46,
+      "random": 46,
+      "repeated": 46,
+      "paired": 72
+    }
+  },
+  "new_holdout": {
+    "cases": 48,
+    "tokens": 13896,
+    "first_token_ids": 48,
+    "lengths": {
+      "13": 6,
+      "16": 6,
+      "60": 6,
+      "64": 6,
+      "127": 6,
+      "500": 6,
+      "512": 6,
+      "1024": 6
+    },
+    "groups": {
+      "prose": 8,
+      "code": 8,
+      "numbers": 8,
+      "multilingual": 8,
+      "random": 8,
+      "repeated": 8
+    }
+  },
+  "cases_sha256": "e159a446968b0a71646e5112f26ff248ce890bd5e7bafc7c40c642cf583aadd1"
+}

@@ -1,0 +1,11 @@
+{
+  "affine_numerator_bound": 1084101929,
+  "affine_q12_bound": 270457,
+  "logit_q24_bound": 135164347506,
+  "center_sufficient": true,
+  "extra_affine_products": 589824,
+  "head_products": 38597376,
+  "shared_embedding_int64_bytes": 308779008,
+  "extra_affine_int64_bytes": 4724736,
+  "fused_extra_int64_bytes": 309181064
+}

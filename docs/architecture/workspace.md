@@ -454,7 +454,7 @@ existing bytes is reported separately from actual transport savings. Historical
 reports and pinned readers remain reproducible. This is not completion of the
 outstanding human binding Review.
 
-## Step 4.2.19 responsibility boundaries
+## Model component responsibility boundaries
 
 `model::block::Gpt2Block` remains the sole real-model lifecycle entry. Its private
 submodules separate types, construction, commitment, computation, proving,
@@ -473,3 +473,20 @@ Shared independent numeric and benchmark launch utilities live in
 source pins; current compatibility imports and the Step 4.2.19 entry-point map
 explain relocation without rewriting old evidence. Reduced POC models remain
 small Engine/Graph regression cases, not alternate production GPT-2 APIs.
+
+## Research organization
+
+Shared numerical kernels, checkpoint loading, fixed datasets, quantization,
+metrics and width statistics belong in `research/common/`. Stage directories
+contain their own candidate transforms, frozen configuration, tests and results,
+and import common modules directly. Compatibility wrappers retain historical
+entry points; historical source pins and reports are not rewritten.
+
+Research utilities are not imported by production Rust or exported as Model or
+OpNode APIs. Wide integer references must reject or record capacity failures,
+never clip or silently wrap. Sample extrema and offline estimates do not amend
+production numeric contracts. Raw weights and large traces stay in the approved
+evidence store; published aggregates include hashes and reproduction commands.
+
+Stage histories, conclusions and evidence links are indexed in
+[`research/README.md`](../../research/README.md), rather than accumulated here.

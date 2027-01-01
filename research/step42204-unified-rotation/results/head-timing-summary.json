@@ -1,0 +1,13 @@
+{
+  "config_manifest_sha": "a48a7089c266f80f1d962fae4ffac32d69e3cb80c25786e0bfad5961f06f609b",
+  "samples": 105,
+  "warmups": 15,
+  "threads": 1,
+  "median_ns": {
+    "fused_ns": 103048332,
+    "tied_ns": 104184204,
+    "tied_affine_ns": 1230741,
+    "tied_vocab_ns": 102974086
+  },
+  "scope": "actual saved last-token numeric microbenchmark, no proof or whole-model timing; nested times not additive to totals twice"
+}

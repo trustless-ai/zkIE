@@ -1,0 +1,18 @@
+{
+  "numeric_runner_commit": "2a08e91a",
+  "postprocessor_commit": "a10fee122d621730d348976fbfb51f8dcc40b6a6",
+  "sources": {
+    "research/step42201-activation-outliers/shared.py": "2e9f40e4bec9805f7ccdda308e2f14b579398e30e43ec54dd12b8594501c9205",
+    "research/step42201-activation-outliers/analyze.py": "faf26682c50f2e9920096fbbae79cae67cfb1bb18945260d4b9dace742456f9e",
+    "research/step42201-activation-outliers/publish.py": "c9261559e4d019ef87685d33f7130e7912853b2c8f64cab480add22e79b9d877",
+    "research/step42201-activation-outliers/plots.py": "8b7d0af20aa8a008f9647c5f3e11a9aa977dfb49618bd04a3aa34bb0e8330b5e",
+    "research/step42201-activation-outliers/test_research.py": "5290467ab6006763015dfa13c3a080e051b10b92a99f139f327aa53cd912e5d1",
+    "research/step42201-activation-outliers/key_results.py": "a77d71e50e21136179b6b930ff70c69141f6c1d256a08c0cb90e379ec35fa8a2",
+    "research/step42201-activation-outliers/run.py": "87fb5be0a9212ea4db657310d3f78cdf76972ff4ffa7a95dc96563ee25d99c09",
+    "research/step42201-activation-outliers/storage.py": "e1923a0fe763c3caa704f4d9b02181704ab10fa905961df28d51edbe10baf9d3",
+    "research/step42201-activation-outliers/interventions.py": "a0092239dac7428e15464ba238bf512fc4cf98d9d8903611464e1fd4de797944",
+    "research/step42201-activation-outliers/counterexamples.py": "6764ce0128021c6357ab94b23d956c85f668d659fe04c87418e429d3a3c75803",
+    "research/step42201-activation-outliers/fixtures.py": "4be6d61c3c9ca77755aa3e06ba18bcc296d074a4439dc07af90da6bb2ce00029",
+    "research/step42201-activation-outliers/contribution_stats.py": "4134626da759ce400b66f99d6943a35cc4cbcc000de6d34e4645302983873c51"
+  }
+}

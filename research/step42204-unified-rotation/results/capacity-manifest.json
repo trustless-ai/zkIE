@@ -1,0 +1,14 @@
+{
+  "config_manifest_sha": "a48a7089c266f80f1d962fae4ffac32d69e3cb80c25786e0bfad5961f06f609b",
+  "center": 9223372034707292160,
+  "initial_residual_abs_bound": 7147,
+  "scope": "conditional sufficient bounds; failed sufficient bound is not a constructed overflow; production contracts unchanged",
+  "gelu_correction_bound": 2786,
+  "gelu_table_sha": "d439f46e70a994088efe4d7e1a1d54f8f1ae3772bd7f86420f24f5d624df6076",
+  "native_buckets": [
+    16,
+    64,
+    512
+  ],
+  "research_only_length": 1024
+}

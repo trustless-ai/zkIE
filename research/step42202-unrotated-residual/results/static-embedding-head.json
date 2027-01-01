@@ -1,0 +1,16 @@
+{
+  "embedding_min": -19996,
+  "embedding_max": 17451,
+  "embedding_signed_bits": 16,
+  "source": "all original quantized WTE tokens and1024 WPE positions, componentwise interval sum",
+  "shared_wte_shape": [
+    50257,
+    768
+  ],
+  "shared_wte_sha256": "2139f0f2a400b2e05b60bc1cfdc65066f285f79b0b250040d8f49f95a05938df",
+  "lm_head_min": -99467409160,
+  "lm_head_max": 99045030244,
+  "lm_head_fraction_bits": 24,
+  "lm_head_centered_safe": true,
+  "condition": "Final Scheme A input/scale relations; does not establish the preceding signed25 producer contract"
+}

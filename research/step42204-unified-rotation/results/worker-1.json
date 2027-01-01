@@ -1,0 +1,13 @@
+{
+  "source_sha": "d51b601d9113de90a2ea6f807f6743960531b3cd",
+  "config_manifest_sha": "a48a7089c266f80f1d962fae4ffac32d69e3cb80c25786e0bfad5961f06f609b",
+  "cases_sha": "e159a446968b0a71646e5112f26ff248ce890bd5e7bafc7c40c642cf583aadd1",
+  "shard": 1,
+  "cases": 106,
+  "python": "3.11.6",
+  "numpy": "2.4.6",
+  "torch": "2.9.1+cpu",
+  "transformers": "5.24.1",
+  "peak_rss_kib": 9746080,
+  "threads": 1
+}

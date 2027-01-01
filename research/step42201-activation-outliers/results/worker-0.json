@@ -1,0 +1,19 @@
+{
+  "shard": 0,
+  "shards": 4,
+  "python": "3.11.6",
+  "numpy": "2.4.6",
+  "torch": "2.9.1+cpu",
+  "transformers": "5.24.1",
+  "weights_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+  "cases_sha256": "086370996c84808c078f5ca204808d234256da7b1adb9eac90d3847457fec316",
+  "exp_sha256": "682bc9163c9ab37ee03b8d1f0790471897044bdc69424af16546622968e5eff0",
+  "gelu_sha256": "d439f46e70a994088efe4d7e1a1d54f8f1ae3772bd7f86420f24f5d624df6076",
+  "sources": {
+    "research/step42201-activation-outliers/run.py": "87fb5be0a9212ea4db657310d3f78cdf76972ff4ffa7a95dc96563ee25d99c09",
+    "research/step42201-activation-outliers/shared.py": "2e9f40e4bec9805f7ccdda308e2f14b579398e30e43ec54dd12b8594501c9205",
+    "research/common/numeric.py": "d47d276e3035b07144000a8b2028a2c74c9706fcd9c0fddb85c3ab327500cb79",
+    "research/step4218-numeric-census/census.py": "4dd1352f475e7d1f2d3cf44cdffd7897d1bb9c75a95d21c60f717c361e1c1a72"
+  },
+  "threads": 1
+}

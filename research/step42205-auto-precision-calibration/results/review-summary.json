@@ -1,0 +1,359 @@
+{
+  "r1": {
+    "observed": {
+      "input": {
+        "max_signed_bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          12
+        ]
+      },
+      "shared": {
+        "max_signed_bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          12
+        ]
+      },
+      "output": {
+        "max_signed_bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          12
+        ]
+      },
+      "q": {
+        "max_signed_bits": 30,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          23,
+          24
+        ]
+      },
+      "k": {
+        "max_signed_bits": 30,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          22,
+          23,
+          24
+        ]
+      },
+      "v": {
+        "max_signed_bits": 28,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          23,
+          24
+        ]
+      },
+      "score": {
+        "max_signed_bits": 60,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          48,
+          50,
+          51
+        ]
+      },
+      "attention_projection": {
+        "max_signed_bits": 56,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          47,
+          50,
+          51
+        ]
+      },
+      "fc": {
+        "max_signed_bits": 31,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          24
+        ]
+      },
+      "gelu": {
+        "max_signed_bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          14
+        ]
+      },
+      "projection": {
+        "max_signed_bits": 34,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          26
+        ]
+      },
+      "final_tied_affine": {
+        "max_signed_bits": 19,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          12
+        ]
+      }
+    },
+    "violations": {
+      "q": {
+        "calibration": {
+          "cases": 0,
+          "case_layers": 0,
+          "elements": 0
+        },
+        "old_holdout": {
+          "cases": 0,
+          "case_layers": 0,
+          "elements": 0
+        },
+        "new_holdout": {
+          "cases": 1,
+          "case_layers": 1,
+          "elements": 1
+        }
+      },
+      "k": {
+        "calibration": {
+          "cases": 0,
+          "case_layers": 0,
+          "elements": 0
+        },
+        "old_holdout": {
+          "cases": 1,
+          "case_layers": 1,
+          "elements": 2
+        },
+        "new_holdout": {
+          "cases": 1,
+          "case_layers": 1,
+          "elements": 2
+        }
+      },
+      "v": {
+        "calibration": {
+          "cases": 0,
+          "case_layers": 0,
+          "elements": 0
+        },
+        "old_holdout": {
+          "cases": 0,
+          "case_layers": 0,
+          "elements": 0
+        },
+        "new_holdout": {
+          "cases": 0,
+          "case_layers": 0,
+          "elements": 0
+        }
+      }
+    },
+    "conditional_static_failed_rows_out_of48": {
+      "ln1_center_sufficient": 40,
+      "ln1_B_positive_sufficient": 44,
+      "q_signed29_sufficient": 48,
+      "k_signed29_sufficient": 48,
+      "v_signed28_sufficient": 48,
+      "score_natural_sufficient": 48,
+      "score_center_sufficient": 48,
+      "projection_center_sufficient": 0,
+      "rescale_61_guard": 48,
+      "ln2_center_sufficient": 44,
+      "ln2_B_positive_sufficient": 44,
+      "mlp_center_sufficient": 0,
+      "output_signed22_sufficient": 48
+    },
+    "min_reciprocal_B": 35,
+    "note": "different fraction bits cannot be compared as a single real-unit range; see per-layer table; promoted old residual is only an offline equivalence control"
+  },
+  "r1r2r3": {
+    "observed": {
+      "input": {
+        "max_signed_bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          12
+        ]
+      },
+      "shared": {
+        "max_signed_bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          12
+        ]
+      },
+      "output": {
+        "max_signed_bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          12
+        ]
+      },
+      "q": {
+        "max_signed_bits": 29,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          23,
+          24
+        ]
+      },
+      "k": {
+        "max_signed_bits": 29,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          22,
+          23,
+          24
+        ]
+      },
+      "v": {
+        "max_signed_bits": 28,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          22,
+          23,
+          24
+        ]
+      },
+      "score": {
+        "max_signed_bits": 59,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          48,
+          50,
+          51
+        ]
+      },
+      "attention_projection": {
+        "max_signed_bits": 56,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          46,
+          50,
+          51
+        ]
+      },
+      "fc": {
+        "max_signed_bits": 31,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          24
+        ]
+      },
+      "gelu": {
+        "max_signed_bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          14
+        ]
+      },
+      "projection": {
+        "max_signed_bits": 34,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          26
+        ]
+      },
+      "final_tied_affine": {
+        "max_signed_bits": 19,
+        "beyond_center_case_layers": 0,
+        "outside_signed22_elements": 0,
+        "fraction_bits": [
+          12
+        ]
+      }
+    },
+    "violations": {
+      "q": {
+        "calibration": {
+          "cases": 0,
+          "case_layers": 0,
+          "elements": 0
+        },
+        "old_holdout": {
+          "cases": 0,
+          "case_layers": 0,
+          "elements": 0
+        },
+        "new_holdout": {
+          "cases": 0,
+          "case_layers": 0,
+          "elements": 0
+        }
+      },
+      "k": {
+        "calibration": {
+          "cases": 0,
+          "case_layers": 0,
+          "elements": 0
+        },
+        "old_holdout": {
+          "cases": 0,
+          "case_layers": 0,
+          "elements": 0
+        },
+        "new_holdout": {
+          "cases": 0,
+          "case_layers": 0,
+          "elements": 0
+        }
+      },
+      "v": {
+        "calibration": {
+          "cases": 0,
+          "case_layers": 0,
+          "elements": 0
+        },
+        "old_holdout": {
+          "cases": 0,
+          "case_layers": 0,
+          "elements": 0
+        },
+        "new_holdout": {
+          "cases": 0,
+          "case_layers": 0,
+          "elements": 0
+        }
+      }
+    },
+    "conditional_static_failed_rows_out_of48": {
+      "ln1_center_sufficient": 40,
+      "ln1_B_positive_sufficient": 44,
+      "q_signed29_sufficient": 48,
+      "k_signed29_sufficient": 48,
+      "v_signed28_sufficient": 48,
+      "score_natural_sufficient": 48,
+      "score_center_sufficient": 48,
+      "projection_center_sufficient": 0,
+      "rescale_61_guard": 44,
+      "ln2_center_sufficient": 44,
+      "ln2_B_positive_sufficient": 44,
+      "mlp_center_sufficient": 0,
+      "output_signed22_sufficient": 48
+    },
+    "min_reciprocal_B": 35,
+    "note": "different fraction bits cannot be compared as a single real-unit range; see per-layer table; promoted old residual is only an offline equivalence control"
+  }
+}

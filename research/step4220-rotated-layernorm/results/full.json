@@ -1,0 +1,29 @@
+{
+  "command": [
+    "timeout",
+    "7200",
+    "taskset",
+    "-c",
+    "0-63",
+    "/data/zkie/env/venv/bin/python",
+    "research/step4220-rotated-layernorm/run.py",
+    "--snapshot",
+    "/data/zkie/cache/hf/hub/models--openai-community--gpt2/snapshots/607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "--census",
+    "/data/zkie/zkie-step4218-evidence/census",
+    "--inverse",
+    "/data/zkie/zkie-step4219-evidence/numeric/full",
+    "--exp-table",
+    "/data/zkie/zkie-step4215-evidence/round2/exp-q14-q15-clip12.i64le",
+    "--gelu-table",
+    "/data/zkie/zkie-step42101-evidence/numeric/gelu-correction-q12-q14-c5.i64le",
+    "--out",
+    "/data/zkie/zkie-step4220-evidence/full"
+  ],
+  "exit": 0,
+  "elapsed_seconds": 551.8688513850793,
+  "user_seconds": 480.058914,
+  "system_seconds": 69.775034,
+  "cpu_percent": 99.63127047667717,
+  "maxrss_kib": 13227788
+}

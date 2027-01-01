@@ -1,0 +1,80 @@
+{
+  "evaluation_source": "1410cd0e9ed13b4712a0577a68e65058e7c3eb78",
+  "analysis_source": "3c8ec8f5cc050929822dd7e66024047a031399f3",
+  "config_manifest_sha": "4140d4cd155a1c613efcbc81f4479bd6d90b9cd166e213762b3ce606c0e84bf0",
+  "split_counts": {
+    "old_holdout": 357,
+    "calibration": 48,
+    "new_holdout": 72
+  },
+  "frozen_files_verified": 40,
+  "cases": 477,
+  "full_integer_inferences": 1431,
+  "blocks": 17172,
+  "fixed_integer_different_coordinates": {
+    "r1": 21560250,
+    "r1r2": 21560247,
+    "r1r2r3": 21560251
+  },
+  "evaluated_logit_coordinates_per_mode": 23972589,
+  "fixed_control_logit_coordinates_per_mode": 21560253,
+  "internal_evidence": "/data/zkie/zkie-step42206-evidence",
+  "internal_manifest_sha256": "537d29b330decc317bd34440a709063792480e22c954ee39907fac9eb865cae7",
+  "internal_files": 5344,
+  "internal_bytes": 5858422815,
+  "workers": [
+    {
+      "source_sha": "1410cd0e9ed13b4712a0577a68e65058e7c3eb78",
+      "config_manifest_sha": "4140d4cd155a1c613efcbc81f4479bd6d90b9cd166e213762b3ce606c0e84bf0",
+      "cases_sha": "aafc13730d9ed221fdc09db01a5f9cd9ad51a9989ad4792d7a798043c517c2a7",
+      "cases": 122,
+      "shard": 0,
+      "threads": 1,
+      "peak_rss_kib": 8840748,
+      "python": "3.11.6",
+      "numpy": "2.4.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.24.1"
+    },
+    {
+      "source_sha": "1410cd0e9ed13b4712a0577a68e65058e7c3eb78",
+      "config_manifest_sha": "4140d4cd155a1c613efcbc81f4479bd6d90b9cd166e213762b3ce606c0e84bf0",
+      "cases_sha": "aafc13730d9ed221fdc09db01a5f9cd9ad51a9989ad4792d7a798043c517c2a7",
+      "cases": 118,
+      "shard": 1,
+      "threads": 1,
+      "peak_rss_kib": 8796856,
+      "python": "3.11.6",
+      "numpy": "2.4.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.24.1"
+    },
+    {
+      "source_sha": "1410cd0e9ed13b4712a0577a68e65058e7c3eb78",
+      "config_manifest_sha": "4140d4cd155a1c613efcbc81f4479bd6d90b9cd166e213762b3ce606c0e84bf0",
+      "cases_sha": "aafc13730d9ed221fdc09db01a5f9cd9ad51a9989ad4792d7a798043c517c2a7",
+      "cases": 119,
+      "shard": 2,
+      "threads": 1,
+      "peak_rss_kib": 8856204,
+      "python": "3.11.6",
+      "numpy": "2.4.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.24.1"
+    },
+    {
+      "source_sha": "1410cd0e9ed13b4712a0577a68e65058e7c3eb78",
+      "config_manifest_sha": "4140d4cd155a1c613efcbc81f4479bd6d90b9cd166e213762b3ce606c0e84bf0",
+      "cases_sha": "aafc13730d9ed221fdc09db01a5f9cd9ad51a9989ad4792d7a798043c517c2a7",
+      "cases": 118,
+      "shard": 3,
+      "threads": 1,
+      "peak_rss_kib": 8755180,
+      "python": "3.11.6",
+      "numpy": "2.4.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.24.1"
+    }
+  ],
+  "note": "No proof, production Model, compiled padding or cryptographic review performed. Numeric contract failures are reported separately, not suppressed."
+}

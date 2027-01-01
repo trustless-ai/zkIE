@@ -1,0 +1,63 @@
+{
+  "threshold_real_units": 512,
+  "paired_cases_checked": 72,
+  "counterexamples": [
+    {
+      "case": "pair-01-repeat",
+      "first_id": 12423,
+      "role": "repeat",
+      "mode": "fp32",
+      "nonfirst_gt512": 612,
+      "max_coordinate": [
+        2,
+        34,
+        447
+      ],
+      "max_value": 1680.913330078125,
+      "nonfirst_q12_required_bits": 24,
+      "per_layer_nonfirst_count": [
+        0,
+        0,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        54
+      ]
+    },
+    {
+      "case": "pair-01-repeat",
+      "first_id": 12423,
+      "role": "repeat",
+      "mode": "q12",
+      "nonfirst_gt512": 612,
+      "max_coordinate": [
+        2,
+        34,
+        447
+      ],
+      "max_value": 1676.757080078125,
+      "nonfirst_q12_required_bits": 24,
+      "per_layer_nonfirst_count": [
+        0,
+        0,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        62,
+        54
+      ]
+    }
+  ],
+  "interpretation": "A base-only token0 special-width rule fails on these independently labelled paired controls; no production rule is changed."
+}

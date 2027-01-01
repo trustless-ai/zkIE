@@ -1,0 +1,86 @@
+{
+  "audits.csv": {
+    "bytes": 684653,
+    "sha256": "f4ed00491ae736c9934a83635a965bb6224c53da3cd951fe0e6a8b06217b0828",
+    "compressed_bytes": 39013,
+    "compressed_sha256": "2ce31ad7c4fa1020272a3f927226958cc5f438f41ce6363ab65ea8ab38efdae7"
+  },
+  "case-metrics.csv": {
+    "bytes": 1210932,
+    "sha256": "d98543dcd1421be3d16f25d840547eca587f5465ebf5da023401e56e3a3eaf52",
+    "compressed_bytes": 446782,
+    "compressed_sha256": "36f39df3f2919d5328b886f3cc2231fc7b45b8c57b8adf7b654b59f7d282cb51"
+  },
+  "channel-ranges.csv": {
+    "bytes": 9062682,
+    "sha256": "af7c7d03d8be8b819d278020be7eaefa2789a308182fca1b64a5d44eb8d8a64a",
+    "compressed_bytes": 2157301,
+    "compressed_sha256": "dca70cb40b5e9effd11c08cfc29b8797094aef1e32a25ada7dbfae4916d24a23"
+  },
+  "encoded-parameter-ranges.csv": {
+    "bytes": 34470,
+    "sha256": "2bd1413d2fab3ac3d61ee80311e197f33ece17e48ff869458f3d58d7954c0b35",
+    "compressed_bytes": 12896,
+    "compressed_sha256": "951f9614cbf98e8c821152b8025c8bcf0f36cb867f1db91c8cd072b5504ec0b2"
+  },
+  "joint-slot-estimates.csv": {
+    "bytes": 12589,
+    "sha256": "bd358b8bde266b56d5516439815974ebba616281542484ba0970078e8c9b8846",
+    "compressed_bytes": 771,
+    "compressed_sha256": "37ecc7f3e801f0f4cba2cc3df04c79dfcc5f3268b379c702f1bf3058d8078c4b"
+  },
+  "layer-errors.csv": {
+    "bytes": 7943730,
+    "sha256": "0f627d08012b614a1da271486037b77382a3aa581d335d9b45cdeac2c88181b6",
+    "compressed_bytes": 2862914,
+    "compressed_sha256": "b6a51a992758881a1c42d15b47dc517bf369212916074b4fc2a3bee19a976996"
+  },
+  "metrics-summary.csv": {
+    "bytes": 6135,
+    "sha256": "ffede1a9c09497ac74f1785cb2f5deca34f2e12dffa70091a9980527817b3606",
+    "compressed_bytes": 2668,
+    "compressed_sha256": "38cdcef4a0853ceb09d8023131c0beba591843cef3e4e9375ae2bf5d73a2a2b9"
+  },
+  "port-config.csv": {
+    "bytes": 7339,
+    "sha256": "38483307cec9cb9b5cbe79b48e6c485f96723b5e2b4a22af3b3604c3accfb39f",
+    "compressed_bytes": 2223,
+    "compressed_sha256": "76e4a963ce64792f00399c28a7b5ed52d183bcf5485e6db634e62b5d8bc05bd7"
+  },
+  "port-evaluation.csv": {
+    "bytes": 6643,
+    "sha256": "7acea709910f4ed80490ba1bac83dfa1da3d91fcd76ac743e4df2995f47b9feb",
+    "compressed_bytes": 2534,
+    "compressed_sha256": "cd6b9b802379e6c6a0b68abe4ffe798e638786fad63b4a043b7efc771da128ba"
+  },
+  "tensor-ranges.csv": {
+    "bytes": 681080,
+    "sha256": "e097dff2fd95b4b43a0fd410df6c9f895a42d9ee5705af2746f0c5660e05c0b6",
+    "compressed_bytes": 178607,
+    "compressed_sha256": "ffa738dfc8fe9ff9363f50fbff993b88f5506c635a09c2369771fa957f7a5a34"
+  },
+  "violations.csv": {
+    "bytes": 910,
+    "sha256": "cb7ffa5591961014fdc9366815a7951f4db682c24bd2b87e4359dd68f6de9d83",
+    "compressed_bytes": 437,
+    "compressed_sha256": "ce99c0e28a7db27a5d0712d441763b0a8987625ac8f2c8ced5fc97e43506d238"
+  },
+  "producer-static.csv": {
+    "bytes": 38120,
+    "sha256": "0ed39d6f72f276528891983ce2b87ebbd3e5d269fa63dd5c6468deb2f1132309",
+    "compressed_bytes": 9482,
+    "compressed_sha256": "adbb4ebdf02f52355fd99f95c1a1c5bbc3c9dca49cb2a6ce841599064b2c4481"
+  },
+  "qkv-static.csv": {
+    "bytes": 1719008,
+    "sha256": "30968d23cfe2dec5ff135b10eaaf28ca5fa8be1adeb075f9d2623a5fa594c8c0",
+    "compressed_bytes": 434486,
+    "compressed_sha256": "baf42eab67a219dc12668e81da7b75844749d48ee13c7f41a7f7d5416cad4942"
+  },
+  "slot-estimates.csv": {
+    "bytes": 10872,
+    "sha256": "666552a1214f621e484090634e219f8e4dd68a378057df37031636f1db625ce4",
+    "compressed_bytes": 652,
+    "compressed_sha256": "809d5d3c9b121e7ad7cf38fbc585f3fd3189351d40193b6ea1fa06ca2c554594"
+  }
+}

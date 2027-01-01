@@ -1,0 +1,78 @@
+{
+  "evaluation_source": "4d471bda7b30c242cb1c44550fcaf8f78ccf1ab3",
+  "analysis_source": "c4c7d27d197505831191e7d318fbf321bd301ee9",
+  "config_manifest_sha": "431c308b9dbca1598170c2c4a4a0f0699580eb09b757131cd1e84001e8617624",
+  "split_counts": {
+    "old_holdout": 357,
+    "calibration": 24,
+    "new_holdout": 48
+  },
+  "frozen_files_verified": 28,
+  "cases": 429,
+  "full_integer_inferences": 858,
+  "blocks": 10296,
+  "fixed_integer_different_coordinates": {
+    "r1": 21560250,
+    "r1r2r3": 21560251
+  },
+  "total_logit_coordinates_per_mode": 21560253,
+  "internal_evidence": "/data/zkie/zkie-step42205-evidence",
+  "internal_manifest_sha256": "3f988c7ee4b6fce16b7236082891227ec74f515640b4defeb0f60353d27cb144",
+  "internal_files": 2230,
+  "internal_bytes": 3571146906,
+  "workers": [
+    {
+      "source_sha": "4d471bda7b30c242cb1c44550fcaf8f78ccf1ab3",
+      "config_manifest_sha": "431c308b9dbca1598170c2c4a4a0f0699580eb09b757131cd1e84001e8617624",
+      "cases_sha": "e159a446968b0a71646e5112f26ff248ce890bd5e7bafc7c40c642cf583aadd1",
+      "cases": 110,
+      "shard": 0,
+      "threads": 1,
+      "peak_rss_kib": 8094804,
+      "python": "3.11.6",
+      "numpy": "2.4.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.24.1"
+    },
+    {
+      "source_sha": "4d471bda7b30c242cb1c44550fcaf8f78ccf1ab3",
+      "config_manifest_sha": "431c308b9dbca1598170c2c4a4a0f0699580eb09b757131cd1e84001e8617624",
+      "cases_sha": "e159a446968b0a71646e5112f26ff248ce890bd5e7bafc7c40c642cf583aadd1",
+      "cases": 106,
+      "shard": 1,
+      "threads": 1,
+      "peak_rss_kib": 8145828,
+      "python": "3.11.6",
+      "numpy": "2.4.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.24.1"
+    },
+    {
+      "source_sha": "4d471bda7b30c242cb1c44550fcaf8f78ccf1ab3",
+      "config_manifest_sha": "431c308b9dbca1598170c2c4a4a0f0699580eb09b757131cd1e84001e8617624",
+      "cases_sha": "e159a446968b0a71646e5112f26ff248ce890bd5e7bafc7c40c642cf583aadd1",
+      "cases": 107,
+      "shard": 2,
+      "threads": 1,
+      "peak_rss_kib": 8042644,
+      "python": "3.11.6",
+      "numpy": "2.4.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.24.1"
+    },
+    {
+      "source_sha": "4d471bda7b30c242cb1c44550fcaf8f78ccf1ab3",
+      "config_manifest_sha": "431c308b9dbca1598170c2c4a4a0f0699580eb09b757131cd1e84001e8617624",
+      "cases_sha": "e159a446968b0a71646e5112f26ff248ce890bd5e7bafc7c40c642cf583aadd1",
+      "cases": 106,
+      "shard": 3,
+      "threads": 1,
+      "peak_rss_kib": 8043828,
+      "python": "3.11.6",
+      "numpy": "2.4.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.24.1"
+    }
+  ],
+  "note": "No proof, production Model, compiled padding or cryptographic review performed. Numeric contract failures are reported separately, not suppressed."
+}

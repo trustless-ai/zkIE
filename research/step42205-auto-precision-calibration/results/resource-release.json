@@ -1,0 +1,8 @@
+{
+  "lease": "zkie-step42205-20261231",
+  "status": "RELEASED",
+  "manager_release_record": "2026-12-31T21:48:26+08:00",
+  "manager_ack": "RELEASED zkie-step42205-20261231; no task compute processes remain; checkout c4c7d27d clean; 2230 evidence files verified and retained",
+  "record": "/data/coord/usage.log",
+  "no_further_test_machine_use": true
+}

@@ -1,0 +1,6 @@
+{
+  "base": "a3ff958439a18b6c3e403103798939e5084d77ab",
+  "observer_ast_equal": true,
+  "numeric_kernels_unchanged": true,
+  "scope": "historical .20.5 observer moved to common; old Observer semantics unchanged; DetailedObserver only adds measurements for .20.6"
+}

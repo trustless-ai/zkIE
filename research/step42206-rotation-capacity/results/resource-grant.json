@@ -1,0 +1,17 @@
+{
+  "initial_lease": "zkie-step42206-20261231",
+  "initial_grant": "2026-12-31T23:11:56+08:00",
+  "initial_expiry": "2027-01-01T04:11:56+08:00",
+  "inference_finished": "2027-01-01T04:49:04+08:00",
+  "over_window_seconds": 2228,
+  "initial_release": "2027-01-01T08:48:32+08:00",
+  "manager_findings": "All four workers exit0, no remaining task processes, no unrelated tasks disturbed; over-window run recorded, not retroactively authorized",
+  "renewed_lease": "zkie-step42206-aggregate-20270101",
+  "renewed_grant": "2027-01-01T08:48:36+08:00",
+  "renewed_window_minutes": 120,
+  "renewed_max_cpus": 1,
+  "renewed_cpuset": "0",
+  "memory_cap_gib": 192,
+  "disk_cap_gib": 100,
+  "authoritative_record": "/data/coord/usage.log"
+}

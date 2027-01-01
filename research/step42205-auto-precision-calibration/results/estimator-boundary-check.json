@@ -1,0 +1,12 @@
+{
+  "changed_function": [
+    "initial_fraction"
+  ],
+  "all_other_function_AST_equal": true,
+  "frozen_estimates_checked": 72,
+  "all_equal": true,
+  "executed_module_sha256": "14241ee43a7d8e349449167c805cc1f15a2fcf8745a40681fbccb5dccf786e3d",
+  "current_module_sha256": "7c1abb785ba91996ccd94d969c63d4ea3df43d9bd531349cad6dd80e9d0e68ec",
+  "candidate_selection_unchanged": true,
+  "frozen_config_unchanged": true
+}

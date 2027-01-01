@@ -1,0 +1,60 @@
+{
+  "arrays": {
+    "embedding": {
+      "shape": [
+        50257,
+        768
+      ],
+      "elements": 38597376,
+      "bytes": 308779008,
+      "sha256": "9d05230a269df3e214339906048cbee9f53f8cf4fa67daeda7e0776f14953c9b"
+    },
+    "position": {
+      "shape": [
+        1024,
+        768
+      ],
+      "elements": 786432,
+      "bytes": 6291456,
+      "sha256": "47763e7728832b0d691557db30c89f07049f3f7b1a2651de45c0c23050300c87"
+    },
+    "fused_weight": {
+      "shape": [
+        768,
+        50257
+      ],
+      "elements": 38597376,
+      "bytes": 308779008,
+      "sha256": "44ec6e6671921e913384c5f7de154e1edc5fe36dadee4aec871f0f657369ae14"
+    },
+    "fused_bias": {
+      "shape": [
+        50257
+      ],
+      "elements": 50257,
+      "bytes": 402056,
+      "sha256": "d5aea9637c053215956b02303a61c1e38c05a678b905d2dcce0336543a19e66b"
+    },
+    "tied_transform": {
+      "shape": [
+        768,
+        768
+      ],
+      "elements": 589824,
+      "bytes": 4718592,
+      "sha256": "88f616d8482beabf71f9d9a0b4a4180aaa3324fd963a311dc6e8ff393ed4b55d"
+    },
+    "tied_bias": {
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "bytes": 6144,
+      "sha256": "ac58a737e1c089c40246ce8eee0312b7faf3b05be4a9ad54150096b071863e18"
+    }
+  },
+  "fused_extra_bytes": 309181064,
+  "tied_extra_bytes": 4724736,
+  "shared_embedding_head_same_array": true,
+  "encoding": "originalfloat fusion then one nearest-even encoding"
+}

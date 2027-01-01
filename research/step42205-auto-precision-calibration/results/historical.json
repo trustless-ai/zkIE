@@ -1,0 +1,44 @@
+[
+  {
+    "case": "historical-code-16",
+    "mode": "r1",
+    "logits_equal": true,
+    "elements": 50257,
+    "seconds": 1.522954047191888
+  },
+  {
+    "case": "historical-code-16",
+    "mode": "r1r2r3",
+    "logits_equal": true,
+    "elements": 50257,
+    "seconds": 1.4843674693256617
+  },
+  {
+    "case": "historical-prose-500",
+    "mode": "r1",
+    "logits_equal": true,
+    "elements": 50257,
+    "seconds": 40.94789281487465
+  },
+  {
+    "case": "historical-prose-500",
+    "mode": "r1r2r3",
+    "logits_equal": true,
+    "elements": 50257,
+    "seconds": 41.09885468194261
+  },
+  {
+    "case": "new-repeated-07",
+    "mode": "r1",
+    "logits_equal": true,
+    "elements": 50257,
+    "seconds": 126.37933956785128
+  },
+  {
+    "case": "new-repeated-07",
+    "mode": "r1r2r3",
+    "logits_equal": true,
+    "elements": 50257,
+    "seconds": 126.61576003069058
+  }
+]

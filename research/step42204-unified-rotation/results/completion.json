@@ -1,0 +1,24 @@
+{
+  "config_manifest_sha": "a48a7089c266f80f1d962fae4ffac32d69e3cb80c25786e0bfad5961f06f609b",
+  "cases": 429,
+  "modes": [
+    "unrotated",
+    "r1",
+    "r1r2",
+    "r1r2r3"
+  ],
+  "source_sha": "53070bfcdedc820debfb8423cf1f7606d8e75325",
+  "fixtures_sha": "e159a446968b0a71646e5112f26ff248ce890bd5e7bafc7c40c642cf583aadd1",
+  "quantile_note": "max of per-case quantiles, not pooled token quantiles",
+  "metrics_note": "case-weighted averages, not pooled RMSE",
+  "files": {
+    "layer-errors.csv": "268719b41a7348ba8d5cd092723ec91e9ba284f2c7b2afda4d986260f147ee04",
+    "case-metrics.csv": "2a41cd5008aad42ebce0f2b69073674a729a3d2b38f6fc80eb442a74065466ea",
+    "ranges.csv": "fb5570c8bc6f2c9e6fe579a54f7ec20bca5b849feb7b7fb9159e61fa4a69031b",
+    "audits.csv": "09550a0abbf64a20702302c20c71f53a1c1da4e7069f314a7cbd99d6fbeec904",
+    "channels.csv": "6b3dbe7c1f373cd876fe3ee219a92852819e13caa5be5bcc3a56416d50559d53",
+    "case-manifest.csv": "5356de54c3eab96bd7989b96e8ecb5eb06366b87fbeacaff25dae3f2e471e3b0",
+    "metrics.csv": "1e9bff5ad9f07fe952db05b1b14eb8d10d4af73bcc8e1719eccc3b16132af693",
+    "case-contracts.csv": "31c6f43e067eaa3ce44012bff328bda17e1928ae22e9df5e8ce771eddb208b54"
+  }
+}

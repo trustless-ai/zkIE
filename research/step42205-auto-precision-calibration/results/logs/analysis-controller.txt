@@ -1,0 +1,4 @@
+From /data/zkie/zkie-step42205-analysis.bundle
+ * branch              HEAD       -> FETCH_HEAD
+Previous HEAD position was 4d471bda research: retain held-out violation coordinates and labelled quantiles
+HEAD is now at c4c7d27d research: exclude active finalizer logs from immutable evidence manifest

@@ -1,0 +1,31 @@
+{
+  "cases": [
+    "prose-002",
+    "prose-005",
+    "code-002",
+    "code-005",
+    "numbers-002",
+    "numbers-005",
+    "multilingual-002",
+    "multilingual-005",
+    "random-002",
+    "random-005",
+    "repeated-002",
+    "repeated-005"
+  ],
+  "rows": 1152,
+  "stage": "after zero-index block2 residual2; lens additionally block11 residual2",
+  "model": "original unrotated native FP32",
+  "integer_ablation": false,
+  "control_channels": [
+    0,
+    100,
+    500
+  ],
+  "special_channels": [
+    138,
+    378,
+    447
+  ],
+  "weights_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707"
+}

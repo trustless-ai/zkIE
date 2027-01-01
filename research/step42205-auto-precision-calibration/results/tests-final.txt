@@ -1,0 +1,85 @@
+Tested code: c4c7d27d197505831191e7d318fbf321bd301ee9 (test/runtime files unchanged in working tree)
+$ python3 research/step4218-numeric-census/test_numeric.py
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.042s
+
+OK
+exit=0
+$ python3 research/step4219-numeric/test_numeric.py
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.060s
+
+OK
+exit=0
+$ python3 research/step4220-rotated-layernorm/test_math.py
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.053s
+
+OK
+exit=0
+$ python3 research/step4220-rotated-layernorm/test_compute.py
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.020s
+
+OK
+exit=0
+$ python3 research/step4220-rotated-layernorm/test_capacity.py
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.012s
+
+OK
+exit=0
+$ python3 research/step4220-rotated-layernorm/test_metrics.py
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.011s
+
+OK
+exit=0
+$ python3 research/step42201-activation-outliers/test_research.py
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.030s
+
+OK
+exit=0
+$ python3 research/step42202-unrotated-residual/test_research.py
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 0.210s
+
+OK
+exit=0
+$ python3 research/step42202-unrotated-residual/test_range_slots.py
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.008s
+
+OK
+exit=0
+$ python3 research/step42203-static-channel-reparameterization/test_research.py
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.028s
+
+OK
+exit=0
+$ python3 research/step42204-unified-rotation/test_rotation.py
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 0.115s
+
+OK
+exit=0
+$ python3 research/step42205-auto-precision-calibration/test_precision.py
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.055s
+
+OK
+exit=0

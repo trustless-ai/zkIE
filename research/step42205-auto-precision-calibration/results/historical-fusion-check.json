@@ -1,0 +1,122 @@
+[
+  {
+    "mode": "r1",
+    "layer": 0,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1",
+    "layer": 1,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1",
+    "layer": 2,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1",
+    "layer": 3,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1",
+    "layer": 4,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1",
+    "layer": 5,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1",
+    "layer": 6,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1",
+    "layer": 7,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1",
+    "layer": 8,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1",
+    "layer": 9,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1",
+    "layer": 10,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1",
+    "layer": 11,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 0,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 1,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 2,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 3,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 4,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 5,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 6,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 7,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 8,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 9,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 10,
+    "all_encoded_parameters_equal": true
+  },
+  {
+    "mode": "r1r2r3",
+    "layer": 11,
+    "all_encoded_parameters_equal": true
+  }
+]

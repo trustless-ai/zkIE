@@ -1,0 +1,33 @@
+{
+  "checkpoint": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "weights_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+  "source_files": {
+    "research/step4220-rotated-layernorm/run.py": "57655220301ea382dac373a183905f3033e0435f2ad36c3b952c401f39e0b486",
+    "research/step4220-rotated-layernorm/no_inverse.py": "4725e081759b09d3178acfb7ee13bc9f3f0450340c7974bf1bb1dc3e23f08fc9",
+    "research/step4220-rotated-layernorm/metrics.py": "f558967e5d82bc89ce781c07b10be7f36fcb8592f1bf8cc61989a9cae0d4224a",
+    "research/common/numeric.py": "d47d276e3035b07144000a8b2028a2c74c9706fcd9c0fddb85c3ab327500cb79",
+    "research/step4218-numeric-census/census.py": "4dd1352f475e7d1f2d3cf44cdffd7897d1bb9c75a95d21c60f717c361e1c1a72",
+    "research/step4219-numeric/rotation.py": "b5fc9f9bc27670c59f1b0c0fe15e08ec2a48dbb9665695b6edeab18410256352"
+  },
+  "fixture_files": {
+    "/data/zkie/zkie-step4215-evidence/round2/exp-q14-q15-clip12.i64le": "682bc9163c9ab37ee03b8d1f0790471897044bdc69424af16546622968e5eff0",
+    "/data/zkie/zkie-step42101-evidence/numeric/gelu-correction-q12-q14-c5.i64le": "d439f46e70a994088efe4d7e1a1d54f8f1ae3772bd7f86420f24f5d624df6076"
+  },
+  "compute_threads": 1,
+  "mode": "no inverse in candidate computation; zero-channel Scheme A RMS + originalfloat fused weights",
+  "final_bias_fraction_bits": 24,
+  "block_fused_bias_fraction_bits": 12,
+  "epsilon_encoded": 128849,
+  "scale_numerator": 464943848,
+  "cases": [
+    "code-16",
+    "code-512",
+    "multilingual-60",
+    "multilingual-997",
+    "numbers-1024",
+    "numbers-64",
+    "prior-random-500",
+    "prose-13",
+    "prose-500"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "base": "5a2785815b4d363658d0f16e377dc87c7078869f",
+  "calibration_source": "95e76a7198de1793acb841871c00c4e19d497148",
+  "evaluation_source": "4d471bda7b30c242cb1c44550fcaf8f78ccf1ab3",
+  "gist": "ceb8faa8eecbc0fbde793c76d349c18a414be54a",
+  "files": {
+    "research/common/precision.py": "14241ee43a7d8e349449167c805cc1f15a2fcf8745a40681fbccb5dccf786e3d",
+    "research/common/block.py": "f2047536fac299eb16643eb2e01209d604b3d7808e01ba3384369b9f196a2682",
+    "research/common/numeric.py": "ce869cb1b251d43bc9692706b79eb6baab1f79f568076f4da6179f9eae120f9f",
+    "research/common/rotated.py": "2febab946debf452ba517a567fa798a97d430b1f5ecc6a924c4665b03096d55b",
+    "research/step42205-auto-precision-calibration/calibrate.py": "e5519cdf7688a6b674329be4560ed56e0a72b91bbdeb9c882a987266eda970f7",
+    "research/step42205-auto-precision-calibration/run.py": "53309f913ca51bfcc241af3a9c232bae024cf3aa15bf3b7979588b20e5503912"
+  },
+  "config_manifest_sha": "431c308b9dbca1598170c2c4a4a0f0699580eb09b757131cd1e84001e8617624",
+  "reference_deep_prove": "f79de4324971855517f98f1bad96be33ed87d058",
+  "analysis_source": "c4c7d27d197505831191e7d318fbf321bd301ee9",
+  "runtime_note": "files hashes describe executed evaluation source. Later initial_fraction finite-extreme diagnostic repair leaves all other function ASTs and72 frozen estimates unchanged; see estimator-boundary-check.json."
+}

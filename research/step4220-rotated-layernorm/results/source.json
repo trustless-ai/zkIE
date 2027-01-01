@@ -1,0 +1,34 @@
+{
+  "full_inference_commit": "6e55b738d18459273b5ab0946cb787f1b3f50ae7",
+  "postprocess_and_final_tests_commit": "518070ff782119bfb7be2ad4034351055fe2d1c9",
+  "base": "b826cdb9e366107e0d7f33922f214a0df16ff1b0",
+  "branch": "step4220-rotated-layernorm",
+  "lease": "zkie-step4220-20261230",
+  "lease_limits": "exclusive cpuset0-63;192GiB RAM;80GiB disk;grant08:03:35+08 until11:04",
+  "research_threads": 1,
+  "full_result": "nine cases/108 blocks, exit0; native FP32 archived logits exact; floating equivalence assertions passed",
+  "research_tests": {
+    "passed": 22,
+    "failed": 0,
+    "skipped": 0
+  },
+  "production_changed": false,
+  "proof_generated": false,
+  "internal_evidence_root": "/data/zkie/zkie-step4220-evidence",
+  "head_timing_source_commit": "22dc24322540cc355400a78e9615e61bea8e35e5",
+  "postprocessor_hashes": {
+    "research/step4220-rotated-layernorm/contract_capacity.py": "f808b2257c9404618d8ea72a686f6e2bf2434699d735808c78115fa97acb2908",
+    "research/step4220-rotated-layernorm/capacity.py": "e293724d334f7ee7204ad589af92e4f576faf24973916f84b01483ae94fa76f4",
+    "research/step4220-rotated-layernorm/test_capacity.py": "bb99666cc09c496ca81e775eac177e6e39ecdec73366c8526569fbce4d5a1c28",
+    "research/step4220-rotated-layernorm/metrics.py": "f558967e5d82bc89ce781c07b10be7f36fcb8592f1bf8cc61989a9cae0d4224a",
+    "research/step4220-rotated-layernorm/test_metrics.py": "c212e219a53b38ea685bf7a3238e1395f62f37479cf614f4c63b6c8dc4d3eb83",
+    "research/step4220-rotated-layernorm/summarize.py": "2dd5027a82fb4c593f2c9f8201b84654743b902ce505a07111e8a416597f2843",
+    "research/step4220-rotated-layernorm/head_study.py": "8633396ba303e8e78648951f66af79595a7e00776b917356fa07753d6fd63f5e",
+    "research/step4220-rotated-layernorm/test_compute.py": "9ca26c0e6442b673d66123810c05d1d1a65c11e1508c0f44022e4ec5d71dc26d",
+    "research/step4220-rotated-layernorm/no_inverse.py": "4725e081759b09d3178acfb7ee13bc9f3f0450340c7974bf1bb1dc3e23f08fc9",
+    "research/step4220-rotated-layernorm/run.py": "57655220301ea382dac373a183905f3033e0435f2ad36c3b952c401f39e0b486",
+    "research/step4220-rotated-layernorm/test_math.py": "760e394a8764b142d75e27197c7abb4bca03e5ed906f02da49f58c6165df2cd0",
+    "research/step4220-rotated-layernorm/historical_compare.py": "b6819294d85f97a7e50cea02e812fe115047cb0c8a4520698cdf36cf3d9d890e"
+  },
+  "full_source_hashes_match_final": true
+}

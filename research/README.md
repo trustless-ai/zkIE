@@ -76,3 +76,40 @@ report.
 - [Shared offline utilities](common/README.md) and [current test entry-point map](step4219-architecture-numeric/REPRODUCE.md).
 
 - [Step 4.2.19.2 full-model numeric rotation research](step4219-numeric/REPORT.md): native 768-dimensional rotation, complete numeric control and residual ordering; no production adoption.
+
+- [Step 4.2.20 rotated normalization](step4220-rotated-layernorm/REPORT.md):
+  nine fixed full-model numerical cases, zero-channel RMS/static fusion without
+  runtime inverse LN, fused versus physically shared WTE, observed/static ranges;
+  Research only, no production adoption or new proof.
+
+- [Step 4.2.20.1 activation outliers](step42201-activation-outliers/REPORT.md): original GPT-2, 300 unique generated bases plus 72 paired controls, complete 12-layer FP32/integer traces, exact projection contributions and explicitly separated lens/causal interventions. Paired repetition disproves a token0-only width rule; no production change.
+
+- [Step4.2.20.2 unrotated residual precision](step42202-unrotated-residual/PLAN.md):
+  research-only signed25/Sqrt58 capacity, exact Q12 residual reordering and final
+  block probability precision comparisons; original shared Q12 WTE preserved.
+
+- [Step4.2.20.3 static channel reparameterization](step42203-static-channel-reparameterization/REPORT.md): unrotated Q12 numerical calibration/held-out study; K bias centering, inverse QK and VO static parameter transforms. No production adoption or proofs.
+
+- [Step4.2.20.4 unified orthogonal rotation](step42204-unified-rotation/REPORT.md):
+  fixed R1 residual basis plus head-local R2 QK / R3 VO; four-mode full-model
+  numeric comparison, shared WTE and separate static-capacity analysis. Research
+  only; no production contract or proof changes.
+- [Relocated research directory notes](step42204-unified-rotation/ARCHIVE-NOTES.md):
+  preserves former workspace stage descriptions; current organization is in
+  [common/README.md](common/README.md). Prior reports/source pins remain unchanged.
+
+- [Step4.2.20.5 automatic precision calibration](step42205-auto-precision-calibration/REPORT.md):
+  sequential24-case power-of-two Q/K/V calibration, frozen429-case R1 and R1R2R3
+  numerical comparisons, shared WTE and separate sufficient capacity bounds.
+  R1 retains5 held-out violations; combined rotation meets observed widths but
+  static closure and quality tradeoffs remain. Research only; no production
+  adoption or generated proofs.
+
+## Step 4.2.20.6 — Rotation ablation / static numeric capacity
+
+[Report](step42206-rotation-capacity/REPORT.md):48 calibration +405 historical
++24 new long holdouts,477 cases ×3 frozen modes. All observed QKV/residual targets
+pass; R1/R1R2/R1R2R3 retain21/28/28 Q24 Ports. Static capacity remains unclosed;
+R3 improves one last-layer61-bit admission case but quality trades off.93 research
+tests, no production changes/proofs. Lease overrun37m08s recorded; manager later
+confirmed RELEASED. [Reproduce](step42206-rotation-capacity/REPRODUCE.md).

@@ -1,0 +1,1986 @@
+{
+  "rule": "highest Q12..Q24 with signed29/29/28 and predeclared15/16 calibration margin; no held-out fitting",
+  "calibration": [
+    "prose-002",
+    "prose-005",
+    "prose-043",
+    "prose-046",
+    "code-002",
+    "code-005",
+    "code-043",
+    "code-046",
+    "numbers-002",
+    "numbers-005",
+    "numbers-043",
+    "numbers-046",
+    "multilingual-002",
+    "multilingual-005",
+    "multilingual-043",
+    "multilingual-046",
+    "random-002",
+    "random-005",
+    "random-043",
+    "random-046",
+    "repeated-002",
+    "repeated-005",
+    "repeated-043",
+    "repeated-046"
+  ],
+  "layers": [
+    {
+      "mode": "r1",
+      "layer": 0,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 8.364321687364933,
+          "initial_fraction_bits": 24,
+          "calibration_min": -140330910,
+          "calibration_max": 132835361,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -140330910,
+              "max": 132835361,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 10.75292652766476,
+          "initial_fraction_bits": 24,
+          "calibration_min": -159280042,
+          "calibration_max": 180400501,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -159280042,
+              "max": 180400501,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 3.5933631875096017,
+          "initial_fraction_bits": 24,
+          "calibration_min": -43716387,
+          "calibration_max": 60272957,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -43716387,
+              "max": 60272957,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 24,
+        "v": 24,
+        "score": 51,
+        "softmax_shift": 37,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 23.97976629016921
+    },
+    {
+      "mode": "r1",
+      "layer": 1,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 9.384858860885485,
+          "initial_fraction_bits": 24,
+          "calibration_min": -157497569,
+          "calibration_max": 144153976,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -157497569,
+              "max": 144153976,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 9.96141444693125,
+          "initial_fraction_bits": 24,
+          "calibration_min": -167151141,
+          "calibration_max": 160876199,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -167151141,
+              "max": 160876199,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 5.04448560023871,
+          "initial_fraction_bits": 24,
+          "calibration_min": -83861382,
+          "calibration_max": 84665404,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -83861382,
+              "max": 84665404,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 24,
+        "v": 24,
+        "score": 51,
+        "softmax_shift": 37,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 23.96103720087558
+    },
+    {
+      "mode": "r1",
+      "layer": 2,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 14.546041266648036,
+          "initial_fraction_bits": 24,
+          "calibration_min": -230155357,
+          "calibration_max": 244039485,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -230155357,
+              "max": 244039485,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 14.59703172335782,
+          "initial_fraction_bits": 24,
+          "calibration_min": -244900968,
+          "calibration_max": 230284408,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -244900968,
+              "max": 230284408,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 5.356465367367985,
+          "initial_fraction_bits": 24,
+          "calibration_min": -89906404,
+          "calibration_max": 69495825,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -89906404,
+              "max": 69495825,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 24,
+        "v": 24,
+        "score": 51,
+        "softmax_shift": 37,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 23.865758473984897
+    },
+    {
+      "mode": "r1",
+      "layer": 3,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 12.501805082439635,
+          "initial_fraction_bits": 24,
+          "calibration_min": -176648507,
+          "calibration_max": 209768120,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -176648507,
+              "max": 209768120,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 29,
+          "real_maxabs": 21.924662076023107,
+          "initial_fraction_bits": 23,
+          "calibration_min": -179927108,
+          "calibration_max": 183927124,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -359781783,
+              "max": 367805762,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -179927108,
+              "max": 183927124,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 4.165982716123124,
+          "initial_fraction_bits": 24,
+          "calibration_min": -68769260,
+          "calibration_max": 69854476,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -68769260,
+              "max": 69854476,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 23,
+        "v": 24,
+        "score": 50,
+        "softmax_shift": 36,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 23.78565778490156
+    },
+    {
+      "mode": "r1",
+      "layer": 4,
+      "ports": [
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 29,
+          "real_maxabs": 16.781075255109773,
+          "initial_fraction_bits": 23,
+          "calibration_min": -140776389,
+          "calibration_max": 124899828,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -281474681,
+              "max": 249761753,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -140776389,
+              "max": 124899828,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 22,
+          "weight_fraction_bits": 10,
+          "target_signed_bits": 29,
+          "real_maxabs": 33.06017282317176,
+          "initial_fraction_bits": 22,
+          "calibration_min": -138653806,
+          "calibration_max": 119724025,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -554623080,
+              "max": 478984244,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -277308138,
+              "max": 239415605,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 22,
+              "weight_fraction_bits": 10,
+              "min": -138653806,
+              "max": 119724025,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 4.038019144098776,
+          "initial_fraction_bits": 24,
+          "calibration_min": -67734926,
+          "calibration_max": 59363621,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -67734926,
+              "max": 59363621,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 23,
+        "k": 22,
+        "v": 24,
+        "score": 48,
+        "softmax_shift": 34,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 23.927403942216188
+    },
+    {
+      "mode": "r1",
+      "layer": 5,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 13.24942127199509,
+          "initial_fraction_bits": 24,
+          "calibration_min": -221263024,
+          "calibration_max": 222236269,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -221263024,
+              "max": 222236269,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 29,
+          "real_maxabs": 17.550993260882972,
+          "initial_fraction_bits": 23,
+          "calibration_min": -147246470,
+          "calibration_max": 146261514,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -294476489,
+              "max": 292586454,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -147246470,
+              "max": 146261514,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 6.74864501074517,
+          "initial_fraction_bits": 24,
+          "calibration_min": -89868509,
+          "calibration_max": 113192126,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -89868509,
+              "max": 113192126,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 23,
+        "v": 24,
+        "score": 50,
+        "softmax_shift": 36,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 23.860974801238626
+    },
+    {
+      "mode": "r1",
+      "layer": 6,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 12.912286050030316,
+          "initial_fraction_bits": 24,
+          "calibration_min": -216700116,
+          "calibration_max": 184608730,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -216700116,
+              "max": 184608730,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 29,
+          "real_maxabs": 16.977689632940745,
+          "initial_fraction_bits": 23,
+          "calibration_min": -142352522,
+          "calibration_max": 127457046,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -284845707,
+              "max": 254831310,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -142352522,
+              "max": 127457046,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 6.120521041819684,
+          "initial_fraction_bits": 24,
+          "calibration_min": -77219831,
+          "calibration_max": 102698189,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -77219831,
+              "max": 102698189,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 23,
+        "v": 24,
+        "score": 50,
+        "softmax_shift": 36,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 23.878817356191576
+    },
+    {
+      "mode": "r1",
+      "layer": 7,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 13.607229274131182,
+          "initial_fraction_bits": 24,
+          "calibration_min": -228296782,
+          "calibration_max": 186379734,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -228296782,
+              "max": 186379734,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 29,
+          "real_maxabs": 16.663710479043214,
+          "initial_fraction_bits": 23,
+          "calibration_min": -133299564,
+          "calibration_max": 139740737,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -266619577,
+              "max": 279607787,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -133299564,
+              "max": 139740737,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 6.952299076197873,
+          "initial_fraction_bits": 24,
+          "calibration_min": -116627215,
+          "calibration_max": 85887845,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -116627215,
+              "max": 85887845,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 23,
+        "v": 24,
+        "score": 50,
+        "softmax_shift": 36,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 23.9128618366085
+    },
+    {
+      "mode": "r1",
+      "layer": 8,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 12.628936022841867,
+          "initial_fraction_bits": 24,
+          "calibration_min": -211849278,
+          "calibration_max": 175712051,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -211849278,
+              "max": 175712051,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 29,
+          "real_maxabs": 15.711196387295463,
+          "initial_fraction_bits": 24,
+          "calibration_min": -127666806,
+          "calibration_max": 131795234,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -255229278,
+              "max": 263626293,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -127666806,
+              "max": 131795234,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 6.079486976551528,
+          "initial_fraction_bits": 24,
+          "calibration_min": -101731591,
+          "calibration_max": 101996518,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -101731591,
+              "max": 101996518,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 23,
+        "v": 24,
+        "score": 50,
+        "softmax_shift": 36,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 23.95042715081945
+    },
+    {
+      "mode": "r1",
+      "layer": 9,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 14.662616252066998,
+          "initial_fraction_bits": 24,
+          "calibration_min": -245976950,
+          "calibration_max": 163605498,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -245976950,
+              "max": 163605498,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 29,
+          "real_maxabs": 15.32949037609348,
+          "initial_fraction_bits": 24,
+          "calibration_min": -128606148,
+          "calibration_max": 103596360,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -257200114,
+              "max": 207188685,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -128606148,
+              "max": 103596360,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 28,
+          "real_maxabs": 8.439705869201198,
+          "initial_fraction_bits": 23,
+          "calibration_min": -63725107,
+          "calibration_max": 70815280,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -127352199,
+              "max": 141586903,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -63725107,
+              "max": 70815280,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 23,
+        "v": 23,
+        "score": 50,
+        "softmax_shift": 36,
+        "probability": 15,
+        "context": 38,
+        "projection": 50,
+        "residual_shift": 38
+      },
+      "seconds": 23.94957359926775
+    },
+    {
+      "mode": "r1",
+      "layer": 10,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 13.080185579760965,
+          "initial_fraction_bits": 24,
+          "calibration_min": -175172578,
+          "calibration_max": 219507102,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -175172578,
+              "max": 219507102,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 13.140029191889314,
+          "initial_fraction_bits": 24,
+          "calibration_min": -220423496,
+          "calibration_max": 186420887,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -220423496,
+              "max": 186420887,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 28,
+          "real_maxabs": 9.433916345422958,
+          "initial_fraction_bits": 23,
+          "calibration_min": -75258499,
+          "calibration_max": 79115469,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -150599696,
+              "max": 158286695,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -75258499,
+              "max": 79115469,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 24,
+        "v": 23,
+        "score": 51,
+        "softmax_shift": 37,
+        "probability": 15,
+        "context": 38,
+        "projection": 50,
+        "residual_shift": 38
+      },
+      "seconds": 24.108042753767222
+    },
+    {
+      "mode": "r1",
+      "layer": 11,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 11.622122534898637,
+          "initial_fraction_bits": 24,
+          "calibration_min": -153292120,
+          "calibration_max": 194977548,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -153292120,
+              "max": 194977548,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 8.256676235848088,
+          "initial_fraction_bits": 24,
+          "calibration_min": -138510189,
+          "calibration_max": 134306167,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -138510189,
+              "max": 134306167,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 28,
+          "real_maxabs": 13.593049225834214,
+          "initial_fraction_bits": 23,
+          "calibration_min": -113672269,
+          "calibration_max": 114028353,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -227420984,
+              "max": 228070319,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -113672269,
+              "max": 114028353,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 24,
+        "v": 23,
+        "score": 51,
+        "softmax_shift": 37,
+        "probability": 12,
+        "context": 35,
+        "projection": 47,
+        "residual_shift": 35
+      },
+      "seconds": 24.056610822677612
+    },
+    {
+      "mode": "r1r2r3",
+      "layer": 0,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 8.22435402045598,
+          "initial_fraction_bits": 24,
+          "calibration_min": -138010170,
+          "calibration_max": 128223816,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -138010170,
+              "max": 128223816,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 12.893545329534968,
+          "initial_fraction_bits": 24,
+          "calibration_min": -216388154,
+          "calibration_max": 209903436,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -216388154,
+              "max": 209903436,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 1.9002147380676733,
+          "initial_fraction_bits": 24,
+          "calibration_min": -30377845,
+          "calibration_max": 31947128,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -30377845,
+              "max": 31947128,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 24,
+        "v": 24,
+        "score": 51,
+        "softmax_shift": 37,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 24.015767822042108
+    },
+    {
+      "mode": "r1r2r3",
+      "layer": 1,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 6.227111042973262,
+          "initial_fraction_bits": 24,
+          "calibration_min": -95088464,
+          "calibration_max": 104477054,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -95088464,
+              "max": 104477054,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 9.995392975914218,
+          "initial_fraction_bits": 24,
+          "calibration_min": -162574844,
+          "calibration_max": 167684128,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -162574844,
+              "max": 167684128,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 2.4844577370228387,
+          "initial_fraction_bits": 24,
+          "calibration_min": -40306188,
+          "calibration_max": 41700351,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -40306188,
+              "max": 41700351,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 24,
+        "v": 24,
+        "score": 51,
+        "softmax_shift": 37,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 23.991307412739843
+    },
+    {
+      "mode": "r1r2r3",
+      "layer": 2,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 13.557355391392068,
+          "initial_fraction_bits": 24,
+          "calibration_min": -163011216,
+          "calibration_max": 227449664,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -163011216,
+              "max": 227449664,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 29,
+          "real_maxabs": 21.202269859554068,
+          "initial_fraction_bits": 23,
+          "calibration_min": -177843878,
+          "calibration_max": 164311211,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -355695641,
+              "max": 328654869,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -177843878,
+              "max": 164311211,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 4.320997930244297,
+          "initial_fraction_bits": 24,
+          "calibration_min": -62435863,
+          "calibration_max": 72515543,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -62435863,
+              "max": 72515543,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 23,
+        "v": 24,
+        "score": 50,
+        "softmax_shift": 36,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 23.866429614368826
+    },
+    {
+      "mode": "r1r2r3",
+      "layer": 3,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 9.409372950510951,
+          "initial_fraction_bits": 24,
+          "calibration_min": -147183990,
+          "calibration_max": 157908310,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -147183990,
+              "max": 157908310,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 29,
+          "real_maxabs": 23.656216583589316,
+          "initial_fraction_bits": 23,
+          "calibration_min": -198448215,
+          "calibration_max": 178576362,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -396895823,
+              "max": 357138352,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -198448215,
+              "max": 178576362,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 3.324328196986964,
+          "initial_fraction_bits": 24,
+          "calibration_min": -55735957,
+          "calibration_max": 55455574,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -55735957,
+              "max": 55455574,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 23,
+        "v": 24,
+        "score": 50,
+        "softmax_shift": 36,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 23.90944224782288
+    },
+    {
+      "mode": "r1r2r3",
+      "layer": 4,
+      "ports": [
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 29,
+          "real_maxabs": 15.1521340460806,
+          "initial_fraction_bits": 24,
+          "calibration_min": -116332813,
+          "calibration_max": 127102718,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -232688663,
+              "max": 254272036,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -116332813,
+              "max": 127102718,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 22,
+          "weight_fraction_bits": 10,
+          "target_signed_bits": 29,
+          "real_maxabs": 40.44365229422546,
+          "initial_fraction_bits": 22,
+          "calibration_min": -153404386,
+          "calibration_max": 169608513,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -613518759,
+              "max": 678513124,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -306681069,
+              "max": 339276382,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 22,
+              "weight_fraction_bits": 10,
+              "min": -153404386,
+              "max": 169608513,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 4.1341504146899,
+          "initial_fraction_bits": 24,
+          "calibration_min": -62060178,
+          "calibration_max": 69320025,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -62060178,
+              "max": 69320025,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 23,
+        "k": 22,
+        "v": 24,
+        "score": 48,
+        "softmax_shift": 34,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 24.163782516960055
+    },
+    {
+      "mode": "r1r2r3",
+      "layer": 5,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 11.621650138648741,
+          "initial_fraction_bits": 24,
+          "calibration_min": -184404662,
+          "calibration_max": 194964445,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -184404662,
+              "max": 194964445,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 13.477283904379178,
+          "initial_fraction_bits": 24,
+          "calibration_min": -226103013,
+          "calibration_max": 187937942,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -226103013,
+              "max": 187937942,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 5.450342397338087,
+          "initial_fraction_bits": 24,
+          "calibration_min": -73830781,
+          "calibration_max": 91450979,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -73830781,
+              "max": 91450979,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 24,
+        "v": 24,
+        "score": 51,
+        "softmax_shift": 37,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 23.894608677830547
+    },
+    {
+      "mode": "r1r2r3",
+      "layer": 6,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 9.43323984739072,
+          "initial_fraction_bits": 24,
+          "calibration_min": -146082327,
+          "calibration_max": 158209468,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -146082327,
+              "max": 158209468,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 29,
+          "real_maxabs": 15.163209460680141,
+          "initial_fraction_bits": 24,
+          "calibration_min": -96965738,
+          "calibration_max": 127216407,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -193995868,
+              "max": 254402867,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -96965738,
+              "max": 127216407,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 5.749461652127702,
+          "initial_fraction_bits": 24,
+          "calibration_min": -74132182,
+          "calibration_max": 96448036,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -74132182,
+              "max": 96448036,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 23,
+        "v": 24,
+        "score": 50,
+        "softmax_shift": 36,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 24.00275253225118
+    },
+    {
+      "mode": "r1r2r3",
+      "layer": 7,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 9.486218195024241,
+          "initial_fraction_bits": 24,
+          "calibration_min": -151826341,
+          "calibration_max": 159122575,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -151826341,
+              "max": 159122575,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 11.703817875710763,
+          "initial_fraction_bits": 24,
+          "calibration_min": -196431271,
+          "calibration_max": 170105616,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -196431271,
+              "max": 170105616,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 5.73864568560334,
+          "initial_fraction_bits": 24,
+          "calibration_min": -82884508,
+          "calibration_max": 96317384,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -82884508,
+              "max": 96317384,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 24,
+        "v": 24,
+        "score": 51,
+        "softmax_shift": 37,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 23.873007505200803
+    },
+    {
+      "mode": "r1r2r3",
+      "layer": 8,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 8.040345665396273,
+          "initial_fraction_bits": 24,
+          "calibration_min": -129584877,
+          "calibration_max": 134773963,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -129584877,
+              "max": 134773963,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 12.08662314871062,
+          "initial_fraction_bits": 24,
+          "calibration_min": -162276715,
+          "calibration_max": 202760408,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -162276715,
+              "max": 202760408,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 28,
+          "real_maxabs": 6.386956845418908,
+          "initial_fraction_bits": 24,
+          "calibration_min": -107185099,
+          "calibration_max": 89438205,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -107185099,
+              "max": 89438205,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 24,
+        "v": 24,
+        "score": 51,
+        "softmax_shift": 37,
+        "probability": 15,
+        "context": 39,
+        "projection": 51,
+        "residual_shift": 39
+      },
+      "seconds": 24.024839255027473
+    },
+    {
+      "mode": "r1r2r3",
+      "layer": 9,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 8.03811071576454,
+          "initial_fraction_bits": 24,
+          "calibration_min": -126259584,
+          "calibration_max": 134887824,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -126259584,
+              "max": 134887824,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 12.906241105093613,
+          "initial_fraction_bits": 24,
+          "calibration_min": -216542447,
+          "calibration_max": 189223498,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -216542447,
+              "max": 189223498,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 28,
+          "real_maxabs": 7.531781920844755,
+          "initial_fraction_bits": 24,
+          "calibration_min": -60245096,
+          "calibration_max": 63190906,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -120474570,
+              "max": 126342132,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -60245096,
+              "max": 63190906,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 24,
+        "v": 23,
+        "score": 51,
+        "softmax_shift": 37,
+        "probability": 15,
+        "context": 38,
+        "projection": 50,
+        "residual_shift": 38
+      },
+      "seconds": 24.04259508708492
+    },
+    {
+      "mode": "r1r2r3",
+      "layer": 10,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 8.25810014231284,
+          "initial_fraction_bits": 24,
+          "calibration_min": -132804520,
+          "calibration_max": 138544435,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -132804520,
+              "max": 138544435,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 10.876221718232197,
+          "initial_fraction_bits": 24,
+          "calibration_min": -182491377,
+          "calibration_max": 159718226,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -182491377,
+              "max": 159718226,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 23,
+          "weight_fraction_bits": 11,
+          "target_signed_bits": 28,
+          "real_maxabs": 8.503031079145133,
+          "initial_fraction_bits": 23,
+          "calibration_min": -63694509,
+          "calibration_max": 71348756,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -127424009,
+              "max": 142682769,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -63694509,
+              "max": 71348756,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 24,
+        "v": 23,
+        "score": 51,
+        "softmax_shift": 37,
+        "probability": 15,
+        "context": 38,
+        "projection": 50,
+        "residual_shift": 38
+      },
+      "seconds": 24.097390867304057
+    },
+    {
+      "mode": "r1r2r3",
+      "layer": 11,
+      "ports": [
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 9.209354779620533,
+          "initial_fraction_bits": 24,
+          "calibration_min": -154516210,
+          "calibration_max": 151668357,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -154516210,
+              "max": 151668357,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 24,
+          "weight_fraction_bits": 12,
+          "target_signed_bits": 29,
+          "real_maxabs": 9.682183188106643,
+          "initial_fraction_bits": 24,
+          "calibration_min": -117448221,
+          "calibration_max": 162442212,
+          "margin_limit": 251658239,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -117448221,
+              "max": 162442212,
+              "accepted": true
+            }
+          ]
+        },
+        {
+          "fraction_bits": 22,
+          "weight_fraction_bits": 10,
+          "target_signed_bits": 28,
+          "real_maxabs": 18.501607601335103,
+          "initial_fraction_bits": 22,
+          "calibration_min": -77565241,
+          "calibration_max": 65261401,
+          "margin_limit": 125829119,
+          "attempts": [
+            {
+              "fraction_bits": 24,
+              "weight_fraction_bits": 12,
+              "min": -310395165,
+              "max": 260962391,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 23,
+              "weight_fraction_bits": 11,
+              "min": -155179908,
+              "max": 130467540,
+              "accepted": false
+            },
+            {
+              "fraction_bits": 22,
+              "weight_fraction_bits": 10,
+              "min": -77565241,
+              "max": 65261401,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "derived": {
+        "q": 24,
+        "k": 24,
+        "v": 22,
+        "score": 51,
+        "softmax_shift": 37,
+        "probability": 12,
+        "context": 34,
+        "projection": 46,
+        "residual_shift": 34
+      },
+      "seconds": 24.143131305929273
+    }
+  ],
+  "production_changed": false
+}

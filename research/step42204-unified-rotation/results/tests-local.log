@@ -1,0 +1,124 @@
+COMMAND python3 -m unittest discover -s research/step4218-numeric-census -p test_*.py -v
+test_batched_wide_dot (test_numeric.NumericTests.test_batched_wide_dot) ... ok
+test_exact_dot_large_signed (test_numeric.NumericTests.test_exact_dot_large_signed) ... ok
+test_ln_matches_original (test_numeric.NumericTests.test_ln_matches_original) ... ok
+test_partial_bucket_embedding_and_zero_padding (test_numeric.NumericTests.test_partial_bucket_embedding_and_zero_padding) ... ok
+test_signed_ties (test_numeric.NumericTests.test_signed_ties) ... ok
+test_softmax_causal_and_sum (test_numeric.NumericTests.test_softmax_causal_and_sum) ... ok
+test_wide_no_wrap (test_numeric.NumericTests.test_wide_no_wrap) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.041s
+
+OK
+EXIT 0
+COMMAND python3 -m unittest discover -s research/step4219-numeric -p test_*.py -v
+test_generalized_centering_and_affine_fusion (test_numeric.NumericTests.test_generalized_centering_and_affine_fusion) ... ok
+test_inverse_and_norm (test_numeric.NumericTests.test_inverse_and_norm) ... ok
+test_native_orthogonality (test_numeric.NumericTests.test_native_orthogonality) ... ok
+test_not_ordinary_layernorm_equivariant (test_numeric.NumericTests.test_not_ordinary_layernorm_equivariant) ... ok
+test_precision_conversion (test_numeric.NumericTests.test_precision_conversion) ... ok
+test_quantization_not_exact_change_of_basis (test_numeric.NumericTests.test_quantization_not_exact_change_of_basis) ... ok
+test_tied_head_rotation_identity (test_numeric.NumericTests.test_tied_head_rotation_identity) ... ok
+test_ties_and_integer_translation (test_numeric.NumericTests.test_ties_and_integer_translation) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.059s
+
+OK
+EXIT 0
+COMMAND python3 -m unittest discover -s research/step4220-rotated-layernorm -p test_*.py -v
+test_encoded_linear_bounds (test_capacity.CapacityTests.test_encoded_linear_bounds) ... ok
+test_exact_root_ceiling (test_capacity.CapacityTests.test_exact_root_ceiling) ... ok
+test_static_width_and_epsilon (test_capacity.CapacityTests.test_static_width_and_epsilon) ... ok
+test_weighted_bound_and_wide_arithmetic (test_capacity.CapacityTests.test_weighted_bound_and_wide_arithmetic) ... ok
+test_exact_reference_and_floor (test_compute.ComputeTests.test_exact_reference_and_floor) ... ok
+test_head_same_embedding (test_compute.ComputeTests.test_head_same_embedding) ... ok
+test_wide_reference_no_wrap (test_compute.ComputeTests.test_wide_reference_no_wrap) ... ok
+test_wrong_shape (test_compute.ComputeTests.test_wrong_shape) ... ok
+test_zero_and_channel_zero_only (test_compute.ComputeTests.test_zero_and_channel_zero_only) ... ok
+test_centering_and_variance_use_768 (test_math.RotatedMath.test_centering_and_variance_use_768) ... ok
+test_fused_linear_and_residual_basis (test_math.RotatedMath.test_fused_linear_and_residual_basis) ... ok
+test_logits_common_shift_metrics (test_math.RotatedMath.test_logits_common_shift_metrics) ... ok
+test_native_dimension_orthogonality_and_direction (test_math.RotatedMath.test_native_dimension_orthogonality_and_direction) ... ok
+test_scheme_a_constants_and_zero_guard (test_math.RotatedMath.test_scheme_a_constants_and_zero_guard) ... ok
+test_shared_embedding_head_requires_affine (test_math.RotatedMath.test_shared_embedding_head_requires_affine) ... ok
+test_signed_translation_ties_and_neighbors (test_math.RotatedMath.test_signed_translation_ties_and_neighbors) ... ok
+test_center_direct (test_metrics.MetricsTests.test_center_direct) ... ok
+test_common_offset_preserves_probabilities_not_raw_error (test_metrics.MetricsTests.test_common_offset_preserves_probabilities_not_raw_error) ... ok
+test_large_logit_range_kl_no_log_zero (test_metrics.MetricsTests.test_large_logit_range_kl_no_log_zero) ... ok
+test_reject_invalid (test_metrics.MetricsTests.test_reject_invalid) ... ok
+test_saved_artifacts_and_pins (test_metrics.MetricsTests.test_saved_artifacts_and_pins) ... ok
+test_stable_tie_ranking (test_metrics.MetricsTests.test_stable_tie_ranking) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.079s
+
+OK
+EXIT 0
+COMMAND python3 -m unittest discover -s research/step42201-activation-outliers -p test_*.py -v
+test_centered_error_removes_only_common_shift (test_research.Tests.test_centered_error_removes_only_common_shift) ... ok
+test_exact_contributions_and_cancellation (test_research.Tests.test_exact_contributions_and_cancellation) ... ok
+test_fixture_count_unique_and_pairs (test_research.Tests.test_fixture_count_unique_and_pairs) ... ok
+test_fp_accumulation_bound (test_research.Tests.test_fp_accumulation_bound) ... ok
+test_incorrect_reconstruction_rejected (test_research.Tests.test_incorrect_reconstruction_rejected) ... ok
+test_native_rotation_roundtrip (test_research.Tests.test_native_rotation_roundtrip) ... ok
+test_wide_reference_and_signed_ties (test_research.Tests.test_wide_reference_and_signed_ties) ... ok
+test_width_boundaries (test_research.Tests.test_width_boundaries) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.030s
+
+OK
+EXIT 0
+COMMAND python3 -m unittest discover -s research/step42202-unrotated-residual -p test_*.py -v
+test_bucket_and_width_cross_product (test_range_slots.RangeSlotTests.test_bucket_and_width_cross_product) ... ok
+test_domains_and_key_counts (test_range_slots.RangeSlotTests.test_domains_and_key_counts) ... ok
+test_published_csv_matches_generator (test_range_slots.RangeSlotTests.test_published_csv_matches_generator) ... ok
+test_candidate_precision_is_explicit_and_bound_to_table (test_research.Tests.test_candidate_precision_is_explicit_and_bound_to_table) ... ok
+test_ln_energy_bound_covers_exact_affine_projection (test_research.Tests.test_ln_energy_bound_covers_exact_affine_projection) ... ok
+test_mean_variance_identity (test_research.Tests.test_mean_variance_identity) ... ok
+test_normalize_bound (test_research.Tests.test_normalize_bound) ... ok
+test_original_block_all_saved_intermediates (test_research.Tests.test_original_block_all_saved_intermediates) ... ok
+test_signed_half_offset (test_research.Tests.test_signed_half_offset) ... ok
+test_softmax_instance_scales (test_research.Tests.test_softmax_instance_scales) ... ok
+test_static_capacity_and_conversion_guards (test_research.Tests.test_static_capacity_and_conversion_guards) ... ok
+test_translation_signed_ties_boundaries (test_research.Tests.test_translation_signed_ties_boundaries) ... ok
+test_wide_add_is_not_i64_wrap (test_research.Tests.test_wide_add_is_not_i64_wrap) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.197s
+
+OK
+EXIT 0
+COMMAND python3 -m unittest discover -s research/step42203-static-channel-reparameterization -p test_*.py -v
+test_bias_rne_ties_are_not_arbitrary_integer_translation (test_research.Tests.test_bias_rne_ties_are_not_arbitrary_integer_translation) ... ok
+test_center_lattice (test_research.Tests.test_center_lattice) ... ok
+test_half_ties_translation (test_research.Tests.test_half_ties_translation) ... ok
+test_power_scaling_is_not_integer_identity (test_research.Tests.test_power_scaling_is_not_integer_identity) ... ok
+test_real_inverse_algebra (test_research.Tests.test_real_inverse_algebra) ... ok
+test_shared_metric_schema_adapter (test_research.Tests.test_shared_metric_schema_adapter) ... ok
+test_signed_boundary (test_research.Tests.test_signed_boundary) ... ok
+test_softmax_integer_translation_and_mask (test_research.Tests.test_softmax_integer_translation_and_mask) ... ok
+test_vo_only_necessary_channels (test_research.Tests.test_vo_only_necessary_channels) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.024s
+
+OK
+EXIT 0
+COMMAND python3 -m unittest discover -s research/step42204-unified-rotation -p test_*.py -v
+test_final_shared_float_identity (test_rotation.RotationTests.test_final_shared_float_identity) ... ok
+test_fixed_shards_and_metric (test_rotation.RotationTests.test_fixed_shards_and_metric) ... ok
+test_orthogonal_mean_axis (test_rotation.RotationTests.test_orthogonal_mean_axis) ... ok
+test_qk_and_vo_heads (test_rotation.RotationTests.test_qk_and_vo_heads) ... ok
+test_quantization_rejects (test_rotation.RotationTests.test_quantization_rejects) ... ok
+test_signed_ties_and_wide (test_rotation.RotationTests.test_signed_ties_and_wide) ... ok
+test_static_energy_bound (test_rotation.RotationTests.test_static_energy_bound) ... ok
+test_zero_rms_wide (test_rotation.RotationTests.test_zero_rms_wide) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.066s
+
+OK
+EXIT 0

@@ -1,0 +1,16 @@
+{
+  "cases": 381,
+  "blocks": 4572,
+  "active_tokens": 42452,
+  "extra_final_block_variants": 1143,
+  "old_hidden_elements": 391237632,
+  "normalization_budget_checked": true,
+  "baseline_reused": 43,
+  "residual_equality_elements": 978094080,
+  "range_rows": 382524,
+  "final_vocab_comparisons": 3048,
+  "source": "759c8fd7024b4ea84277f85f82a32c19480ec80957d89a251f886b680a18c41a",
+  "all_exact_checks": true,
+  "token0_exact_across_four_precisions": true,
+  "note": "case quantiles use all elements with float64 interpolation/display; maxima of case quantiles are not pooled quantiles; no padded proof/model run"
+}

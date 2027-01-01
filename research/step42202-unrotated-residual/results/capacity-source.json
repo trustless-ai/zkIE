@@ -1,0 +1,6 @@
+{
+  "weights": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+  "script": "6ae1f4671d3b90faa08487594274fa79d38cb0d2c69e329643eee2d77068f4b6",
+  "center": 9223372034707292160,
+  "condition": "all input and upstream ranges must be independently enforced; interval failure is not impossibility"
+}

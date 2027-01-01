@@ -1,0 +1,40 @@
+{
+  "cases": 429,
+  "modes": [
+    "baseline",
+    "remove_bias",
+    "center",
+    "qk_pow2",
+    "qk_real",
+    "qk_vo"
+  ],
+  "new_first_ids": 48,
+  "new_first_ids_disjoint_from_old": true,
+  "all_case_config_hashes_match_frozen": true,
+  "numeric_contract_failures": {
+    "normalization_fits": 0,
+    "score_contract": 0,
+    "c_contract": 0,
+    "delta_nonpositive": 0
+  },
+  "frozen_calibration_ranges_replayed_exactly": true,
+  "blocks": 30888,
+  "changed_hidden_elements": {
+    "baseline": 0,
+    "remove_bias": 0,
+    "center": 0,
+    "qk_pow2": 334948471,
+    "qk_real": 339301746,
+    "qk_vo": 335943176
+  },
+  "checked_translation_probability_elements": {
+    "baseline": 0,
+    "remove_bias": 112551120,
+    "center": 112551120,
+    "qk_pow2": 0,
+    "qk_real": 0,
+    "qk_vo": 0
+  },
+  "scope": "active numeric tensors; no production padded graph or proof",
+  "quantiles": "maximum of per-case quantiles, not pooled quantiles"
+}

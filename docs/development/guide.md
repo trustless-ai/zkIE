@@ -256,3 +256,9 @@ historical evidence. Shared offline numerical/fixture/benchmark utilities belong
 in research/common, never a production export. Compare old saved proofs with the
 new verifier for organization-only changes; keep numeric research results and
 production acceptance in separate reports/commits.
+
+For offline numerical research, reuse `research/common` directly for loading,
+wide integer arithmetic, fixed datasets and metrics. Stage-specific transforms
+and configurations stay in their experiment directory. Preserve old commands
+with thin compatibility imports and retain historical source pins. Keep stage
+results in the research index, not the formal architecture specification.

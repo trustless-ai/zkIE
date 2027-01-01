@@ -1,0 +1,3 @@
+Plotting-only failure: shared Python lacks matplotlib; no inference failed.
+Generated unchanged plots.py locally in isolated Python3.14 / matplotlib3.11.2 / numpy2.6.0 from completed CSVs, then copied two PNGs into aggregate/.
+Resume unchanged evidence.py; no inference, calibration, review or capacity rerun.

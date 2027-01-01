@@ -1,0 +1,17 @@
+test_candidate_precision_is_explicit_and_bound_to_table (test_research.Tests.test_candidate_precision_is_explicit_and_bound_to_table) ... ok
+test_ln_energy_bound_covers_exact_affine_projection (test_research.Tests.test_ln_energy_bound_covers_exact_affine_projection) ... ok
+test_mean_variance_identity (test_research.Tests.test_mean_variance_identity) ... ok
+test_normalize_bound (test_research.Tests.test_normalize_bound) ... ok
+test_original_block_all_saved_intermediates (test_research.Tests.test_original_block_all_saved_intermediates) ... ok
+test_signed_half_offset (test_research.Tests.test_signed_half_offset) ... ok
+test_softmax_instance_scales (test_research.Tests.test_softmax_instance_scales) ... ok
+test_static_capacity_and_conversion_guards (test_research.Tests.test_static_capacity_and_conversion_guards) ... ok
+test_translation_signed_ties_boundaries (test_research.Tests.test_translation_signed_ties_boundaries) ... ok
+test_wide_add_is_not_i64_wrap (test_research.Tests.test_wide_add_is_not_i64_wrap) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.230s
+
+OK
+
+EXIT 0 WALL 0.3165793679654598

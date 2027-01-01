@@ -1,0 +1,180 @@
+{
+  "analysis_sha": "94c06223aee9b7dac784f8acfe924023ec92fa37",
+  "static_and_common_tests_sha": "b7f571ffc69e3a34874a39b33e3e4910aace3e1a",
+  "unchanged_static_and_common_sources_verified": true,
+  "sources": {
+    "research/step42203-static-channel-reparameterization/shared.py": "892aaa9ea6bc7f0e4359af860dfd10a7a20cd8aa6996656996369a94f0aceb73",
+    "research/step42203-static-channel-reparameterization/analyze.py": "8e910041ece41dfed50386fc800d35f9b1b7c8ec930fad5e152b95192f6607b8",
+    "research/step42203-static-channel-reparameterization/plots.py": "5fee638c897e5e38180086249b6a4007a1614ac414c76b6e843717f5d72d6b19",
+    "research/step42203-static-channel-reparameterization/test_research.py": "2485f1122069bbeab28dc47d95be25ddccfffbe5199ecca87bdeb445232d29d5",
+    "research/step42203-static-channel-reparameterization/static.py": "b755df6cc8a1a3e2f5e97bf070929b01bfdaa4087cd404ad72c8773d0a56bf67",
+    "research/step42203-static-channel-reparameterization/calibrate.py": "304f47e077f1e553f2afeb377f5f709fa3e52df4debed9536267127e9d341e65",
+    "research/step42203-static-channel-reparameterization/prepare.py": "7272a3fc0033cefce16b4d76da8decfb5025f5ad564df05b971c73bde9dfc580",
+    "research/step42203-static-channel-reparameterization/run.py": "5c91ef717b192a3432d2a45b894c46109bdc7a3ef49f20add5958d64acfc1254",
+    "research/common/analyze_model_logs.py": "888a70f8f381dc2221df029cc8fc013485f31adc2539d85a23d7993eb5d9013f",
+    "research/common/numeric.py": "b5d77d586da051580947391cbc1acf8021d1a6caee2e006332cb7c6e702a34f7",
+    "research/common/__init__.py": "4c321926d8cc4d8b29496d71cff35a464bfce16838f0db13ac8ee71e21033f19",
+    "research/step42202-unrotated-residual/shared.py": "84ee4d107344fa55e0706676a863443510b0d7bcc51302c181a37fcd4f97e4b2",
+    "research/step42202-unrotated-residual/capacity.py": "e210ed01e6b12e53313ba9e59e802d1dc2cf79fa30f2cd14b352f128d383f4f2"
+  },
+  "workers": [
+    {
+      "source_sha": "bb46c614e299c5a2efb6f07571fef370191099dd",
+      "configs": {
+        "qk_pow2": "19c7d471e34f69bf4f08e99fd417e92d0c3ba34544085a4696e9f0112e3db8c6",
+        "qk_real": "caf94f954fdaf6974e9e13b3ba65fbd269039574805e621f52bafdc1bbe2b3fe",
+        "remove_bias": "53b159a0fa364736ab25de15ca3d3888e3c641e7c34e1cd2dd0617b16241a5d5",
+        "qk_vo": "4e17f6fb268a736c0b0575d999370f8b784f4e036a6f8c5da84cac5cc6fe8080",
+        "center": "5619d5b24da6b66147e192f1053da7f86c50e05753b98ad1006576810dc82d76"
+      },
+      "cases_sha": "e159a446968b0a71646e5112f26ff248ce890bd5e7bafc7c40c642cf583aadd1",
+      "peak_rss_kib": 8622692,
+      "shard": 0,
+      "shards": 4,
+      "status": "planned stop after completed case; remaining cases reassigned",
+      "last_completed_checkpoint": "new-numbers-07",
+      "remaining_cases": [
+        "new-multilingual-03",
+        "new-multilingual-07",
+        "new-random-03",
+        "new-random-07",
+        "new-repeated-03",
+        "new-repeated-07"
+      ],
+      "environment_reference": "worker-1.json"
+    },
+    {
+      "source_sha": "bb46c614e299c5a2efb6f07571fef370191099dd",
+      "configs": {
+        "remove_bias": "53b159a0fa364736ab25de15ca3d3888e3c641e7c34e1cd2dd0617b16241a5d5",
+        "center": "5619d5b24da6b66147e192f1053da7f86c50e05753b98ad1006576810dc82d76",
+        "qk_pow2": "19c7d471e34f69bf4f08e99fd417e92d0c3ba34544085a4696e9f0112e3db8c6",
+        "qk_real": "caf94f954fdaf6974e9e13b3ba65fbd269039574805e621f52bafdc1bbe2b3fe",
+        "qk_vo": "4e17f6fb268a736c0b0575d999370f8b784f4e036a6f8c5da84cac5cc6fe8080"
+      },
+      "cases_sha": "e159a446968b0a71646e5112f26ff248ce890bd5e7bafc7c40c642cf583aadd1",
+      "python": "3.11.6",
+      "numpy": "2.4.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.24.1",
+      "peak_rss_kib": 7909548,
+      "shard": 1,
+      "shards": 4
+    },
+    {
+      "source_sha": "bb46c614e299c5a2efb6f07571fef370191099dd",
+      "configs": {
+        "remove_bias": "53b159a0fa364736ab25de15ca3d3888e3c641e7c34e1cd2dd0617b16241a5d5",
+        "center": "5619d5b24da6b66147e192f1053da7f86c50e05753b98ad1006576810dc82d76",
+        "qk_pow2": "19c7d471e34f69bf4f08e99fd417e92d0c3ba34544085a4696e9f0112e3db8c6",
+        "qk_real": "caf94f954fdaf6974e9e13b3ba65fbd269039574805e621f52bafdc1bbe2b3fe",
+        "qk_vo": "4e17f6fb268a736c0b0575d999370f8b784f4e036a6f8c5da84cac5cc6fe8080"
+      },
+      "cases_sha": "e159a446968b0a71646e5112f26ff248ce890bd5e7bafc7c40c642cf583aadd1",
+      "python": "3.11.6",
+      "numpy": "2.4.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.24.1",
+      "peak_rss_kib": 7997212,
+      "shard": 2,
+      "shards": 4
+    },
+    {
+      "source_sha": "bb46c614e299c5a2efb6f07571fef370191099dd",
+      "configs": {
+        "remove_bias": "53b159a0fa364736ab25de15ca3d3888e3c641e7c34e1cd2dd0617b16241a5d5",
+        "center": "5619d5b24da6b66147e192f1053da7f86c50e05753b98ad1006576810dc82d76",
+        "qk_pow2": "19c7d471e34f69bf4f08e99fd417e92d0c3ba34544085a4696e9f0112e3db8c6",
+        "qk_real": "caf94f954fdaf6974e9e13b3ba65fbd269039574805e621f52bafdc1bbe2b3fe",
+        "qk_vo": "4e17f6fb268a736c0b0575d999370f8b784f4e036a6f8c5da84cac5cc6fe8080"
+      },
+      "cases_sha": "e159a446968b0a71646e5112f26ff248ce890bd5e7bafc7c40c642cf583aadd1",
+      "python": "3.11.6",
+      "numpy": "2.4.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.24.1",
+      "peak_rss_kib": 7912988,
+      "shard": 3,
+      "shards": 4
+    },
+    {
+      "source_sha": "bb46c614e299c5a2efb6f07571fef370191099dd",
+      "configs": {
+        "remove_bias": "53b159a0fa364736ab25de15ca3d3888e3c641e7c34e1cd2dd0617b16241a5d5",
+        "center": "5619d5b24da6b66147e192f1053da7f86c50e05753b98ad1006576810dc82d76",
+        "qk_pow2": "19c7d471e34f69bf4f08e99fd417e92d0c3ba34544085a4696e9f0112e3db8c6",
+        "qk_real": "caf94f954fdaf6974e9e13b3ba65fbd269039574805e621f52bafdc1bbe2b3fe",
+        "qk_vo": "4e17f6fb268a736c0b0575d999370f8b784f4e036a6f8c5da84cac5cc6fe8080"
+      },
+      "cases_sha": "e159a446968b0a71646e5112f26ff248ce890bd5e7bafc7c40c642cf583aadd1",
+      "python": "3.11.6",
+      "numpy": "2.4.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.24.1",
+      "peak_rss_kib": 8525248,
+      "shard": 0,
+      "shards": 1
+    },
+    {
+      "source_sha": "bb46c614e299c5a2efb6f07571fef370191099dd",
+      "configs": {
+        "remove_bias": "53b159a0fa364736ab25de15ca3d3888e3c641e7c34e1cd2dd0617b16241a5d5",
+        "center": "5619d5b24da6b66147e192f1053da7f86c50e05753b98ad1006576810dc82d76",
+        "qk_pow2": "19c7d471e34f69bf4f08e99fd417e92d0c3ba34544085a4696e9f0112e3db8c6",
+        "qk_real": "caf94f954fdaf6974e9e13b3ba65fbd269039574805e621f52bafdc1bbe2b3fe",
+        "qk_vo": "4e17f6fb268a736c0b0575d999370f8b784f4e036a6f8c5da84cac5cc6fe8080"
+      },
+      "cases_sha": "e159a446968b0a71646e5112f26ff248ce890bd5e7bafc7c40c642cf583aadd1",
+      "python": "3.11.6",
+      "numpy": "2.4.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.24.1",
+      "peak_rss_kib": 8538436,
+      "shard": 0,
+      "shards": 1
+    },
+    {
+      "source_sha": "bb46c614e299c5a2efb6f07571fef370191099dd",
+      "configs": {
+        "remove_bias": "53b159a0fa364736ab25de15ca3d3888e3c641e7c34e1cd2dd0617b16241a5d5",
+        "center": "5619d5b24da6b66147e192f1053da7f86c50e05753b98ad1006576810dc82d76",
+        "qk_pow2": "19c7d471e34f69bf4f08e99fd417e92d0c3ba34544085a4696e9f0112e3db8c6",
+        "qk_real": "caf94f954fdaf6974e9e13b3ba65fbd269039574805e621f52bafdc1bbe2b3fe",
+        "qk_vo": "4e17f6fb268a736c0b0575d999370f8b784f4e036a6f8c5da84cac5cc6fe8080"
+      },
+      "cases_sha": "e159a446968b0a71646e5112f26ff248ce890bd5e7bafc7c40c642cf583aadd1",
+      "python": "3.11.6",
+      "numpy": "2.4.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.24.1",
+      "peak_rss_kib": 8750416,
+      "shard": 0,
+      "shards": 1
+    },
+    {
+      "source_sha": "bb46c614e299c5a2efb6f07571fef370191099dd",
+      "configs": {
+        "remove_bias": "53b159a0fa364736ab25de15ca3d3888e3c641e7c34e1cd2dd0617b16241a5d5",
+        "center": "5619d5b24da6b66147e192f1053da7f86c50e05753b98ad1006576810dc82d76",
+        "qk_pow2": "19c7d471e34f69bf4f08e99fd417e92d0c3ba34544085a4696e9f0112e3db8c6",
+        "qk_real": "caf94f954fdaf6974e9e13b3ba65fbd269039574805e621f52bafdc1bbe2b3fe",
+        "qk_vo": "4e17f6fb268a736c0b0575d999370f8b784f4e036a6f8c5da84cac5cc6fe8080"
+      },
+      "cases_sha": "e159a446968b0a71646e5112f26ff248ce890bd5e7bafc7c40c642cf583aadd1",
+      "python": "3.11.6",
+      "numpy": "2.4.6",
+      "torch": "2.9.1+cpu",
+      "transformers": "5.24.1",
+      "peak_rss_kib": 6244416,
+      "shard": 0,
+      "shards": 1
+    }
+  ],
+  "configs": {
+    "qk_pow2.json": "19c7d471e34f69bf4f08e99fd417e92d0c3ba34544085a4696e9f0112e3db8c6",
+    "qk_real.json": "caf94f954fdaf6974e9e13b3ba65fbd269039574805e621f52bafdc1bbe2b3fe",
+    "remove_bias.json": "53b159a0fa364736ab25de15ca3d3888e3c641e7c34e1cd2dd0617b16241a5d5",
+    "qk_vo.json": "4e17f6fb268a736c0b0575d999370f8b784f4e036a6f8c5da84cac5cc6fe8080",
+    "center.json": "5619d5b24da6b66147e192f1053da7f86c50e05753b98ad1006576810dc82d76"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "config_manifest_sha": "431c308b9dbca1598170c2c4a4a0f0699580eb09b757131cd1e84001e8617624",
+  "center": 9223372034707292160,
+  "initial_residual_bound": 7147,
+  "scope": "sufficient conditional bounds, not sample extrema; failed condition is not an overflow counterexample; all norm/linear/softmax assumptions must be discharged before production",
+  "epsilon": 128849,
+  "scale_numerator": 464943848
+}

@@ -1,0 +1,326 @@
+{
+  "r1": {
+    "observed": {
+      "input": {
+        "bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "shared": {
+        "bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "output": {
+        "bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "q": {
+        "bits": 29,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "k": {
+        "bits": 29,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "v": {
+        "bits": 28,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "score": {
+        "bits": 60,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "attention_projection": {
+        "bits": 56,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "old_promoted_residual": {
+        "bits": 60,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "fc": {
+        "bits": 31,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "gelu": {
+        "bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "projection": {
+        "bits": 34,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "final_tied_affine": {
+        "bits": 19,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      }
+    },
+    "q24_ports": 21,
+    "min_reciprocal": 35,
+    "static_failed_rows_out_of48": {
+      "score_natural_sufficient": 48,
+      "score_centered": 40,
+      "projection_accum_centered": 0,
+      "mlp_centered": 0,
+      "output_signed22_sufficient": 48
+    },
+    "normalizer_failed_rows_out_of96": {
+      "radicand_centered": 64,
+      "reciprocal_positive_sufficient": 88,
+      "signed22_producer_sufficient": 92
+    },
+    "rescale_failures_by_stage": {
+      "attention": {
+        "guard61": 48,
+        "core_range_width": 40,
+        "centered_endpoints": 16,
+        "centered_difference": 40,
+        "linked_source": 16,
+        "source_within_reconstructed": 0,
+        "source_plus_offset_centered": 0
+      },
+      "mlp": {
+        "guard61": 0,
+        "core_range_width": 0,
+        "centered_endpoints": 0,
+        "centered_difference": 0,
+        "linked_source": 0,
+        "source_within_reconstructed": 0,
+        "source_plus_offset_centered": 0
+      }
+    },
+    "qkv_static_failed_channels": {
+      "q": 8534,
+      "k": 7251,
+      "v": 8882
+    }
+  },
+  "r1r2": {
+    "observed": {
+      "input": {
+        "bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "shared": {
+        "bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "output": {
+        "bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "q": {
+        "bits": 29,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "k": {
+        "bits": 29,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "v": {
+        "bits": 28,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "score": {
+        "bits": 59,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "attention_projection": {
+        "bits": 56,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "old_promoted_residual": {
+        "bits": 60,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "fc": {
+        "bits": 31,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "gelu": {
+        "bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "projection": {
+        "bits": 34,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "final_tied_affine": {
+        "bits": 19,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      }
+    },
+    "q24_ports": 28,
+    "min_reciprocal": 35,
+    "static_failed_rows_out_of48": {
+      "score_natural_sufficient": 48,
+      "score_centered": 48,
+      "projection_accum_centered": 0,
+      "mlp_centered": 0,
+      "output_signed22_sufficient": 48
+    },
+    "normalizer_failed_rows_out_of96": {
+      "radicand_centered": 64,
+      "reciprocal_positive_sufficient": 88,
+      "signed22_producer_sufficient": 92
+    },
+    "rescale_failures_by_stage": {
+      "attention": {
+        "guard61": 48,
+        "core_range_width": 40,
+        "centered_endpoints": 16,
+        "centered_difference": 40,
+        "linked_source": 16,
+        "source_within_reconstructed": 0,
+        "source_plus_offset_centered": 0
+      },
+      "mlp": {
+        "guard61": 0,
+        "core_range_width": 0,
+        "centered_endpoints": 0,
+        "centered_difference": 0,
+        "linked_source": 0,
+        "source_within_reconstructed": 0,
+        "source_plus_offset_centered": 0
+      }
+    },
+    "qkv_static_failed_channels": {
+      "q": 8849,
+      "k": 7636,
+      "v": 8882
+    }
+  },
+  "r1r2r3": {
+    "observed": {
+      "input": {
+        "bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "shared": {
+        "bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "output": {
+        "bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "q": {
+        "bits": 29,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "k": {
+        "bits": 29,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "v": {
+        "bits": 28,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "score": {
+        "bits": 59,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "attention_projection": {
+        "bits": 56,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "old_promoted_residual": {
+        "bits": 60,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "fc": {
+        "bits": 31,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "gelu": {
+        "bits": 21,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "projection": {
+        "bits": 34,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      },
+      "final_tied_affine": {
+        "bits": 19,
+        "beyond_center_case_layers": 0,
+        "outside_signed22": 0
+      }
+    },
+    "q24_ports": 28,
+    "min_reciprocal": 35,
+    "static_failed_rows_out_of48": {
+      "score_natural_sufficient": 48,
+      "score_centered": 48,
+      "projection_accum_centered": 0,
+      "mlp_centered": 0,
+      "output_signed22_sufficient": 48
+    },
+    "normalizer_failed_rows_out_of96": {
+      "radicand_centered": 64,
+      "reciprocal_positive_sufficient": 88,
+      "signed22_producer_sufficient": 92
+    },
+    "rescale_failures_by_stage": {
+      "attention": {
+        "guard61": 44,
+        "core_range_width": 40,
+        "centered_endpoints": 16,
+        "centered_difference": 40,
+        "linked_source": 16,
+        "source_within_reconstructed": 0,
+        "source_plus_offset_centered": 0
+      },
+      "mlp": {
+        "guard61": 0,
+        "core_range_width": 0,
+        "centered_endpoints": 0,
+        "centered_difference": 0,
+        "linked_source": 0,
+        "source_within_reconstructed": 0,
+        "source_plus_offset_centered": 0
+      }
+    },
+    "qkv_static_failed_channels": {
+      "q": 8849,
+      "k": 7636,
+      "v": 8929
+    }
+  }
+}

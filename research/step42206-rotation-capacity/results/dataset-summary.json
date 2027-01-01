@@ -1,0 +1,30 @@
+{
+  "total": 477,
+  "original_preserved": true,
+  "whole_sequence_duplicates": [],
+  "new_cross_partition_full_shorter_prefix_min8": [],
+  "split_counts": {
+    "old_holdout": 357,
+    "calibration": 48,
+    "new_holdout": 72
+  },
+  "length_counts": {
+    "16": 43,
+    "512": 37,
+    "60": 37,
+    "997": 7,
+    "1024": 37,
+    "64": 97,
+    "500": 14,
+    "13": 43,
+    "8": 36,
+    "31": 36,
+    "96": 30,
+    "128": 48,
+    "256": 6,
+    "127": 6
+  },
+  "effective_tokens": 93212,
+  "manifest_sha": "4e0a2e131d51fac7dc7951dba69e2ed53f6328d0ab331496c70b3f9b2ea00cac",
+  "notes": "synthetic genres share templates; absence of exact token duplicates is not semantic/distribution independence"
+}

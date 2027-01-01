@@ -1,0 +1,14 @@
+test_batched_wide_dot (test_numeric.NumericTests.test_batched_wide_dot) ... ok
+test_exact_dot_large_signed (test_numeric.NumericTests.test_exact_dot_large_signed) ... ok
+test_ln_matches_original (test_numeric.NumericTests.test_ln_matches_original) ... ok
+test_partial_bucket_embedding_and_zero_padding (test_numeric.NumericTests.test_partial_bucket_embedding_and_zero_padding) ... ok
+test_signed_ties (test_numeric.NumericTests.test_signed_ties) ... ok
+test_softmax_causal_and_sum (test_numeric.NumericTests.test_softmax_causal_and_sum) ... ok
+test_wide_no_wrap (test_numeric.NumericTests.test_wide_no_wrap) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.032s
+
+OK
+
+EXIT 0 WALL 0.1148063950240612

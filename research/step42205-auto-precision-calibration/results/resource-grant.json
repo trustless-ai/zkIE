@@ -1,0 +1,12 @@
+{
+  "lease": "zkie-step42205-20261231",
+  "grant": "2026-12-31T20:01:17+08:00",
+  "window_minutes": 300,
+  "exclusive_cpuset": "0-63",
+  "max_numeric_workers": 4,
+  "threads_per_worker": 1,
+  "memory_cap_gib": 192,
+  "disk_cap_gib": 100,
+  "manager_record": "/data/coord/usage.log",
+  "state": "GRANTED; release recorded separately at completion"
+}

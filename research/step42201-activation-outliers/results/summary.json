@@ -1,0 +1,24 @@
+{
+  "cases": 372,
+  "base_cases": 300,
+  "base_unique_first_ids": 231,
+  "total_tokens": 38766,
+  "thresholds_real_units": [
+    8,
+    32,
+    128,
+    512
+  ],
+  "integer_causal_checks": 36,
+  "fp_diagnostic_tolerance": {
+    "atol": 0.005,
+    "rtol": 1e-05,
+    "formal_bound": false,
+    "failures": 0
+  },
+  "fp_causal_max": 0.0,
+  "integer_contract_violations": 11595685,
+  "beyond_i64_stages": 0,
+  "largest_integer_bits": 64,
+  "mean_case_logit_mae": 0.7396789058083254
+}
